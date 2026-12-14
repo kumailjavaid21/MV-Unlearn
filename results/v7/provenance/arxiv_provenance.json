@@ -1,0 +1,20 @@
+[
+  {
+    "version": "v2",
+    "url": "https://arxiv.org/abs/1907.05012v2",
+    "final_url": "https://arxiv.org/abs/1907.05012v2",
+    "path": "results\\v7\\provenance\\1907.05012v2.html",
+    "sha256": "2497eb70435dabfa6afea2e6e0c8b2745dd5bb1c4bbc08b77a51e4dadbc5ffdf",
+    "bytes": 42337,
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "version": "v2",
+    "url": "https://arxiv.org/pdf/1907.05012v2",
+    "final_url": "https://arxiv.org/pdf/1907.05012v2",
+    "path": "results\\v7\\provenance\\1907.05012v2.pdf",
+    "sha256": "0bf30f21084a4a2606867c3fa80aba4ff47db02234506a3559cb0cce448ab11e",
+    "bytes": 1043898,
+    "content_type": "application/pdf"
+  }
+]

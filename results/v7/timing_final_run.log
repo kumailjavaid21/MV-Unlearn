@@ -1,0 +1,51 @@
+v7 reference Handwritten seed=1 FRESH-RETRAIN PUBLIC complete
+v7 reference Handwritten seed=3 FRESH-RETRAIN PUBLIC complete
+v7 reference Handwritten seed=2 FRESH-RETRAIN PUBLIC complete
+v7 reference Handwritten seed=0 FRESH-RETRAIN PUBLIC complete
+v7 reference Handwritten seed=4 FRESH-RETRAIN PUBLIC complete
+v7 reference Handwritten seed=7 FRESH-RETRAIN PUBLIC complete
+v7 reference Handwritten seed=6 FRESH-RETRAIN PUBLIC complete
+v7 reference Handwritten seed=5 FRESH-RETRAIN PUBLIC complete
+v7 reference OutdoorScene seed=0 FRESH-RETRAIN PUBLIC complete
+v7 reference OutdoorScene seed=1 FRESH-RETRAIN PUBLIC complete
+v7 reference Handwritten seed=8 FRESH-RETRAIN PUBLIC complete
+v7 reference Handwritten seed=9 FRESH-RETRAIN PUBLIC complete
+v7 reference OutdoorScene seed=2 FRESH-RETRAIN PUBLIC complete
+v7 reference OutdoorScene seed=3 FRESH-RETRAIN PUBLIC complete
+v7 reference OutdoorScene seed=4 FRESH-RETRAIN PUBLIC complete
+v7 reference OutdoorScene seed=5 FRESH-RETRAIN PUBLIC complete
+v7 reference OutdoorScene seed=6 FRESH-RETRAIN PUBLIC complete
+v7 reference OutdoorScene seed=7 FRESH-RETRAIN PUBLIC complete
+v7 reference OutdoorScene seed=8 FRESH-RETRAIN PUBLIC complete
+v7 reference OutdoorScene seed=9 FRESH-RETRAIN PUBLIC complete
+v7 reference MNIST-10k seed=0 FRESH-RETRAIN PUBLIC complete
+v7 reference MNIST-10k seed=1 FRESH-RETRAIN PUBLIC complete
+v7 reference MNIST-10k seed=2 FRESH-RETRAIN PUBLIC complete
+v7 reference MNIST-10k seed=3 FRESH-RETRAIN PUBLIC complete
+v7 reference MNIST-10k seed=4 FRESH-RETRAIN PUBLIC complete
+v7 reference MNIST-10k seed=5 FRESH-RETRAIN PUBLIC complete
+v7 reference MNIST-10k seed=6 FRESH-RETRAIN PUBLIC complete
+v7 reference MNIST-10k seed=7 FRESH-RETRAIN PUBLIC complete
+v7 reference MNIST-10k seed=8 FRESH-RETRAIN PUBLIC complete
+v7 reference MNIST-10k seed=9 FRESH-RETRAIN PUBLIC complete
+v7 reference Reuters seed=0 FRESH-RETRAIN PUBLIC complete
+v7 reference Reuters seed=1 FRESH-RETRAIN PUBLIC complete
+v7 reference Reuters seed=2 FRESH-RETRAIN PUBLIC complete
+v7 reference Reuters seed=3 FRESH-RETRAIN PUBLIC complete
+v7 reference Reuters seed=4 FRESH-RETRAIN PUBLIC complete
+v7 reference Reuters seed=5 FRESH-RETRAIN PUBLIC complete
+v7 reference Reuters seed=6 FRESH-RETRAIN PUBLIC complete
+v7 reference Reuters seed=7 FRESH-RETRAIN PUBLIC complete
+v7 reference Reuters seed=8 FRESH-RETRAIN PUBLIC complete
+v7 reference Reuters seed=9 FRESH-RETRAIN PUBLIC complete
+........................................................................ [ 48%]
+....................................................xxxxxxxxx........... [ 97%]
+....                                                                     [100%]
+============================== warnings summary ===============================
+tests/test_v7_ginart_upstream_bugs.py::test_upstream_handles_small_leaves
+  D:\MAS_genAI\mvunlearn\third_party\deletion-efficient-kmeans\del_eff_kmeans.py:118: RuntimeWarning: invalid value encountered in divide
+    P = P / sum(P)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+139 passed, 9 xfailed, 1 warning in 48.81s
+

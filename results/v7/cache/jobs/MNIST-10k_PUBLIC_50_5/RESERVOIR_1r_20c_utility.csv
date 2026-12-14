@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,r_multiple,n_anchors,r,n_train,acc,nmi,ari,fit_update_seconds,fit_label_seconds,converged,iterations,occupied_clusters,effective_clusters
+MNIST-10k,5,RESERVOIR,PUBLIC,1,200,200,6000,0.8146666666666667,0.7091632645544377,0.6629204789954707,0.27083409996703267,0.0064211999997496605,True,34,10,10

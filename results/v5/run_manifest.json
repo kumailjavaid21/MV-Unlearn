@@ -1,0 +1,72 @@
+{
+  "started_utc": "2026-12-04T04:04:26.100515+00:00",
+  "wall_seconds": 7266.631867192918,
+  "stage_seconds": {
+    "stage0_data": 4.53699370007962,
+    "stages1_3_core": 8.931175300152972,
+    "stage4_scaling": 2831.897729404038,
+    "stage5_main": 1369.6764652000275,
+    "stage6_lsc": 2189.9276259890758,
+    "stage7_capacity": 40.518124599941075,
+    "stage8_stream": 647.0303574998397,
+    "stage9_report": 33.88789649982937
+  },
+  "skipped": [],
+  "status": "Complete",
+  "phase": "report",
+  "command": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe experiments/run_pilot_v5.py --phase report",
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "pytest": "9.1.1",
+    "numba": "0.63.1"
+  },
+  "workers": 4,
+  "master_seed_sha256": "b5907c947b4cab65fdea0f4b7c8946dc61d13e0aef6e7395ec2d09bea97b8fcb",
+  "protected_files": 4532,
+  "interrupted_attempts": [
+    {
+      "log": "scaling_run.log",
+      "seconds": 2524.0635879039764,
+      "reason": "Supplied Reuters features were signed, not nonnegative counts. User approved signed log1p. Completed scaling jobs were retained."
+    },
+    {
+      "log": "remaining_run.log",
+      "seconds": 1875.5476183891296,
+      "reason": "Switched only v5 LSC canonical Gram accumulation to the installed, single-thread Numba compiler; all four saved full-size NUS matrices bit-identical to v4; cached targets/shadows reused, partial CSVs archived."
+    }
+  ],
+  "reuters_di_transform": "User-approved signed log1p on sparse nonzeros; identical to log1p for nonnegative counts; no fitted statistics.",
+  "recovered_timing_note": "First scaling attempt duration recovered from log creation/final-write timestamps; successful cached jobs reused after Reuters transform correction.",
+  "forecast": {
+    "projected_total_seconds": 14217.936763720121,
+    "budget_seconds": 28800,
+    "remaining_seconds": 11327.590917616151,
+    "basis": "Four times measured scaling time for remaining work; scaling includes 50 full fresh/matched/bounded refits at every nested n"
+  },
+  "reduce_stream": false,
+  "drop_sweep": false,
+  "lsc_backend": "Numba exact int64 limbs (single thread, fastmath=False)",
+  "lsc_initial_csv_archive": "lsc_numpy_attempt",
+  "finished_utc": "2026-12-04T07:07:28.164297+00:00",
+  "audit": {
+    "v4_columns_preserved": 85,
+    "selected_rows": 1828,
+    "selected_copies_exact": true,
+    "exact_checks": 274,
+    "exact_checks_passed": 274,
+    "protected_files": 4532
+  },
+  "health_failures": 5,
+  "report_corrections": [
+    {
+      "reason": "Normalize v2 sample_random setting during capacity import; include all four v2 MVAG dataset references as hollow points and keep them outside the unchanged v3/v4 correlation. Final scaling printout now includes slopes and full-n ratios.",
+      "research_refits": 0,
+      "tests_passed": 82
+    }
+  ]
+}

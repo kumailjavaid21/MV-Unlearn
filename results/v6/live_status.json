@@ -1,0 +1,37 @@
+{
+  "status": "Complete",
+  "tests_passed": 104,
+  "exactness_audits_passed": 990,
+  "protected_files": 6652,
+  "recorded_execution_hours": 22.852089316690755,
+  "decisions": [
+    {
+      "criterion": "F1",
+      "passed": true
+    },
+    {
+      "criterion": "F2",
+      "passed": true
+    },
+    {
+      "criterion": "F3",
+      "passed": false
+    },
+    {
+      "criterion": "F4",
+      "passed": true
+    },
+    {
+      "criterion": "F5",
+      "passed": true
+    },
+    {
+      "criterion": "F6",
+      "passed": true
+    }
+  ],
+  "tables": 14,
+  "figures": 6,
+  "output_verification": "output_verification.json",
+  "visual_review": "visual_review.json"
+}

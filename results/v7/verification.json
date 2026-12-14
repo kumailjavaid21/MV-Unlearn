@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "protected_files": 21372,
+  "unchanged_clone_commit": "014d4c49f6037fe0c8a0d590b7021da07221b8f8",
+  "upstream_files_hashed": 4,
+  "utility_cells": 320,
+  "timing_rows": 16320,
+  "reference_timing_rows": 10200,
+  "baseline_cells": 180,
+  "deterministic_audits": 952,
+  "privacy_seed_rows": 480,
+  "memory_call_rows": 279,
+  "tests_passed": 141,
+  "expected_upstream_failures": 9,
+  "plots_visually_reviewed": true,
+  "artifact_hashes": 109,
+  "source_hashes": 28
+}

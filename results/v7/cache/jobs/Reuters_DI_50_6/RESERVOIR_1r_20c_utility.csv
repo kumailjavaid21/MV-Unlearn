@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,r_multiple,n_anchors,r,n_train,acc,nmi,ari,fit_update_seconds,fit_label_seconds,converged,iterations,occupied_clusters,effective_clusters
+Reuters,6,RESERVOIR,DI,1,120,120,11254,0.3269059889816954,0.17901547549697963,0.01578378937769283,0.4118453999981284,0.014629999874159694,True,18,6,6

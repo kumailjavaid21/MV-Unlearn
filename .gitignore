@@ -1,0 +1,58 @@
+# Raw data and external code. The pinned text checksum list is publishable.
+/data/raw/*
+!/data/raw/yeqinglee/
+/data/raw/yeqinglee/*
+!/data/raw/yeqinglee/CHECKSUMS.txt
+/third_party/
+*.mat
+
+# Local runtime state
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.idea/
+.vscode/
+.git/
+*.py[cod]
+private/
+
+# Credentials and local randomness
+.env*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*[Ss][Ee][Cc][Rr][Ee][Tt]*
+*[Tt][Oo][Kk][Ee][Nn]*
+*[Cc][Rr][Ee][Dd][Ee][Nn][Tt][Ii][Aa][Ll]*
+*master_seed.bin
+
+# Manuscripts, generated archives, and cached models
+*.tex
+*.bib
+*.bbl
+*.aux
+*.docx
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pt
+*.zip
+*.7z
+*.pdf
+!/paper_figures/output/fig3_privacy.pdf
+!/paper_figures/output/fig4_efficiency.pdf
+!/paper_figures/output/fig5_reservoir.pdf
+!/paper_figures/output/figS1_utility_decomposition.pdf
+!/paper_figures/output/figS2_locality.pdf
+!/paper_figures/output/figS3_stream_drift.pdf
+
+# File-size limits are enforced during release preparation.
+/results/final/paper_numbers.csv
+/results/v8_1/final_v8_original/paper_numbers.csv

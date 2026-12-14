@@ -1,0 +1,2 @@
+dataset,seed,method,prep,n_anchors,n_train,acc,nmi,ari,epsilon_by_view,gamma,requested_width,widths_by_view,nominal_widths_by_view,width_reductions,minimum_leaf_sizes,leaf_sizes_by_view,leaf_caps,root_padding,fit_update_seconds,fit_label_seconds,converged,occupied_clusters
+MNIST-10k,3,Q-default,PUBLIC,200,6000,0.8735,0.7711858787579071,0.7566189694168814,"[0.25, 0.125, 0.25]",0.2,,,,0,,,0,0,0.8122770998161286,0.006801099982112646,True,10

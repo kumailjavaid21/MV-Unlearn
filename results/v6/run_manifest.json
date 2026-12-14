@@ -1,0 +1,87 @@
+{
+  "started_utc": "2026-12-04T08:43:03.914704+00:00",
+  "wall_seconds": 82267.52154008672,
+  "stage_seconds": {
+    "stage0_engineering": 142.708498199936,
+    "stage2_validation": 673.8456353999209,
+    "stage1_main": 64067.391497970326,
+    "stage0_qp_engineering": 1605.6963376998901,
+    "stage0_sparse_kkt_engineering": 139.0460684299469,
+    "stage0_sparse_vertex_verification": 198.39103055000305,
+    "stage0_capped_vertex_verification": 209.3089838027954,
+    "stage0_low_rank_verification": 173.1242983341217,
+    "stage5_scaling": 9193.959868499776,
+    "stage7_privacy": 341.58891479996964,
+    "stage6_streams": 339.5424571998883,
+    "stage3_context": 4418.3654988000635,
+    "stage4_sensitivity": 353.02361689996906,
+    "stage8_paper": 411.5288335001096
+  },
+  "reductions": [
+    "Stream length 500 to 200",
+    "Sensitivity restricted to Handwritten and MNIST-10k",
+    "RCAGL skipped on large datasets"
+  ],
+  "status": "Complete",
+  "phase": "paper",
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "workers": 4,
+  "threads_per_worker": 1,
+  "master_seed_sha256": "b5907c947b4cab65fdea0f4b7c8946dc61d13e0aef6e7395ec2d09bea97b8fcb",
+  "protected_files": 6652,
+  "interrupted_attempts": [
+    {
+      "log": "main_run.log",
+      "seconds": 10606.778190374374,
+      "reason": "Checkpoint restart to release unused LSC model/code copies before large runs; all 480 MVAG cells and completed LSC cells retained; four workers kept. Duration recovered from log creation/final-write timestamps. Timing profiles also exposed the vertex-QP bottleneck. A KKT-certified block/projected solver preserves the objective (real-data coefficient differences <=6e-13), with vertex fallback. Vertex LSC targets/shadows/cases are preserved under lsc_vertex_attempt and are rerun for consistent timings."
+    },
+    {
+      "log": "main_fast_solver_resume.log",
+      "seconds": 16350.43112039566,
+      "reason": "No v6 processes remained when user resumed. Recovered elapsed time from log timestamps; 480 MVAG and 92 LSC checkpoints retained."
+    },
+    {
+      "log": "main_overnight_resume.log",
+      "seconds": 849.9258338999934,
+      "already_counted": true,
+      "reason": "Controlled checkpoint restart to avoid duplicate attack encodings, free each completed shadow before fitting the next, checkpoint individual shadows, and skip exact zero terms in sparse QP KKT sums. All 35 real-data dataset-view/alpha coefficient comparisons are bit-identical; all 95 tests pass. Completed 480 MVAG and 92 LSC cells retained."
+    },
+    {
+      "log": "main_checkpoint_resume.log",
+      "seconds": 6268.367803700035,
+      "already_counted": true,
+      "reason": "Controlled checkpoint restart for m>=400, alpha=.001 direct vertex QP dispatch. All 18,840 real-data coefficient comparisons are bit-identical (minimum 4.26x QP speedup); 97 tests pass. All completed cells/cases and both completed NUS seed-1 shadow banks retained. LSC noise-floor labels now have individual checkpoints."
+    },
+    {
+      "log": "main_sparse_vertex_resume.log",
+      "seconds": 3336.693241900066,
+      "already_counted": true,
+      "reason": "Checkpoint restart after validating capped vertex trials for m>=400 and alpha .001/.01/.1. All 56,520 real coefficient vectors are bit-identical to the original block solver. Initial-positive-count guard and support cap96 retain block fallback for dense cases. Full100tests and6652protectedhashes pass. All96completedLSCcells, partialcases,oracletrials andshadowcheckpoints retained."
+    },
+    {
+      "log": "main_capped_vertex_resume.log",
+      "seconds": 7984.317322000163,
+      "already_counted": true,
+      "reason": "Checkpoint restart for low-rank face warm starts at alpha>=1,m>=400,d<m/4, initial positive support<=2m/3. Six provisional Woodbury steps identify a support; original exact block solver returns the solution. All75,360real vectors are bit-identical,2.31xQP speedup. Full103tests and6652protectedhashes pass. All98completedLSCcells and partialcases/noisefits/oracles/shadows retained. BLAS-certificate experiment was rejected and never activated; PUBLIC eigengap selector unchanged."
+    }
+  ],
+  "tests_passed": 104,
+  "lsc_backend": "Exact block/vertex QP with capped sparse trials and low-rank face warm starts; exact tiled/sparse canonical Gram",
+  "python_version": "3.11.9",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "numba": "0.63.1",
+    "pytest": "9.1.1"
+  },
+  "wall_seconds_note": "The overnight interruption duration was recovered from log creation/last-write timestamps; its exact process termination time is unavailable. Recorded total is a lower bound if execution continued beyond the last checkpoint. Per-method perf_counter timings are unaffected.",
+  "forecast_basis": "Sunk execution wall time plus 3x latest main continuation and 2x validation; old interrupted-backend work remains in spent time, not projected future cost.",
+  "forecast_seconds": 124569.83757828688,
+  "reduce_stream": true,
+  "reduce_sensitivity": true,
+  "skip_large_rcagl": true,
+  "matched_stream_stride": 10
+}

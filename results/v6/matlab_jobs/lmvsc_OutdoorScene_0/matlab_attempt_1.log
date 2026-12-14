@@ -1,0 +1,36 @@
+Publication-ready MATLAB defaults loaded.
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 4 workers.
+
+ans =
+
+     1
+
+
+ans =
+
+     1
+
+
+ans =
+
+     1
+
+
+ans =
+
+     1
+
+
+ans =
+
+     1
+
+LMVSC seed=0 alpha=0.001 time=1.14678
+LMVSC seed=0 alpha=0.01 time=0.91981
+LMVSC seed=0 alpha=0.1 time=0.541677
+LMVSC seed=0 alpha=1 time=0.493423
+LMVSC seed=0 alpha=10 time=0.48969
+LMVSC seed=0 alpha=100 time=0.492782
+LMVSC seed=0 alpha=1000 time=0.475168
+Parallel pool using the 'Processes' profile is shutting down.

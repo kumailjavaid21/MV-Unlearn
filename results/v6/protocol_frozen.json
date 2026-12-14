@@ -1,0 +1,70 @@
+{
+  "frozen_before_main_utc": "2026-12-04T09:34:51.298420+00:00",
+  "small_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "large_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "small_shadows": 16,
+  "large_shadows": 8,
+  "capacity_multiples": [
+    5,
+    20
+  ],
+  "anchor_cap": 1000,
+  "train_cap": "floor(n_train/5)",
+  "public_cap": "floor(n_public/2)",
+  "headline": [
+    "random_5pct",
+    "random_10pct"
+  ],
+  "random_controls": "all NEVER records",
+  "adversarial_controls": "v5 matched ambiguity controls",
+  "bootstrap_resamples": 2000,
+  "bootstrap_strata": [
+    "seed",
+    "membership class"
+  ],
+  "bootstrap_estimand": "mean per-seed AUC/TPR; paired method-minus-own-FRESH",
+  "f1_scope": "MVAG main random5/10 cells at both capacities; LSC calibration reported separately",
+  "spectral_mvag_n_init": 3,
+  "lsc_alpha": "each fit: maximise PUBLIC relative eigengap using that fit anchors; reselect when anchors change",
+  "lsc_validation_seeds": [
+    0
+  ],
+  "lsc_validation_anchor_count": "first official demo value c; MATLAB-exported anchors used exactly",
+  "official_alpha_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "wilcoxon": "two-sided paired by seed; Holm over datasets separately per strategy comparison/capacity",
+  "sensitivity": "one factor at a time about 20c,k5,DI50; same sample indices across k/dim",
+  "locality_source": "user approved v3 per-view measurements because v2/locality.csv is absent",
+  "scaling_m": "min(20c,400), fixed across n",
+  "private_seed": "existing master only; domain-separated v6 streams, never public",
+  "stream_length": 500,
+  "runtime_reductions_order": [
+    "stream500to200",
+    "sensitivity4to2datasets",
+    "RCAGL_large_datasets"
+  ]
+}

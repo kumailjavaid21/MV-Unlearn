@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "elapsed_seconds": 7711.9736869335175,
+  "budget_seconds": 10800,
+  "reference_component_hashes": 35360,
+  "profile_component_hashes": 23520,
+  "fixed_component_hashes": 17760,
+  "e3a_components": 11872,
+  "protected_files": 28456
+}

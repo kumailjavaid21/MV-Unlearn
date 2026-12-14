@@ -1,0 +1,6 @@
+dataset,seed,prep,r_multiple,study,request_type,n_deleted,path,max_abs_diff,labels_identical,passed
+OutdoorScene,1,DI,5,deterministic,reservoir_miss,1,incremental,0.0,True,True
+OutdoorScene,1,DI,5,deterministic,reservoir_hit,1,rebuild_reservoir_hit,0.0,True,True
+OutdoorScene,1,DI,5,deterministic,batch_5pct,81,rebuild_reservoir_hit,0.0,True,True
+OutdoorScene,1,DI,5,deterministic,batch_10pct,161,rebuild_reservoir_hit,0.0,True,True
+OutdoorScene,1,DI,5,deterministic,three_request_sequence,3,rebuild_reservoir_hit,0.0,True,True

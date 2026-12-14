@@ -1,0 +1,7 @@
+{
+  "activated": false,
+  "compared_vectors": 131880,
+  "bit_identical": true,
+  "overall_speedup": 1.0199777389121045,
+  "reason": "Only 2% aggregate QP gain; retained production capped-vertex solver and all running workers."
+}

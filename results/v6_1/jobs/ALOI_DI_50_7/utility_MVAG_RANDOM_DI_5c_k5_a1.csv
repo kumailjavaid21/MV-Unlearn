@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,multiple,n_anchors,n_train,m_cap_reason,acc,nmi,ari,fit_update_seconds,label_seconds,spectral_seed,anchor_n_init,source,context_source
+ALOI,7,RANDOM,DI,5,500,6480,requested,0.7535493827160494,0.8266510504574264,0.6253842969366906,0.532615999924019,0.00982920010574162,146273176,3,v6.1 new seed,"v6 prepare, new seed"

@@ -1,0 +1,29 @@
+{
+  "budget_started_epoch": 1796528742.2755094,
+  "preflight_allowance_seconds": 600,
+  "stage_seconds": {
+    "A_utility": 120.56165299983695,
+    "hash_after_A": 134.73748840019107,
+    "B_20c": 204.9774796999991,
+    "B_40c": 435.3891248998698,
+    "B_80c": 704.002671699971,
+    "reports": 1.8108698998112231,
+    "tests": 34.93497910001315,
+    "final_hashes": 140.7765575000085
+  },
+  "reductions": [],
+  "started_utc": "2026-12-06T04:01:59.588607+00:00",
+  "status": "Complete",
+  "phase": "report",
+  "workers": 4,
+  "threads_per_worker": 1,
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "python_version": "3.11.9",
+  "master_seed_sha256": "b5907c947b4cab65fdea0f4b7c8946dc61d13e0aef6e7395ec2d09bea97b8fcb",
+  "budget_elapsed_seconds": 2928.6737806797028,
+  "protected_files": 20433,
+  "forecast_80c_seconds": 1437.4939740957893,
+  "forecast_total_seconds": 4079.7167531313576,
+  "include_80c": true,
+  "tests_passed": 118
+}

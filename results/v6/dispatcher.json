@@ -1,0 +1,35 @@
+{
+  "incremental": [
+    7.384062721140247e-08,
+    0.0,
+    3.2318978465625845e-09,
+    0.0,
+    0.009243073444461233
+  ],
+  "rebuild": [
+    1.4272642213921512e-09,
+    3.709076328606096e-10,
+    0.0,
+    0.0
+  ],
+  "calibration_datasets": [
+    "Handwritten",
+    "MNIST-10k"
+  ],
+  "calibration_seed": 0,
+  "repetitions": 3,
+  "frozen": true,
+  "incremental_features": [
+    "deleted*V(V+1)/2*k^2",
+    "n*sum(d)*expected_hits",
+    "n*sum(d)*m*expected_affected_fraction",
+    "(m/200)^3",
+    "constant"
+  ],
+  "rebuild_features": [
+    "n*sum(d)*m",
+    "n*V(V+1)/2*k^2",
+    "(m/200)^3",
+    "constant"
+  ]
+}

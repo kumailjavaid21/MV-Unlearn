@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/tginart/deletion-efficient-kmeans",
+  "commit": "014d4c49f6037fe0c8a0d590b7021da07221b8f8",
+  "language": "Python",
+  "license": "BSD-2-Clause",
+  "files": {
+    "del_eff_kmeans.py": "477ff82cc8a0f22b2eda6b4062f76f1c8cfe3651d220f3806e1c7df325fd130a",
+    "demo.ipynb": "7d65427900100f6813728bb29d317184f351f9ff00a94369e66917d3f3b0a97f",
+    "LICENSE.md": "702e58b73d706d77fba1ca0b59b37072ef09c179524a8f2c0df50c80dcda30a6",
+    "README.md": "84c9fe9323b54db006c5e9a2e08f208cf970204113151820b59647a5fbe78918"
+  },
+  "optional_large_file_present": false
+}

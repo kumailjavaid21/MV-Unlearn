@@ -1,0 +1,9 @@
+{
+  "dataset": "Handwritten",
+  "method": "NONPRIVATE-MATCHED",
+  "implementation": "v7",
+  "seed": 2,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 81183330,
+  "elapsed_seconds": 10.971467600000324
+}

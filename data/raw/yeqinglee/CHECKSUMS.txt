@@ -1,0 +1,2 @@
+2d162578af29b0506bcc23999cb37e2dfd04fe7fd2815ab4ceaa99f696c63aff  Reuters.mat
+b26af5c76f42df42bc45a8b7f7f4387f73f7ce4a8349ead80427b05a3ee9ac88  NUSWIDEOBJ.mat

@@ -1,0 +1,18 @@
+{
+  "previous_report_archive": "history/20261204T032219Z_before_external_resume",
+  "restored_protected_paths": [
+    {
+      "path": "data/raw/Reuters.mat",
+      "from": "data/raw/yeqinglee/Reuters.mat",
+      "sha256": "2d162578af29b0506bcc23999cb37e2dfd04fe7fd2815ab4ceaa99f696c63aff"
+    },
+    {
+      "path": "data/raw/NUSWIDEOBJ.mat",
+      "from": "data/raw/yeqinglee/NUSWIDEOBJ.mat",
+      "sha256": "b26af5c76f42df42bc45a8b7f7f4387f73f7ce4a8349ead80427b05a3ee9ac88"
+    }
+  ],
+  "restoration_reason": "Two protected original paths were absent. The supplied files matched their recorded SHA-256 hashes and were copied back without changing the supplied files.",
+  "implementation_fix": "Sparse Reuters preprocessing uses shape[0] rather than len(). A PUBLIC-only sparse TF-IDF/SVD regression test passes; dense preprocessing and completed cells are unchanged.",
+  "protocol_choice": "Original v4 sample-count requirements retained; NUS file with 30000 rows excluded unless explicitly amended by the user."
+}

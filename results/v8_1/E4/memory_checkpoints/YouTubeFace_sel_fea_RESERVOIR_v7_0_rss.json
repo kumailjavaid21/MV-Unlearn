@@ -1,0 +1,13 @@
+{
+  "dataset": "YouTubeFace_sel_fea",
+  "method": "RESERVOIR",
+  "implementation": "v7",
+  "seed": 0,
+  "mode": "rss",
+  "rss_after_fit": 2159104000,
+  "logical_array_bytes_after_fit": 354469964,
+  "rss_after_50": 442650624,
+  "logical_array_bytes_after_50": 225364084,
+  "peak_rss_bytes": 4174962688,
+  "elapsed_seconds": 103.56460009999864
+}

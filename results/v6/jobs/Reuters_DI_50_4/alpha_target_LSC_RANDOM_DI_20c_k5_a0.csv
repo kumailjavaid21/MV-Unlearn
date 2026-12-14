@@ -1,0 +1,8 @@
+dataset,seed,model,pipeline,strategy,prep,anchor_type,multiple,rho,g_scale,epsilon,T,alpha,dim,public_fraction,shift,study,status,n_anchors,m_cap_reason,chosen_m,n_train,n_never,n_shadows,relative_eigengap,selected
+Reuters,4,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,0.001,50,0.2,False,lsc_alpha,complete,120,requested,,11254,3753,8,0.1250940129936819,True
+Reuters,4,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,0.01,50,0.2,False,lsc_alpha,complete,120,requested,,11254,3753,8,0.12165531557388452,False
+Reuters,4,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,0.1,50,0.2,False,lsc_alpha,complete,120,requested,,11254,3753,8,0.09280040595285169,False
+Reuters,4,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,1.0,50,0.2,False,lsc_alpha,complete,120,requested,,11254,3753,8,0.06403334701037418,False
+Reuters,4,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,10.0,50,0.2,False,lsc_alpha,complete,120,requested,,11254,3753,8,0.02124171634337189,False
+Reuters,4,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,100.0,50,0.2,False,lsc_alpha,complete,120,requested,,11254,3753,8,0.008586549883322076,False
+Reuters,4,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,1000.0,50,0.2,False,lsc_alpha,complete,120,requested,,11254,3753,8,0.01562957519416478,False

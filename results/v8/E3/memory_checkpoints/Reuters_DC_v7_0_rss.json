@@ -1,0 +1,13 @@
+{
+  "dataset": "Reuters",
+  "method": "DC",
+  "implementation": "v7",
+  "seed": 0,
+  "mode": "rss",
+  "rss_after_fit": 367513600,
+  "logical_array_bytes_after_fit": 58816784,
+  "rss_after_50": 276787200,
+  "logical_array_bytes_after_50": 34957304,
+  "peak_rss_bytes": 455409664,
+  "elapsed_seconds": 25.351903999981005
+}

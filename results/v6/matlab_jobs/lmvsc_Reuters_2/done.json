@@ -1,0 +1,7 @@
+{
+  "dataset": "Reuters",
+  "seed": 2,
+  "kind": "lmvsc",
+  "status": "complete",
+  "seconds": 51.088543200166896
+}

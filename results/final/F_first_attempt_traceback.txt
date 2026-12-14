@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\MAS_genAI\mvunlearn\v8\run.py", line 72, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\MAS_genAI\mvunlearn\v8\run.py", line 65, in main
+    raise AssertionError('An expected-value check failed. The measured values and check records were retained.')
+AssertionError: An expected-value check failed. The measured values and check records were retained.

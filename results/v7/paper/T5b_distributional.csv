@@ -1,0 +1,3 @@
+identity,n,r,m,deleted_record,runs_per_arm,n_categories,chi_square,degrees_of_freedom,p_value,min_expected,passed
+reservoir,12,4,2,0,200000,330,341.01186811726416,329,0.3125603762989242,545.0,True
+anchor_set,12,4,2,0,200000,173,167.41643238379066,172,0.5844631626636774,567.5,True

@@ -1,0 +1,13 @@
+{
+  "pilot_rows": 6696,
+  "protected_files": 306,
+  "datasets": [
+    "ALOI",
+    "BBCSport",
+    "Caltech101-7",
+    "Handwritten",
+    "MNIST-10k",
+    "NUS-WIDE",
+    "OutdoorScene"
+  ]
+}

@@ -1,0 +1,2 @@
+dataset,seed,model,strategy,rho,g_scale,n_anchors,epsilon,chosen_m,n_train,n_never,n_shadows,pipeline,dim,public_fraction,shift,T,alpha,m_cap_reason,study,status,acc,nmi,ari,occupied_clusters,effective_clusters,max_membership,converged,iterations,final_objective,seconds
+OutdoorScene,0,MVAG,DP-REFINE,1.0,0.0,40,7.786140424415112,,1612,539,16,MVAG,50,0.2,False,1,1.0,5c,main,complete,0.543424317617866,0.49123125243993315,0.3420881380133379,8,8,0.4911294383871776,True,27,60.48958912328716,0.029090299969539046

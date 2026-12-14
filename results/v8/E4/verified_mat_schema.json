@@ -1,0 +1,23 @@
+{
+  "format": "MATLAB v7.3 HDF5",
+  "n": 101499,
+  "classes": 31,
+  "view_count": 5,
+  "view_dims": [
+    64,
+    512,
+    64,
+    647,
+    838
+  ],
+  "source": "https://github.com/longzhen520/S2MVTC",
+  "listing": "https://drive.google.com/embeddedfolderview?id=1bq2NLOnfbQngOLiUu-3a4idFJTOaHUjM",
+  "url": "https://drive.usercontent.google.com/download?id=1G8CfO0KNU8ZPmoKjDSF2oGQn7-6xM_dw&export=download&confirm=t",
+  "upstream_filename": "YoutubeFace_sel.mat",
+  "started_utc": "2026-12-11T05:23:31.186140+00:00",
+  "status": "downloaded",
+  "bytes": 257143453,
+  "sha256": "3ff8ff6df7b849dde1e1e8ad20ae4e119b7fd9199295cfdbbc54f42137b944e2",
+  "path": "data/raw/large/YouTubeFace_sel_fea.mat",
+  "seconds": 50.280999999988126
+}

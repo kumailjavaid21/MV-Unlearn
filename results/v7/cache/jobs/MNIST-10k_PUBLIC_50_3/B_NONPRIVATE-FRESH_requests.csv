@@ -1,0 +1,252 @@
+dataset,seed,method,prep,n_anchors,n_train,request_type,request,update_seconds,retrain_trigger,anchors_changed,path,timing_source,epsilon_by_view,requested_width,nominal_widths_by_view,widths_by_view,width_reductions,minimum_leaf_sizes,leaf_sizes_by_view,leaf_caps,root_padding
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,0,1.0061164000071583,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,1,1.076862100046128,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,2,1.261898800032213,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,3,0.938382500084117,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,4,1.0066732000559568,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,5,1.0450114998966455,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,6,0.9665101999416948,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,7,1.1111473001074046,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,8,1.0620681999716908,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,9,1.0080538000911474,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,10,1.0953566001262516,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,11,0.973148100078106,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,12,1.1498775000218302,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,13,0.8854922000318766,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,14,1.2139259001705796,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,15,1.1026608000975102,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,16,1.025134600000456,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,17,1.064841200131923,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,18,1.085557400016114,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,19,1.073294899892062,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,20,1.1353062000125649,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,21,1.0567352001089605,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,22,1.089730499777943,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,23,0.8692526998929679,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,24,0.8792014999780804,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,25,0.987595499958843,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,26,1.104679899988696,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,27,1.004670500056818,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,28,0.8812841998878866,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,29,1.051972599932924,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,30,1.0460318999830631,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,31,0.9008236001245676,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,32,1.1479616998694837,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,33,1.086981900036335,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,34,0.972780300071463,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,35,1.1096569001674652,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,36,1.1019310001283884,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,37,1.0506711001507938,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,38,1.0925262998789549,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,39,1.034329699818045,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,40,1.21726129995659,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,41,1.1347156998235732,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,42,1.0471731999423357,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,43,1.0402842999901625,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,44,1.012750399997458,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,45,1.0370998000726104,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,46,1.0773525999393314,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,47,0.9461743999272584,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,48,0.9150258000008762,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,single,49,0.8743753000162542,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,batch_5pct,0,1.0492455000057817,True,True,fresh_retrain,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,1,1.2098461999557912,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,2,1.032162900082767,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,3,1.1156360001768917,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,4,1.2253125000279397,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,5,1.2376403000671417,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,6,1.087825299939141,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,7,1.1054849999491123,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,8,1.0118240001611412,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,9,1.0557460999116302,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,10,1.1160413001198322,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,11,1.1571414000354707,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,12,1.0115648000501096,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,13,1.202660599956289,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,14,1.127335499972105,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,15,1.0065834000706673,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,16,1.1836908000987023,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,17,1.1853295001201332,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,18,1.1098213999066502,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,19,1.0771629000082612,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,20,1.1403751999605447,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,21,1.124218299984932,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,22,1.1555977000389248,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,23,1.144033799879253,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,24,1.0952734998427331,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,25,0.9956038999371232,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,26,1.1734503000043333,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,27,1.1242347999941558,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,28,1.0911067998968065,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,29,1.1903216999489814,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,30,1.174014899879694,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,31,1.237641799962148,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,32,1.0219723000191152,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,33,1.1171267000027,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,34,1.104752599960193,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,35,1.0799069998320192,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,36,1.0359886998776346,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,37,0.9873442999087274,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,38,1.0543774000834674,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,39,1.0597677000332624,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,40,1.200927299913019,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,41,1.1133934000972658,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,42,1.1276758001185954,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,43,1.1461382999550551,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,44,1.0874135999474674,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,45,1.1428655998315662,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,46,1.0217253998853266,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,47,0.9927038999740034,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,48,1.0891312998719511,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,49,1.1621203999966383,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,50,1.0732485000044107,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,51,1.1302501999307424,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,52,1.2463780001271516,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,53,1.1969806000124663,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,54,1.0916643999516964,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,55,1.1947849998250604,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,56,1.1325065998826176,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,57,1.130862100049853,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,58,1.0528015999589115,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,59,1.1437514999415723,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,60,1.0816196000669152,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,61,1.1694647001568228,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,62,1.1069099998567251,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,63,1.0408401999156922,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,64,1.1798957998398691,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,65,1.0309536999557167,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,66,1.1963804000988605,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,67,1.0719533001538366,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,68,1.1175951999612153,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,69,1.1178309000097215,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,70,1.0493785999715328,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,71,1.1037939998786896,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,72,1.0577555999625474,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,73,1.0211539999581871,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,74,1.078072799835354,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,75,1.0818272999022156,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,76,1.0181619999930265,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,77,1.2153485999442637,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,78,1.1602697998750957,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,79,1.0427658001426607,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,80,1.1326351999305189,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,81,1.0599215999245644,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,82,1.1638576998375356,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,83,1.1976219997741282,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,84,1.0519322000909597,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,85,0.9567185998894274,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,86,1.1752326998393985,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,87,1.1269349998328837,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,88,1.0861432999372482,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,89,1.1360605000518262,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,90,1.049455399857834,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,91,1.0900518000125885,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,92,1.0395564998034388,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,93,1.2364330999553204,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,94,1.019178400048986,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,95,1.1672920000273734,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,96,1.1156538999639452,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,97,1.1763848999980837,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,98,1.044018900021911,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,99,1.0983768999576569,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,100,1.149168400093913,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,101,1.151904700091109,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,102,1.0315233999863267,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,103,1.1162351998500526,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,104,1.1414866000413897,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,105,1.0022977001499385,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,106,1.1427229000255466,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,107,1.1256331999320537,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,108,1.0644100999925286,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,109,1.1719699001405388,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,110,1.159379699965939,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,111,1.1543580999132246,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,112,1.07350860000588,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,113,1.1153343999758365,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,114,1.0680860001593828,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,115,1.063556200126186,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,116,1.215996199985966,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,117,1.1032358000520617,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,118,1.0265661000739783,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,119,1.0625249000731856,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,120,1.0854012998752296,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,121,1.2728834999725225,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,122,1.0997212999500334,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,123,1.1006076000630856,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,124,1.1531018000096085,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,125,1.1819398999214172,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,126,0.9915022999048232,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,127,1.14925769995898,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,128,1.0999731000047177,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,129,1.0965886998455971,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,130,1.0287536999676377,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,131,1.1227910001762211,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,132,1.1206700999755412,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,133,1.1598690000828356,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,134,1.0022621999960393,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,135,1.1006764001213014,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,136,1.1305963001213968,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,137,0.941843699896708,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,138,1.0504101999104023,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,139,1.167723000049591,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,140,1.098584999796003,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,141,1.182623199885711,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,142,0.9875649001915008,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,143,1.024085900047794,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,144,1.0986963000614196,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,145,1.056867599952966,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,146,1.096719899913296,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,147,1.1221273001283407,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,148,1.1013376000337305,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,149,1.0984581001102924,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,150,1.033096400089562,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,151,1.178769800113514,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,152,1.108688700012863,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,153,0.983839699998498,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,154,0.973752100020647,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,155,1.1763975000940263,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,156,1.063948699971661,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,157,1.0455543999560175,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,158,1.1301253999117762,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,159,1.0890045000705868,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,160,1.1467158999294045,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,161,1.0796227999962866,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,162,1.1185109000653028,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,163,0.939504399895668,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,164,1.2243550000712276,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,165,1.1947453001048416,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,166,1.174670600099489,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,167,1.090978099964559,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,168,1.209311299957335,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,169,1.1003515999764204,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,170,1.1484404001384974,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,171,1.177624100120738,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,172,1.0901744000148028,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,173,1.2040389999747276,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,174,1.1755301000084728,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,175,1.155966900056228,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,176,1.0715745000634342,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,177,1.024807200068608,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,178,1.1159828000236305,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,179,1.152385100023821,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,180,1.0465726999100298,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,181,1.0857575999107212,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,182,0.9932380998507142,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,183,1.1825211001560092,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,184,1.147080299910158,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,185,1.0942034001927825,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,186,1.2275949998293072,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,187,1.1273324000649154,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,188,1.1613535999786109,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,189,1.082462500082329,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,190,1.1253055999986827,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,191,1.186298199929297,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,192,1.1759021999314427,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,193,1.1090802000835538,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,194,1.1880322999786586,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,195,1.049089000094682,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,196,1.0922073000110686,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,197,1.0708147999830544,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,198,1.0497430998366326,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,199,1.078040099935606,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,3,NONPRIVATE-FRESH,PUBLIC,200,6000,stream,200,1.123085099970922,True,True,fresh_retrain,v7 B measured,,,,,0.0,,,0.0,0.0

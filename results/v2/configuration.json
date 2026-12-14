@@ -1,0 +1,22 @@
+{
+  "datasets": [
+    "Handwritten",
+    "BBCSport",
+    "Caltech101-7",
+    "OutdoorScene"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "workers": 4,
+  "n_shadows": 16,
+  "rates": [
+    0.01,
+    0.05,
+    0.1
+  ]
+}

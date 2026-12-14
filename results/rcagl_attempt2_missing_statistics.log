@@ -1,0 +1,15 @@
+Publication-ready MATLAB defaults loaded.
+MATLAB 24.2.0.2712019 (R2024b)
+{kmeans requires Statistics and Machine Learning Toolbox.
+
+Error in rcagl (line 22)
+[IDX,~] = kmeans(XU,m, 'MaxIter',100,'Replicates',10);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run_rcagl (line 65)
+                    [~,~,~,iterations,~,prediction] = rcagl(X, Y, m, lambda);
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run (line 112)
+evalin('caller', strcat(scriptStem, ';'));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

@@ -1,0 +1,8 @@
+dataset,seed,model,pipeline,strategy,prep,anchor_type,multiple,rho,g_scale,epsilon,T,alpha,dim,public_fraction,shift,study,status,n_anchors,m_cap_reason,chosen_m,n_train,n_never,n_shadows,relative_eigengap,selected
+OutdoorScene,3,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,0.001,50,0.2,False,lsc_alpha,complete,160,requested,,1612,539,16,0.10347588978039368,False
+OutdoorScene,3,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,0.01,50,0.2,False,lsc_alpha,complete,160,requested,,1612,539,16,0.09336004131739667,False
+OutdoorScene,3,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,0.1,50,0.2,False,lsc_alpha,complete,160,requested,,1612,539,16,0.04768879564826767,False
+OutdoorScene,3,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,1.0,50,0.2,False,lsc_alpha,complete,160,requested,,1612,539,16,0.2582260011441286,False
+OutdoorScene,3,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,10.0,50,0.2,False,lsc_alpha,complete,160,requested,,1612,539,16,0.405932861785012,False
+OutdoorScene,3,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,100.0,50,0.2,False,lsc_alpha,complete,160,requested,,1612,539,16,0.5977986526447114,False
+OutdoorScene,3,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,1000.0,50,0.2,False,lsc_alpha,complete,160,requested,,1612,539,16,0.6188601581537484,True

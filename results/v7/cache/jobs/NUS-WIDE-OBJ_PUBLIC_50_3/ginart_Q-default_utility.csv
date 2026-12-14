@@ -1,0 +1,2 @@
+dataset,seed,method,prep,n_anchors,n_train,acc,nmi,ari,epsilon_by_view,gamma,requested_width,widths_by_view,nominal_widths_by_view,width_reductions,minimum_leaf_sizes,leaf_sizes_by_view,leaf_caps,root_padding,fit_update_seconds,fit_label_seconds,converged,occupied_clusters
+NUS-WIDE-OBJ,3,Q-default,PUBLIC,620,18000,0.14205555555555555,0.12296554783108882,0.041061605873047004,"[0.25, 0.25, 0.25, 0.25, 0.25]",0.2,,,,0,,,0,0,17.126647799974307,0.030425400007516146,True,31

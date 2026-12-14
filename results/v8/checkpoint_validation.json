@@ -1,0 +1,24 @@
+{
+  "cells": 60,
+  "cases": 420,
+  "component_comparisons": 29680,
+  "unique_grid": true,
+  "mismatches": 0,
+  "probe_case_counts": {
+    "deleted_cohort_pending": 315,
+    "full": 105
+  },
+  "images_found": [],
+  "completed_phases": [
+    "snapshot",
+    "sanity",
+    "E1_independent_comparisons"
+  ],
+  "pending_phases": [
+    "E1_short_deleted_cohorts",
+    "E2",
+    "E3",
+    "E4",
+    "F"
+  ]
+}

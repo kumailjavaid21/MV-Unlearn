@@ -1,0 +1,8 @@
+xxxxxxxxx...........                                                     [100%]
+============================== warnings summary ===============================
+tests/test_v7_ginart_upstream_bugs.py::test_upstream_handles_small_leaves
+  D:\MAS_genAI\mvunlearn\third_party\deletion-efficient-kmeans\del_eff_kmeans.py:118: RuntimeWarning: invalid value encountered in divide
+    P = P / sum(P)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+11 passed, 9 xfailed, 1 warning in 0.93s

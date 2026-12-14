@@ -1,0 +1,13 @@
+{
+  "dataset": "Handwritten",
+  "method": "Q",
+  "implementation": "v8",
+  "seed": 0,
+  "mode": "rss",
+  "rss_after_fit": 270626816,
+  "logical_array_bytes_after_fit": 32167904,
+  "rss_after_50": 265433088,
+  "logical_array_bytes_after_50": 29111152,
+  "peak_rss_bytes": 295419904,
+  "elapsed_seconds": 21.915711300011026
+}

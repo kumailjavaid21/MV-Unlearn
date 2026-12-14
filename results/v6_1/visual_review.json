@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "figure": "random_capacity",
+  "png_sha256": "5cecb6e848722d2336dcd2f4b1e0e33801de5761052250f80bd18ece6b2f0968",
+  "pdf_sha256": "3e0b9bb1d7cea49cd34e31df544d13b986c508865c86bcd89d295feaf3bf18e0",
+  "notes": [
+    "Rendered PNG visually inspected: labels/units/legend/error bars are readable.",
+    "OutdoorScene 80c cap at m=322 is explicit.",
+    "Figure separates base-fit ACC from R-DELETE/MATCHED timing, with consistent colours/markers."
+  ]
+}

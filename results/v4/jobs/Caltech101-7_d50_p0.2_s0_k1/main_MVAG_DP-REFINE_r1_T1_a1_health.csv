@@ -1,0 +1,2 @@
+dataset,seed,model,strategy,rho,g_scale,n_anchors,epsilon,chosen_m,n_train,n_never,n_shadows,pipeline,dim,public_fraction,shift,T,alpha,m_cap_reason,study,status,acc,nmi,ari,occupied_clusters,effective_clusters,max_membership,converged,iterations,final_objective,seconds
+Caltech101-7,1,MVAG,DP-REFINE,1.0,0.0,35,7.786140424415112,,884,296,16,MVAG,50,0.2,False,1,1.0,5c,main,complete,0.5395927601809954,0.461345747147477,0.38819059596169814,7,7,0.4360743576655885,True,19,64.39814062954034,0.02364060003310442

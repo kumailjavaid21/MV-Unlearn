@@ -1,0 +1,9 @@
+{
+  "dataset": "NUS-WIDE-OBJ",
+  "method": "Q",
+  "implementation": "v8",
+  "seed": 2,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 473352987,
+  "elapsed_seconds": 596.216178900002
+}

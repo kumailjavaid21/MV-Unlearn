@@ -1,0 +1,9 @@
+{
+  "dataset": "YouTubeFace_sel_fea",
+  "method": "RANDOM",
+  "implementation": "v8",
+  "seed": 0,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 3931629710,
+  "elapsed_seconds": 20.652890599987586
+}

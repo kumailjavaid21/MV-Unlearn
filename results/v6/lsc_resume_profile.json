@@ -1,0 +1,22 @@
+[
+  {
+    "strategy": "NONPRIVATE",
+    "prep": "PUBLIC",
+    "alpha": 0.001,
+    "n": 128,
+    "q": 3100,
+    "density": 0.01684475806451613,
+    "encode_seconds": 2.0683494999539107,
+    "gram_seconds": 0.018092399928718805
+  },
+  {
+    "strategy": "RANDOM",
+    "prep": "DI",
+    "alpha": 1000.0,
+    "n": 128,
+    "q": 3100,
+    "density": 1.0,
+    "encode_seconds": 0.0072234999388456345,
+    "gram_seconds": 0.23402410000562668
+  }
+]

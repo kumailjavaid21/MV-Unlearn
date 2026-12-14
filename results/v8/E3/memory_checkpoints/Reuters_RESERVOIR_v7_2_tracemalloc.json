@@ -1,0 +1,9 @@
+{
+  "dataset": "Reuters",
+  "method": "RESERVOIR",
+  "implementation": "v7",
+  "seed": 2,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 213154978,
+  "elapsed_seconds": 3.3745028999983333
+}

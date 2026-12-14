@@ -1,0 +1,3 @@
+dataset,fusion_iterations_sum,fusion_iterations_size,eigen_calls_sum,eigen_calls_size,lloyd_iterations_all_starts_sum,lloyd_iterations_all_starts_size
+NUS-WIDE-OBJ,2000,2000,2000,2000,2000,2000
+Reuters,2000,2000,2000,2000,2000,2000

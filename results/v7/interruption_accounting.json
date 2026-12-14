@@ -1,0 +1,10 @@
+[
+  {
+    "stage": "C_memory",
+    "last_checkpoint_epoch": 1796573162.40388,
+    "resumed_epoch": 1796894475.0,
+    "last_checkpoint_utc": "2026-12-06T16:06:02.403880+00:00",
+    "resumed_utc": "2026-12-10T09:21:15+00:00",
+    "note": "Previous runner is no longer present and no termination timestamp was recorded. Excluding the unobserved checkpoint-to-resume window gives a lower bound on active wall time; any uncheckpointed execution within that window is unknown."
+  }
+]

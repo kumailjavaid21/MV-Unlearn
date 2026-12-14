@@ -1,0 +1,252 @@
+dataset,seed,method,prep,n_anchors,n_train,request_type,request,update_seconds,retrain_trigger,anchors_changed,path,timing_source,epsilon_by_view,requested_width,nominal_widths_by_view,widths_by_view,width_reductions,minimum_leaf_sizes,leaf_sizes_by_view,leaf_caps,root_padding
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,0,0.0163062999490648,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,1,0.0153342999983578,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,2,0.0154528999701142,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,3,0.0153053000103682,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,4,0.0299209000077098,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,5,0.0157248999457806,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,6,0.0147254997864365,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,7,0.0154033000580966,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,8,0.0151990000158548,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,9,0.015291400020942,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,10,0.0149818998761475,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,11,0.0151152999605983,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,12,0.0141453000251203,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,13,0.0296498001553118,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,14,0.0156311001628637,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,15,0.0157443999778479,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,16,0.0158214000985026,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,17,0.015540599822998,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,18,0.0143150999210774,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,19,0.030156800057739,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,20,0.0162663999944925,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,21,0.0146853998303413,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,22,0.0159874998498708,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,23,0.0153463000897318,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,24,0.015619299840182,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,25,0.0143188999500125,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,26,0.029841500101611,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,27,0.0148257999680936,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,28,0.0144432999659329,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,29,0.0257840000558644,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,30,0.0270962000358849,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,31,0.0151641000993549,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,32,0.0159667001571506,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,33,0.0144378000404685,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,34,0.0147769001778215,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,35,0.0115022000391036,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,36,0.0234616000670939,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,37,0.014720199862495,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,38,0.0158536999952048,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,39,0.0152809000574052,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,40,0.0152133000083267,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,41,0.0159936000127345,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,42,0.0160922000650316,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,43,0.0306106999050825,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,44,0.0159360999241471,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,45,0.0326876998879015,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,46,0.0161245998460799,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,47,0.0292168001178652,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,48,0.0145252998918294,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,single,49,0.0290049999020993,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,batch_5pct,0,0.0720177998300641,True,True,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,1,0.014163000043481588,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,2,0.014805899932980537,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,3,0.014037299901247025,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,4,0.027040000073611736,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,5,0.01370009989477694,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,6,0.014804800041019917,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,7,0.015028099995106459,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,8,0.013822299893945456,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,9,0.013694699853658676,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,10,0.013805400114506483,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,11,0.015121000120416284,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,12,0.03058950020931661,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,13,0.017895800061523914,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,14,0.016370100202038884,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,15,0.03197080013342202,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,16,0.015256399987265468,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,17,0.03526989999227226,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,18,0.022509800037369132,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,19,0.018546600127592683,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,20,0.016052499879151583,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,21,0.014658400090411305,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,22,0.03711930010467768,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,23,0.016444999957457185,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,24,0.01698240009136498,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,25,0.015560199972242117,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,26,0.016760499915108085,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,27,0.016708699986338615,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,28,0.015679100062698126,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,29,0.019301400054246187,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,30,0.014732500072568655,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,31,0.016191399889066815,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,32,0.014739100122824311,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,33,0.01492389990016818,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,34,0.01458640000782907,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,35,0.015856500016525388,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,36,0.014137399848550558,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,37,0.014361199922859669,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,38,0.014766399981454015,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,39,0.014072200050577521,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,40,0.015547000104561448,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,41,0.04089709999971092,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,42,0.016834000125527382,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,43,0.015410599997267127,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,44,0.01457910006865859,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,45,0.0143716000020504,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,46,0.039238500175997615,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,47,0.04101489996537566,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,48,0.013895499985665083,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,49,0.013802999863401055,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,50,0.013978499919176102,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,51,0.014636500040069222,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,52,0.014682999812066555,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,53,0.037924799835309386,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,54,0.014089900068938732,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,55,0.015161599963903427,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,56,0.016429000068455935,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,57,0.014617200009524822,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,58,0.013625799911096692,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,59,0.014844000106677413,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,60,0.012749000219628215,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,61,0.012906600022688508,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,62,0.014211100060492754,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,63,0.014944199938327074,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,64,0.01459860010072589,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,65,0.01417709980159998,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,66,0.013854800025001168,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,67,0.016223300015553832,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,68,0.015836399979889393,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,69,0.014546900056302547,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,70,0.013358799973502755,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,71,0.013731200015172362,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,72,0.013947000028565526,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,73,0.0143134999088943,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,74,0.015843500150367618,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,75,0.0391950998455286,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,76,0.013758799992501736,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,77,0.013618400087580085,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,78,0.04070250014774501,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,79,0.017240999964997172,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,80,0.014344700146466494,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,81,0.038320599822327495,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,82,0.014269799925386906,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,83,0.013770000077784061,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,84,0.04603619989939034,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,85,0.040540399961173534,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,86,0.013996699824929237,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,87,0.0559791000559926,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,88,0.016258100047707558,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,89,0.013859399827197194,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,90,0.016579299932345748,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,91,0.017166699981316924,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,92,0.01697650016285479,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,93,0.014805099926888943,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,94,0.04712949995882809,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,95,0.014603600138798356,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,96,0.04629259998910129,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,97,0.015081499936059117,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,98,0.04964789981022477,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,99,0.013431200059130788,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,100,0.016832099994644523,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,101,0.01663560001179576,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,102,0.014834200032055378,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,103,0.04908049991354346,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,104,0.01644610008224845,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,105,0.055184399941936135,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,106,0.016042300034314394,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,107,0.014219199772924185,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,108,0.030071299988776445,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,109,0.014868499943986535,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,110,0.03060290007852018,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,111,0.01705919997766614,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,112,0.0492147000040859,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,113,0.04881420009769499,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,114,0.045133200008422136,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,115,0.014511500019580126,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,116,0.014009099919348955,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,117,0.015982700046151876,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,118,0.01541729993186891,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,119,0.04797299997881055,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,120,0.054179499857127666,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,121,0.013847400201484561,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,122,0.013469799887388945,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,123,0.017272199969738722,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,124,0.01684860000386834,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,125,0.016158999875187874,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,126,0.016027499921619892,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,127,0.01413020002655685,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,128,0.016020199982449412,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,129,0.01704910001717508,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,130,0.017091399990022182,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,131,0.014702799962833524,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,132,0.01172389998100698,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,133,0.015524499816820025,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,134,0.013801000081002712,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,135,0.05335550010204315,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,136,0.016980799846351147,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,137,0.051369599997997284,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,138,0.014961600070819259,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,139,0.014955499907955527,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,140,0.014145900029689074,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,141,0.013919699937105179,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,142,0.01644409983418882,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,143,0.014231499982997775,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,144,0.015760499984025955,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,145,0.01499590021558106,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,146,0.016010099789127707,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,147,0.012701299972832203,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,148,0.014070299919694662,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,149,0.013914900133386254,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,150,0.014405500143766403,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,151,0.013673600042238832,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,152,0.012263600016012788,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,153,0.015973399858921766,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,154,0.01619230001233518,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,155,0.01701309997588396,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,156,0.017507599899545312,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,157,0.015332899987697601,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,158,0.013516899896785617,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,159,0.013889699941501021,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,160,0.01382500003091991,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,161,0.06414320017211139,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,162,0.01785199996083975,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,163,0.053595400182530284,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,164,0.01586929988116026,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,165,0.015169299906119704,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,166,0.015477200038731098,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,167,0.013619299978017807,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,168,0.012839500093832612,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,169,0.01558749983087182,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,170,0.01607710006646812,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,171,0.01705919997766614,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,172,0.014824999962002039,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,173,0.014737899880856276,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,174,0.013810700038447976,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,175,0.015352899907156825,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,176,0.01690929988399148,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,177,0.015227399999275804,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,178,0.014847200131043792,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,179,0.01586070004850626,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,180,0.0159789000172168,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,181,0.016116200014948845,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,182,0.015045500127598643,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,183,0.01539659989066422,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,184,0.0161423000972718,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,185,0.01522670011036098,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,186,0.015109200030565262,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,187,0.014339499874040484,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,188,0.016100900014862418,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,189,0.05390259996056557,True,True,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,190,0.01404720009304583,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,191,0.016141299856826663,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,192,0.015731799881905317,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,193,0.016625099815428257,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,194,0.01498660002835095,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,195,0.014019800117239356,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,196,0.013166300021111965,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,197,0.016042100032791495,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,198,0.016646099975332618,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,199,0.016615499975159764,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Handwritten,3,RANDOM-PUBLIC,PUBLIC,200,1200,stream,200,0.013890000060200691,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0

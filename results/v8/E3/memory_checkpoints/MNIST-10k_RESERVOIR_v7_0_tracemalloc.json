@@ -1,0 +1,9 @@
+{
+  "dataset": "MNIST-10k",
+  "method": "RESERVOIR",
+  "implementation": "v7",
+  "seed": 0,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 85240403,
+  "elapsed_seconds": 6.46022969999467
+}

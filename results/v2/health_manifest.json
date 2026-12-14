@@ -1,0 +1,24 @@
+{
+  "datasets": [
+    "Handwritten",
+    "BBCSport",
+    "Caltech101-7",
+    "OutdoorScene"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checksums": {
+    "Handwritten.mat": "6092a69891afa22785bffd5a4348f52d49a764aa5d40751ec2c4dc0f6ed48a44",
+    "BBCSport.mat": "98dbf2c405c132cc7e6558fd5da904626e7069915c510392e71baeaf4925d708",
+    "Caltech101-7.mat": "47ad154415474857dcc9ab9a03b507705cd96f821c5c889e7fa576e505cea78e",
+    "OutdoorScene.mat": "dbe0406747008da96b88e9c3bfda166369acd883c92d93704ac1c458ab3b0498"
+  },
+  "wall_seconds": 44.173739900114015,
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "threads": 1
+}

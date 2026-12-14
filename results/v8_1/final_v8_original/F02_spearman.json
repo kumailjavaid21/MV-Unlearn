@@ -1,0 +1,7 @@
+{
+  "spearman_rho": 0.7099214377359656,
+  "p_value": 4.736921533365805e-08,
+  "n": 45,
+  "predictor": "anchors_per_sample",
+  "source": "results/v6/capacity_law_cells.csv"
+}

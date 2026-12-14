@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,multiple,n_anchors,requested_m,n_train,m_cap_reason,acc,nmi,ari,method,update_mean_seconds,update_median_seconds,anchor_hit_fraction,expected_anchor_hit_fraction,n_requests,elapsed_seconds,source
+OutdoorScene,9,NONPRIVATE,PUBLIC,80,322,640,1612,train_floor_n_over_5,0.5800248138957816,0.5336671353548486,0.40282032182195177,MATCHED-RETRAIN,0.19319344399496913,0.19190579990390688,0.0,0.0,50,11.399254099931568,"v6 build, scope=target"

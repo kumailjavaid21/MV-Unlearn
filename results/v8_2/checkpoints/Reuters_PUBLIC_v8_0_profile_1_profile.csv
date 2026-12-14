@@ -1,0 +1,885 @@
+dataset,method,implementation,seed,window,n_requests,file,line,function,primitive_calls,calls,self_ms,cumulative_ms,cumulative_ms_per_request
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,1426,fit,200,200,4.976400000000001,467.62050000000005,2.3381025
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,868,_check_params_vs_input,200,200,0.3325,9.564000000000002,0.04782000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\pairwise.py,391,_euclidean_distances,3600,3600,22.622200000000003,126.94720000000001,0.6347360000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,648,_check_params,600,600,0.7301,0.9689000000000001,0.004844500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\extmath.py,153,safe_sparse_dot,3600,3600,9.217400000000001,15.608600000000001,0.078043
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\extmath.py,47,row_norms,5876,5876,14.8544,52.7417,0.2637085
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,623,_kmeans_single_lloyd,600,600,30.125700000000002,67.7595,0.33879750000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,81,fork_owned,200,200,2.6998,16.9751,0.0848755
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v5\graph.py,69,downstream,200,200,213.09050000000002,885.5727,4.4278635
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,955,_init_centroids,600,600,0.9067000000000001,321.79650000000004,1.6089825000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v6\graph.py,16,rows,1000,1000,12.911200000000001,116.6649,0.5833245
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v6\graph.py,58,cost_features,200,200,0.8472000000000001,1.6351,0.0081755
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,910,_check_mkl_vcomp,200,200,0.3904,0.5428000000000001,0.0027140000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,174,_kmeans_plusplus,600,600,32.802200000000006,320.46360000000004,1.6023180000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v3\graph.py,44,fusion,200,200,30.197900000000004,47.3507,0.2367535
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v5\graph.py,25,gather,1000,1000,10.7323,12.8389,0.0641945
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v6\statistics.py,7,_cross,3000,3000,16.8583,17.6189,0.0880945
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,119,incremental,200,200,1.1957,1083.058,5.41529
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,151,row_delete_owned,200,200,4.8666,1133.9546,5.669773
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\models.py,61,delete,200,200,1.4915,1138.4963,5.6924815
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_tags.py,298,get_tags,200,200,0.0795,1.4234,0.007117
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,602,restore_original_limits,600,600,1.0733000000000001,2.8374,0.014187
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,699,_set_threadpool_limits,600,600,0.9311,2.1759,0.0108795
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\parallel.py,169,wrapper,600,600,1.4089,84.37400000000001,0.42187
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,119,info,1800,1800,2.1843000000000004,6.840000000000001,0.0342
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<string>,2,__init__,200,200,0.09020000000000002,0.11520000000000001,0.000576
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,132,num_threads,1800,1800,0.44980000000000003,2.6854,0.013427
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,581,__init__,600,600,0.7518,11.5785,0.0578925
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_tags.py,133,<lambda>,200,200,0.025,0.025,0.000125
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,126,<dictcomp>,1800,1800,1.5092,1.5092,0.007546000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,827,info,600,600,0.2401,7.681900000000001,0.038409500000000006
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,870,limit,600,600,0.4109,11.989400000000002,0.05994700000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\parallel.py,150,_get_threadpool_controller,600,600,0.0909,0.0909,0.0004545
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,190,get_num_threads,1200,1200,0.8846,1.7864,0.008932
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,493,get_num_threads,600,600,0.35840000000000005,0.44920000000000004,0.002246
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,497,set_num_threads,600,600,0.36010000000000003,0.42910000000000004,0.0021455000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,156,_get_symbol,3600,3600,1.3446,2.2077,0.0110385
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,196,set_num_threads,2400,2400,1.2739,2.5798,0.012899
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,669,<dictcomp>,600,600,0.15250000000000002,0.15250000000000002,0.0007625000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,589,__enter__,600,600,0.0472,0.0472,0.000236
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,592,__exit__,600,600,0.24070000000000003,3.0781,0.0153905
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,829,<listcomp>,600,600,0.6018,7.4418,0.037209
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\extmath.py,1212,stable_cumsum,3000,3000,8.2681,118.799,0.593995
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,849,__init__,200,200,0.21610000000000001,0.21610000000000001,0.0010805
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,1180,__sklearn_tags__,200,200,0.13,1.3439,0.006719500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,1377,__init__,200,200,0.2586,0.47470000000000007,0.0023735
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,279,_tolerance,200,200,0.4882,8.6559,0.043279500000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,1403,_check_params_vs_input,200,200,0.17320000000000002,9.737200000000001,0.04868600000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v6\graph.py,50,_statistics,200,200,39.607000000000006,60.99,0.30495
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\audit.py,103,capture,200,200,0.4867,73.92880000000001,0.36964400000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v5\graph.py,23,__init__,1000,1000,0.1707,0.1707,0.0008535
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v5\graph.py,92,<genexpr>,2000,2000,0.9171,0.9171,0.0045855
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v5\graph.py,76,<listcomp>,200,200,0.4265,18.5706,0.09285299999999999
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v6\statistics.py,21,cross_statistics,3000,3000,3.4194000000000004,21.292400000000004,0.10646200000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v5\graph.py,91,_nearest,1000,1000,1.1430000000000002,17.003300000000003,0.08501650000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v5\graph.py,37,width,1000,1000,0.42110000000000003,0.42110000000000003,0.0021055
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v6\graph.py,37,_rows,1000,1000,1.0343000000000002,134.70250000000001,0.6735125000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v6\graph.py,59,<genexpr>,1200,1200,0.19810000000000003,0.19810000000000003,0.0009905
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numba\core\serialize.py,30,_numba_unpickle,3000,3000,0.7606,0.7606,0.0038030000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,88,<listcomp>,200,200,0.5177,0.6884,0.003442
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,154,<genexpr>,400,400,0.1565,0.1565,0.0007825
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,21,cache_depth,1000,1000,0.24290000000000003,0.24290000000000003,0.0012145
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,120,<listcomp>,200,200,0.4036,135.1061,0.6755305
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,169,<genexpr>,200,200,0.1618,0.1618,0.000809
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\models.py,64,<genexpr>,400,400,0.40030000000000004,0.46120000000000005,0.0023060000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,84,<listcomp>,200,200,0.272,1.9262000000000001,0.009631
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,97,<listcomp>,200,200,0.031100000000000003,0.031100000000000003,0.0001555
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\models.py,79,<genexpr>,400,400,0.1511,0.1511,0.0007555000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,91,<listcomp>,200,200,0.15120000000000003,0.15120000000000003,0.0007560000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\models.py,31,deleted_,200,200,0.03590000000000001,0.03590000000000001,0.00017950000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,98,<dictcomp>,200,200,0.15800000000000003,0.15800000000000003,0.0007900000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,84,gc_event,10,10,0.0122,0.013000000000000001,6.500000000000001e-05
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,146,capture,200,200,0.6997,18.967100000000002,0.09483550000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,119,capture,1400,1400,1.2709000000000001,20.361,0.101805
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,137,capture,600,600,0.7818,85.21880000000002,0.4260940000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,129,capture,200,200,0.32880000000000004,74.30890000000001,0.37154450000000006
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,97,capture,1000,1000,1.3731000000000002,14.475700000000002,0.07237850000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\enum.py,193,__get__,9876,9876,2.7617000000000003,3.7408,0.018704000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,65,_recreate_cm,200,200,0.0184,0.0184,9.2e-05
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py,332,decode,200,200,0.37170000000000003,2.2051000000000003,0.0110255
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py,22,decode,200,200,0.1676,0.49269999999999997,0.0024635
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,78,inner,200,200,0.2928,8.4195,0.042097499999999996
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\enum.py,688,__call__,2000,2000,0.7006,0.9918000000000001,0.004959000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,132,__enter__,3800,3800,1.3071000000000002,5.2546,0.026273
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\warnings.py,441,__init__,200,200,0.0951,0.0951,0.0004755
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\warnings.py,166,simplefilter,200,200,0.16770000000000002,0.5995,0.0029975
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,104,__init__,3800,3800,2.3249,2.7645,0.0138225
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,299,helper,3800,3800,1.4553,4.2198,0.021099
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\warnings.py,182,_add_filter,200,200,0.26670000000000005,0.4197,0.0020985
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\warnings.py,488,__exit__,200,200,0.1279,0.1439,0.0007195
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\enum.py,1257,value,9876,9876,0.9791000000000001,0.9791000000000001,0.0048955000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,141,__exit__,3800,3800,1.8741,5.998200000000001,0.029991000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\einsumfunc.py,1009,einsum,5876,5876,1.9197000000000002,10.4113,0.052056500000000006
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\enum.py,1095,__new__,2000,2000,0.28900000000000003,0.28900000000000003,0.001445
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,56,parse_parts,200,200,0.5650000000000001,0.8638000000000001,0.004319000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\warnings.py,467,__enter__,200,200,0.24580000000000002,0.2726,0.001363
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,484,_parse_args,200,200,0.45460000000000006,1.4274,0.007137
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2331,_signature_from_function,200,200,2.7019,8.4854,0.042427
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2435,_signature_from_callable,200,200,1.072,10.026200000000001,0.05013100000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py,299,loads,200,200,0.272,2.5836,0.012918
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,147,splitroot,200,200,0.18000000000000002,0.18000000000000002,0.0009000000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\copy.py,259,_reconstruct,200,200,0.2878,0.6056000000000001,0.0030280000000000007
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\getlimits.py,685,__init__,6000,6000,3.6691000000000003,3.6691000000000003,0.0183455
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,33,seterr,6800,6800,7.153600000000001,14.3671,0.0718355
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\copy.py,66,copy,200,200,0.5787,1.6744,0.008372000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\copyreg.py,104,__newobj__,200,200,0.0961,0.1438,0.000719
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,515,_from_parsed_parts,200,200,0.1206,0.1717,0.0008585
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,765,__truediv__,200,200,0.09780000000000001,2.1897,0.010948500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,1036,open,200,200,0.12040000000000001,10.4732,0.052366
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,1053,read_text,200,200,0.41240000000000004,18.0971,0.09048550000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py,343,raw_decode,200,200,1.5637,1.5637,0.0078185
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,523,_format_parsed_parts,200,200,0.16440000000000002,0.2192,0.001096
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\random.py,800,getrandbits,200,200,0.25370000000000004,0.5194000000000001,0.0025970000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,536,__str__,200,200,0.3325,0.5517,0.0027584999999999997
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,530,_make_child,200,200,0.4289,2.0919000000000003,0.010459500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numerictypes.py,357,issubdtype,10800,10800,6.0499,13.624200000000002,0.06812100000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,94,join_parsed_parts,200,200,0.06390000000000001,0.06390000000000001,0.00031950000000000007
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,546,__fspath__,200,200,0.0993,0.651,0.003255
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,622,name,200,200,0.1129,0.12880000000000003,0.0006440000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\getlimits.py,709,max,3000,3000,0.5453000000000001,0.5453000000000001,0.0027265000000000006
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3385,mean,200,200,0.19830000000000003,1.6067000000000002,0.0080335
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3654,var,200,200,0.3104,6.3436,0.031718
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,71,_wrapreduction,16000,16000,13.8417,41.709900000000005,0.20854950000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,40,_wrapit,2076,2076,2.2358000000000002,3.9218000000000006,0.019609
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,67,zeros_like,600,600,1.4235,1.7804000000000002,0.008902
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,136,ones,200,200,0.47550000000000003,0.5855000000000001,0.002927500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2170,allclose,3000,3000,5.7102,89.5096,0.44754800000000006
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,346,where,2076,2076,0.2546,0.2546,0.001273
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,1080,copyto,3298,3298,0.3813,0.3813,0.0019064999999999998
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,1393,may_share_memory,200,200,0.0239,0.0239,0.0001195
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,274,full,1498,1498,2.0606999999999998,2.7299,0.013649500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,90,_clip,3000,3000,4.3837,4.3837,0.0219185
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,1855,isscalar,400,400,0.2077,0.2371,0.0011855
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,85,empty_like,3600,3600,0.29140000000000005,0.29140000000000005,0.0014570000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,503,can_cast,6000,6000,0.539,0.539,0.0026950000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,669,result_type,3000,3000,0.29100000000000004,0.29100000000000004,0.0014550000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,63,_zeros_like_dispatcher,600,600,0.07170000000000001,0.07170000000000001,0.0003585000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,337,_full_like_dispatcher,1000,1000,0.1139,0.1139,0.0005695
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,153,concatenate,200,200,0.0283,0.0283,0.0001415
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1140,argmax,2076,2076,1.1557000000000002,6.8475,0.034237500000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1236,argmin,3000,3000,1.7692,5.116600000000001,0.025583000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,200,reshape,3600,3600,1.3465,4.9462,0.024731
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,423,repeat,1000,1000,0.5030000000000001,2.0015,0.0100075
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2100,clip,3000,3000,1.4085,8.3092,0.041546
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,67,_count_reduce_items,600,600,1.0127000000000002,1.1465,0.005732500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2249,isclose,3000,3000,11.8361,73.3888,0.366944
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2378,array_equal,2076,2076,2.6624,6.2753000000000005,0.0313765
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,101,_mean,400,400,1.5056000000000003,4.0911,0.0204555
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,135,_var,200,200,2.8031,6.033200000000001,0.030166000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\getlimits.py,484,__new__,1200,1200,0.40540000000000004,0.5690000000000001,0.0028450000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\twodim_base.py,234,diag,200,200,0.29,0.8150000000000001,0.0040750000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\index_tricks.py,34,ix_,5000,5000,11.128400000000001,27.0119,0.1350595
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\linalg\linalg.py,2383,norm,200,200,1.0113,1.8176,0.009088
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\arraysetops.py,138,unique,400,400,0.4067,2.8239,0.0141195
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\arraysetops.py,323,_unique1d,400,400,1.7488,2.1856000000000004,0.010928000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2669,__init__,2000,2000,2.0858,3.5614000000000003,0.017807000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,264,get_index_dtype,3000,3000,12.536200000000001,18.789800000000003,0.09394900000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,381,_coo_to_compressed,1000,1000,4.287,17.6521,0.0882605
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,735,unwrap,200,200,0.24700000000000005,0.35140000000000005,0.0017570000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,118,_getnnz,7980,7980,1.6071000000000002,1.6071000000000002,0.008035500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,167,get_annotations,200,200,0.24200000000000002,0.3532,0.001766
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\_lib\_util.py,410,_asarray_validated,200,200,0.4025,2.2609000000000004,0.011304500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2955,__init__,200,200,0.745,1.3908,0.006954
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,452,_no_nep50_warning,7200,7200,2.1031999999999997,4.6012,0.023006000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,435,__exit__,3400,3400,1.8131000000000002,7.905800000000001,0.03952900000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2166,_allclose_dispatcher,3000,3000,0.28900000000000003,0.28900000000000003,0.001445
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2245,_isclose_dispatcher,3000,3000,0.2653,0.2653,0.0013265
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2374,_array_equal_dispatcher,2076,2076,0.2034,0.2034,0.001017
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1136,_argmax_dispatcher,2076,2076,0.22460000000000002,0.22460000000000002,0.001123
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1232,_argmin_dispatcher,3000,3000,0.386,0.386,0.00193
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1328,_searchsorted_dispatcher,3000,3000,0.3068,0.3068,0.001534
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1695,_trace_dispatcher,200,200,0.022400000000000003,0.022400000000000003,0.00011200000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,53,_wrapfunc,18676,18676,9.1807,31.507199999999997,0.15753599999999998
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\type_check.py,302,iscomplexobj,200,200,0.13640000000000002,0.15910000000000002,0.0007955000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2177,sum,3200,3200,2.4384,11.4832,0.057416
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1565,diagonal,200,200,0.20610000000000003,0.45180000000000003,0.002259
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1700,trace,200,200,0.13460000000000003,0.5879,0.0029395
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2330,within_tol,3000,3000,10.8451,39.04990000000001,0.19524950000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,132,geterr,6800,6800,4.876200000000001,5.2704,0.026352
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numerictypes.py,283,issubclass_,21600,21600,4.962700000000001,6.9594000000000005,0.034797
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2421,all,9000,9000,3.8844000000000003,29.7181,0.1485905
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2692,max,3800,3800,1.6946,8.806700000000001,0.0440335
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,72,<dictcomp>,16000,16000,4.8329,4.8329,0.024164500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,39,_amax,2000,2000,0.48050000000000004,2.7568,0.013784000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,43,_amin,2000,2000,0.4244,2.0571,0.010285500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,47,_sum,12476,12476,2.4727,13.9076,0.069538
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1332,searchsorted,3000,3000,1.1900000000000002,5.0726,0.025363000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2512,cumsum,3000,3000,1.3333000000000002,7.919800000000001,0.03959900000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,341,full_like,1000,1000,1.8979000000000001,2.1069,0.0105345
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3176,ndim,2000,2000,0.2579,0.2579,0.0012895
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,61,_all,11276,11276,2.9033,12.2813,0.0614065
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,195,_reshape_dispatcher,3600,3600,0.36550000000000005,0.36550000000000005,0.0018275000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,419,_repeat_dispatcher,1000,1000,0.09690000000000001,0.09690000000000001,0.00048450000000000007
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1561,_diagonal_dispatcher,200,200,0.018900000000000004,0.018900000000000004,9.450000000000002e-05
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3172,_ndim_dispatcher,2000,2000,0.1935,0.1935,0.0009675
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2096,_clip_dispatcher,3000,3000,0.2974,0.2974,0.001487
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2172,_sum_dispatcher,3200,3200,0.32220000000000004,0.32220000000000004,0.0016110000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2416,_all_dispatcher,9000,9000,0.9424,0.9424,0.004712
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2508,_cumsum_dispatcher,3000,3000,0.3441,0.3441,0.0017205
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2687,_max_dispatcher,3800,3800,0.35710000000000003,0.35710000000000003,0.0017855000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3380,_mean_dispatcher,200,200,0.0291,0.0291,0.0001455
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3649,_var_dispatcher,200,200,0.029,0.029,0.000145
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,426,__init__,3200,3200,0.5406,0.5406,0.0027029999999999997
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,430,__enter__,3400,3400,1.9032,10.1776,0.050888
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\getlimits.py,696,min,3000,3000,0.7789,0.7789,0.0038945000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\einsumfunc.py,1001,_einsum_dispatcher,29380,29380,2.7023,2.7023,0.013511500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\type_check.py,205,_is_type_dispatcher,200,200,0.020700000000000003,0.020700000000000003,0.00010350000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\index_tricks.py,30,_ix__dispatcher,5000,5000,0.529,0.529,0.002645
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\linalg\linalg.py,2379,_norm_dispatcher,200,200,0.027000000000000003,0.027000000000000003,0.00013500000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\twodim_base.py,230,_diag_dispatcher,200,200,0.0246,0.0246,0.000123
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\typing.py,2287,cast,200,200,0.020600000000000004,0.020600000000000004,0.00010300000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\function_base.py,564,asarray_chkfinite,200,200,0.7934000000000001,1.4885,0.0074424999999999995
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\arraysetops.py,125,_unpack_tuple,400,400,0.1505,0.19150000000000003,0.0009575000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\arraysetops.py,133,_unique_dispatcher,400,400,0.0546,0.0546,0.000273
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,96,to_native,1000,1000,0.2543,0.2543,0.0012715
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,372,isshape,2000,2000,1.0353,2.7361,0.0136805
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\_lib\_util.py,141,_prune_array,3990,3990,0.9135,0.9135,0.0045674999999999995
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\ma\core.py,6485,isMaskedArray,200,200,0.0704,0.0907,0.0004535
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,378,isfunction,400,400,0.08230000000000001,0.1055,0.0005275
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,112,getdtype,1000,1000,0.9638,0.9638,0.004819
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,350,isintlike,2000,2000,1.1144,1.5658,0.007829000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2722,name,5800,5800,0.4061,0.4061,0.0020305
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2734,kind,3600,3600,0.23120000000000002,0.23120000000000002,0.0011560000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,3015,parameters,200,200,0.0194,0.0194,9.7e-05
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,3261,signature,200,200,0.1282,10.3115,0.051557500000000006
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,3002,<genexpr>,2200,2200,0.47950000000000004,0.6458,0.003229
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,3007,from_callable,200,200,0.1571,10.183300000000001,0.0509165
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_base.py,138,__init__,2000,2000,1.0814000000000001,1.309,0.006545
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\blas.py,395,getter,200,200,0.25560000000000005,0.3773,0.0018865000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,142,getdata,1000,1000,0.5666,1.6566,0.008283
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,202,_get_param_names,200,200,0.8944000000000001,12.9283,0.0646415
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1109,prune,1995,1995,4.2815,9.3894,0.046947
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,166,check_format,1000,1000,2.0776000000000003,6.946000000000001,0.034730000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,165,_getnnz,2000,2000,1.8812000000000002,5.4945,0.0274725
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2380,_get_feature_names,200,200,0.1225,0.28509999999999996,0.0014255
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,202,_check,1000,1000,4.6864,22.7752,0.113876
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\_lib\_util.py,1203,wrapper,200,200,1.1786,73.0374,0.36518700000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,90,_assert_all_finite,200,200,1.32,6.1742,0.030871
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,444,check_shape,2000,2000,3.1200000000000006,6.540500000000001,0.0327025
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,30,__init__,1000,1000,3.7746000000000004,44.36950000000001,0.22184750000000006
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,30,__init__,1000,1000,3.9783000000000004,94.86070000000001,0.47430350000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2790,_check_n_features,200,200,0.1102,0.5384000000000001,0.0026920000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\lapack.py,1059,_check_work_float,400,400,0.3439,0.3439,0.0017194999999999999
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\_decomp.py,284,eigh,200,200,67.1031,71.7548,0.35877400000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2128,_check_sample_weight,200,200,0.41020000000000006,2.7805,0.0139025
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2845,validate_data,200,200,0.8783000000000001,16.608400000000003,0.08304200000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,447,_check_params,400,400,0.3503,0.9046000000000001,0.004523
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,233,get_params,200,200,0.6308,13.764700000000001,0.06882350000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,381,_num_samples,400,400,1.0149,2.1616,0.010808
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,328,_num_features,200,200,0.3467,0.4282,0.002141
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2697,_check_feature_names,200,200,0.1164,0.42040000000000005,0.002102
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,486,__contains__,1200,1200,1.3289,2.5723,0.0128615
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,734,check_array,200,200,2.1385,13.299700000000001,0.0664985
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,104,make_constraint,2400,2400,1.9137000000000002,6.6067,0.0330335
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,28,validate_parameter_constraints,200,200,1.6147000000000002,14.644300000000001,0.07322150000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\common\_aliases.py,594,isdtype,200,400,0.49510000000000004,1.1762000000000001,0.005881000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,477,<genexpr>,6000,6000,0.6774000000000001,0.6774000000000001,0.0033870000000000007
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_base.py,94,ndim,2000,2000,0.44760000000000005,0.5752,0.002876
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_base.py,365,nnz,9980,9980,2.2819000000000003,9.383500000000002,0.04691750000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_base.py,98,_shape_as_2d,4990,4990,1.1719,1.4718,0.007359
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_base.py,1532,_get_index_dtype,3000,3000,3.4571,23.656200000000002,0.11828100000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1069,has_sorted_indices,995,995,0.624,1.1283,0.005641500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1025,has_canonical_format,1000,1000,1.1944,2.1433000000000004,0.010716500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1054,sum_duplicates,1000,1000,1.6516,13.142100000000001,0.0657105
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,472,<genexpr>,6000,6000,1.1553000000000002,1.4600000000000002,0.007300000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\_lib\_sparse.py,10,issparse,31276,31276,5.512700000000001,21.904200000000003,0.10952100000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\lapack.py,1025,_compute_lwork,200,200,0.8006000000000001,1.5268,0.007633999999999999
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_csr.py,127,_swap,5990,5990,0.4441,0.4441,0.0022205
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1048,has_canonical_format,1995,1995,0.5252000000000001,0.6626000000000001,0.0033130000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_data.py,24,dtype,1000,1000,0.1388,0.1388,0.0006940000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_data.py,21,__init__,2000,2000,0.6396999999999999,1.9487,0.0097435
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1085,has_sorted_indices,1995,1995,0.3027,0.3027,0.0015135
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_matrix.py,13,_coo_container,1000,1000,1.2578,1.8376000000000001,0.009188
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_matrix.py,65,get_shape,8000,8000,0.7765000000000001,0.7765000000000001,0.0038825000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1101,sort_indices,995,995,0.8704000000000001,2.9034,0.014517
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,60,<genexpr>,3000,3000,0.5915,0.935,0.004675
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,168,<genexpr>,6000,6000,0.9869,1.1931,0.0059655
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,215,<genexpr>,3000,3000,0.5364,0.7655,0.0038274999999999997
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\lapack.py,1055,<genexpr>,600,600,0.24350000000000002,0.5874,0.0029370000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,172,<genexpr>,6000,6000,0.6461,0.6461,0.0032305
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,1348,wrapper,200,200,1.1177000000000001,500.2021,2.5010105
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\_misc.py,181,_datacopied,200,200,0.0313,0.0313,0.0001565
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,463,_validate_params,200,200,0.3113,28.7203,0.14360150000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,127,_check_array_api_dispatch,200,200,0.027700000000000002,0.027700000000000002,0.0001385
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\_decomp.py,503,<genexpr>,600,600,0.11920000000000001,0.11920000000000001,0.0005960000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\_config.py,233,config_context,400,400,0.3658,1.6953,0.0084765
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,834,__sklearn_tags__,200,200,0.19710000000000003,1.2139000000000002,0.006069500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\_config.py,63,set_config,400,400,0.7655,1.1238000000000001,0.005619000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\_config.py,27,_get_threadlocal_config,14876,14876,3.3669000000000002,5.0019,0.0250095
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,305,_is_arraylike,400,400,0.19140000000000001,0.5762,0.0028810000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,231,<listcomp>,200,200,0.2311,0.33740000000000003,0.0016870000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,664,__sklearn_tags__,200,200,0.1132,0.9016000000000001,0.004508000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\_config.py,35,get_config,14476,14476,5.03,11.446900000000001,0.05723450000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,216,<listcomp>,200,200,0.7467000000000001,1.0047000000000001,0.005023500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,454,__sklearn_tags__,200,200,0.3249,0.7884000000000001,0.003942
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,368,is_satisfied_by,600,600,0.18800000000000003,0.22180000000000002,0.0011090000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,573,<genexpr>,400,400,0.0775,0.7266000000000001,0.003633000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,572,is_satisfied_by,200,200,0.13460000000000003,0.9269000000000001,0.004634500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,597,<genexpr>,400,400,0.11040000000000001,0.1641,0.0008204999999999999
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,564,__init__,200,200,0.43600000000000005,1.3353,0.006676499999999999
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,589,__init__,200,200,0.3526,0.5728000000000001,0.0028640000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,313,_is_arraylike_not_scalar,400,400,0.2534,1.0667,0.0053335
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,296,__init__,1000,1000,0.32930000000000004,0.42810000000000004,0.0021405
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,681,_check_estimator_name,200,200,0.08960000000000001,0.11460000000000001,0.000573
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,729,_is_extension_array_dtype,200,200,0.069,0.10030000000000001,0.0005015000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,613,__init__,200,200,0.27990000000000004,0.9064,0.004532
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,264,__init__,2600,2600,0.2929,0.2929,0.0014644999999999999
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,75,<listcomp>,1800,1800,0.6448,7.2515,0.0362575
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,300,is_satisfied_by,200,200,0.0425,0.053700000000000005,0.0002685
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,502,is_satisfied_by,1200,1200,0.5326000000000001,4.5219000000000005,0.0226095
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,438,__init__,400,400,0.2635,1.2213,0.0061065
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2344,_is_pandas_df,600,600,0.2854,0.3406,0.001703
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,596,is_satisfied_by,200,200,0.26010000000000005,0.4914,0.002457
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,622,<genexpr>,400,400,0.0696,0.6712,0.003356
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,621,is_satisfied_by,200,200,0.11930000000000002,0.8491000000000001,0.0042455
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,318,_use_interchange_protocol,400,400,0.19130000000000003,0.41850000000000004,0.0020925
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,671,_ensure_no_complex_data,200,200,0.10800000000000001,0.1484,0.000742
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,1488,check_random_state,200,200,9.4114,18.6946,0.093473
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,154,_single_array_device,7200,7200,2.1399,2.6298000000000004,0.013149000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\common\_helpers.py,660,_check_device,10076,10076,3.5038,4.4295,0.0221475
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,351,_remove_non_arrays,7200,7200,8.329900000000002,19.7109,0.09855449999999999
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,473,get_namespace_and_device,3600,3600,5.476500000000001,36.085499999999996,0.1804275
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,736,_asarray_with_order,200,200,0.2986,1.6415000000000002,0.008207500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,171,device,3600,3600,3.9492,15.4091,0.0770455
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\numpy\_aliases.py,89,asarray,9876,9876,7.0121,20.4971,0.1024855
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\common\_aliases.py,122,ones,200,200,0.18580000000000002,0.8902000000000001,0.004451
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,387,get_namespace,13876,13876,4.4492,15.2639,0.0763195
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,231,_is_numpy_namespace,9876,9876,1.4841000000000002,1.4841000000000002,0.007420500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,977,_modify_in_place_if_numpy,3600,3600,3.7341,4.1863,0.020931500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\_internal.py,32,wrapped_f,4000,4000,1.8518000000000001,11.596200000000001,0.057981000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\common\_aliases.py,447,reshape,3600,3600,2.3663,7.678000000000001,0.03839000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\common\_aliases.py,612,<genexpr>,400,400,0.1571,0.7863000000000001,0.003931500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\deprecation.py,129,_deprecate_force_all_finite,200,200,0.0444,0.0444,0.000222
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method scipy.sparse._sparsetools.csr_sort_indices>,995,995,0.6874,0.6874,0.003437
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method scipy.sparse._sparsetools.csr_sum_duplicates>,995,995,0.5416000000000001,0.5416000000000001,0.0027080000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method scipy.sparse._sparsetools.csr_has_sorted_indices>,995,995,0.37210000000000004,0.37210000000000004,0.0018605000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method scipy.sparse._sparsetools.csr_has_canonical_format>,1000,1000,0.4565,0.4565,0.0022825000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method scipy.sparse._sparsetools.coo_tocsr>,1000,1000,1.2287000000000001,1.2287000000000001,0.0061435000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<frozen codecs>,260,__init__,200,200,0.0832,0.0832,0.000416
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<frozen importlib._bootstrap>,1207,_handle_fromlist,1000,1000,0.6874,0.9502000000000002,0.004751000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<frozen os>,742,check_str,200,200,0.0731,0.0876,0.00043799999999999997
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<frozen os>,748,encodekey,200,200,0.1285,0.2505,0.0012525
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<frozen os>,674,__getitem__,200,200,0.2124,0.46290000000000003,0.0023145
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<frozen os>,773,getenv,200,200,0.09910000000000001,0.6656,0.003328
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<frozen _collections_abc>,771,get,200,200,0.10360000000000001,0.5665,0.0028325
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<frozen abc>,121,__subclasscheck__,3400,3400,0.6194,1.3278,0.006639000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<frozen abc>,117,__instancecheck__,37676,37676,6.4624,13.325400000000002,0.066627
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,<frozen importlib._bootstrap>,405,parent,4200,4200,1.4483,2.0952,0.010476000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method __new__ of type object at 0x00007FFB2E570FD0>,400,400,0.0988,0.0988,0.000494
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method _abc._abc_instancecheck>,37676,37676,5.535200000000001,6.863,0.034315000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method _abc._abc_subclasscheck>,3400,3400,0.7084000000000001,0.7084000000000001,0.003542000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method _codecs.charmap_decode>,200,200,0.32510000000000006,0.32510000000000006,0.0016255000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'match' of 're.Pattern' objects>,400,400,0.2078,0.2078,0.001039
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'end' of 're.Match' objects>,400,400,0.0368,0.0368,0.000184
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method _operator.index>,4000,4000,0.3047,0.3047,0.0015235000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method _operator.lt>,1200,1200,0.13699999999999998,0.13699999999999998,0.000685
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method _operator.gt>,200,200,0.022600000000000002,0.022600000000000002,0.00011300000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method _operator.ge>,1000,1000,0.1292,0.1292,0.0006460000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method nt.urandom>,200,200,0.21270000000000003,0.21270000000000003,0.0010635000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method nt.fspath>,200,200,0.0279,0.0279,0.0001395
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method time.process_time>,400,400,0.2776,0.2776,0.0013880000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method time.perf_counter>,8410,8410,0.7837000000000001,0.7837000000000001,0.0039185
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method '__exit__' of '_io._IOBase' objects>,200,200,2.3263000000000003,2.3263000000000003,0.011631500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'read' of '_io.TextIOWrapper' objects>,200,200,4.3638,4.8565000000000005,0.024282500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method io.open>,200,200,9.6019,10.3361,0.0516805
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method io.text_encoding>,400,400,0.0454,0.0454,0.00022700000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'values' of 'mappingproxy' objects>,200,200,0.0586,0.0586,0.000293
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'get' of 'dict' objects>,17076,17076,1.7073,1.7073,0.0085365
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'items' of 'dict' objects>,18000,18000,1.4243000000000001,1.4243000000000001,0.0071215
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'update' of 'dict' objects>,600,600,0.2343,0.2343,0.0011715
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'copy' of 'dict' objects>,14676,14676,1.5677,1.5677,0.0078385
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'append' of 'list' objects>,29000,29000,2.1983,2.1983,0.010991500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'insert' of 'list' objects>,200,200,0.0461,0.0461,0.00023050000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'remove' of 'list' objects>,200,200,0.0944,0.0944,0.000472
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'reverse' of 'list' objects>,200,200,0.021400000000000002,0.021400000000000002,0.00010700000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method from_bytes>,200,200,0.053,0.053,0.000265
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method '__contains__' of 'frozenset' objects>,2000,2000,0.17830000000000001,0.17830000000000001,0.0008915
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'update' of 'set' objects>,200,200,0.1165,0.1165,0.0005825
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method '__reduce_ex__' of 'object' objects>,200,200,0.2614,0.2614,0.001307
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'replace' of 'str' objects>,200,200,0.051000000000000004,0.051000000000000004,0.000255
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'join' of 'str' objects>,200,200,0.0548,0.0548,0.000274
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'rpartition' of 'str' objects>,4200,4200,0.6469,0.6469,0.0032345
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'upper' of 'str' objects>,200,200,0.0344,0.0344,0.000172
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'startswith' of 'str' objects>,200,200,0.08620000000000001,0.08620000000000001,0.00043100000000000007
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'isidentifier' of 'str' objects>,2000,2000,0.19190000000000002,0.19190000000000002,0.0009595000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method _warnings._filters_mutated>,600,600,0.0553,0.0553,0.0002765
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.abs>,9800,9800,2.9853,2.9853,0.0149265
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.any>,7600,7600,3.1207000000000003,8.6536,0.043268
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.callable>,400,400,0.039200000000000006,0.039200000000000006,0.00019600000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.getattr>,42952,42952,5.301200000000001,5.301200000000001,0.026506000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.hasattr>,23071,23071,2.6876,2.6876,0.013438
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.id>,200,200,0.0391,0.0391,0.0001955
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.isinstance>,102276,102276,12.9854,26.223000000000003,0.131115
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.issubclass>,34200,34200,2.8327,2.8327,0.0141635
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.len>,57965,57965,3.601,3.601,0.018005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.max>,3200,3200,0.5828000000000001,0.5828000000000001,0.0029140000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.min>,200,200,0.09770000000000001,0.09770000000000001,0.0004885
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.next>,7600,7600,1.7751000000000001,8.0716,0.040358
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.sorted>,400,400,0.41670000000000007,0.5785,0.0028925
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.sum>,1400,1400,0.6808000000000001,1.796,0.00898
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method builtins.vars>,1800,1800,0.32680000000000003,0.32680000000000003,0.0016340000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'set' of '_contextvars.ContextVar' objects>,3600,3600,1.4445000000000001,1.4508,0.007254
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'reset' of '_contextvars.ContextVar' objects>,3600,3600,1.0472000000000001,1.0472000000000001,0.005236000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method sys.getrecursionlimit>,200,200,0.027200000000000002,0.027200000000000002,0.000136
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method sys.intern>,200,200,0.031,0.031,0.000155
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'disable' of '_lsprof.Profiler' objects>,200,200,0.0459,0.0459,0.00022950000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'all' of 'numpy.generic' objects>,9000,9000,4.8049,13.9426,0.069713
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'all' of 'numpy.ndarray' objects>,2276,2276,0.7249,3.8685000000000005,0.019342500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'argmax' of 'numpy.ndarray' objects>,2076,2076,0.8914000000000001,0.8914000000000001,0.004457
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'argmin' of 'numpy.ndarray' objects>,3000,3000,1.6594000000000002,1.6594000000000002,0.008297
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'astype' of 'numpy.ndarray' objects>,2000,2000,0.32630000000000003,0.32630000000000003,0.0016315000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'clip' of 'numpy.ndarray' objects>,3000,3000,1.0159000000000002,5.3996,0.026998
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'conj' of 'numpy.ndarray' objects>,200,200,0.06430000000000001,0.06430000000000001,0.00032150000000000006
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'copy' of 'numpy.ndarray' objects>,5000,5000,11.917800000000002,11.917800000000002,0.05958900000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'cumsum' of 'numpy.ndarray' objects>,3000,3000,4.882,4.882,0.024409999999999998
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'diagonal' of 'numpy.ndarray' objects>,200,200,0.20160000000000003,0.20160000000000003,0.0010080000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'flatten' of 'numpy.ndarray' objects>,400,400,0.2064,0.2064,0.001032
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'max' of 'numpy.ndarray' objects>,2000,2000,0.5819,3.3387000000000002,0.0166935
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'mean' of 'numpy.ndarray' objects>,200,200,0.1398,2.8225000000000002,0.014112500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'min' of 'numpy.ndarray' objects>,2000,2000,0.4973,2.5544000000000002,0.012772
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'ravel' of 'numpy.ndarray' objects>,2000,2000,0.3553,0.3553,0.0017765
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'repeat' of 'numpy.ndarray' objects>,1000,1000,0.7241000000000001,0.7241000000000001,0.0036205000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'reshape' of 'numpy.ndarray' objects>,16600,16600,4.503100000000001,4.503100000000001,0.022515500000000004
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'searchsorted' of 'numpy.ndarray' objects>,3000,3000,2.1944,2.1944,0.010971999999999999
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'sort' of 'numpy.ndarray' objects>,400,400,0.0819,0.0819,0.0004095
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'sum' of 'numpy.ndarray' objects>,12476,12476,3.2308000000000003,17.1384,0.085692
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'take' of 'numpy.ndarray' objects>,3000,3000,1.8738000000000001,1.8738000000000001,0.009369
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'trace' of 'numpy.ndarray' objects>,200,200,0.42360000000000003,0.42360000000000003,0.002118
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method numpy.array>,13476,13476,6.6176,10.3584,0.051792
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method numpy.asarray>,25580,25580,4.4934,4.4934,0.022467
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method numpy.asanyarray>,11200,11200,1.8994000000000002,1.8994000000000002,0.009497
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method numpy.arange>,1000,1000,0.6736,0.6736,0.003368
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method numpy.zeros>,2000,2000,0.8512000000000001,0.8512000000000001,0.004256
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method numpy.empty>,5898,5898,1.8088000000000002,1.8088000000000002,0.009044000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method numpy.core._multiarray_umath.c_einsum>,5876,5876,8.4916,8.4916,0.042458
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method numpy.core._multiarray_umath.normalize_axis_index>,600,600,0.10460000000000001,0.10460000000000001,0.000523
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method numpy.seterrobj>,6800,6800,1.3834000000000002,1.3834000000000002,0.006917000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<built-in method numpy.geterrobj>,13600,13600,0.9539000000000001,0.9539000000000001,0.0047695
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'reduce' of 'numpy.ufunc' objects>,35752,35752,34.09590000000001,34.09590000000001,0.17047950000000003
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'choice' of 'numpy.random.mtrand.RandomState' objects>,600,600,9.3459,11.215300000000001,0.0560765
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<method 'uniform' of 'numpy.random.mtrand.RandomState' objects>,3000,3000,5.5853,5.5853,0.0279265
+Reuters,PUBLIC,v8,0,miss_positions_1_to_200,200,~,0,<function SeedSequence.generate_state at 0x000001D77DAE7560>,200,200,6.949800000000001,6.949800000000001,0.034749
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,1426,fit,200,200,7.4553,686.2301000000001,3.4311505000000007
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,868,_check_params_vs_input,200,200,0.4263,13.4538,0.067269
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\metrics\pairwise.py,391,_euclidean_distances,3600,3600,36.1707,190.6494,0.9532470000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,648,_check_params,600,600,1.0441,1.3948,0.006974
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\extmath.py,153,safe_sparse_dot,3600,3600,15.8903,24.404400000000003,0.12202200000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\extmath.py,47,row_norms,5424,5424,19.6827,74.1444,0.370722
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,623,_kmeans_single_lloyd,600,600,40.3023,87.37740000000001,0.436887
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,81,fork_owned,200,200,3.6825000000000006,22.215100000000003,0.11107550000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v5\graph.py,69,downstream,200,200,286.2094,1251.1268,6.255634
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,955,_init_centroids,600,600,1.1582000000000001,486.0589,2.4302945
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v6\graph.py,16,rows,1000,1000,20.029700000000002,166.47590000000002,0.8323795000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v6\graph.py,58,cost_features,200,200,1.0844,2.1765,0.0108825
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,910,_check_mkl_vcomp,200,200,0.5876000000000001,0.7923,0.0039615
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,174,_kmeans_plusplus,600,600,51.368900000000004,484.33590000000004,2.4216795
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v3\graph.py,44,fusion,200,200,44.554100000000005,69.00580000000001,0.34502900000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v5\graph.py,25,gather,1000,1000,15.9995,19.151600000000002,0.09575800000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v6\statistics.py,7,_cross,3000,3000,24.256200000000003,25.3532,0.12676600000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,119,incremental,200,200,1.6633000000000002,1535.6608,7.678304000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,151,row_delete_owned,200,200,6.421100000000001,1597.2812000000001,7.986406000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\models.py,61,delete,200,200,1.8848,1603.4635,8.0173175
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_tags.py,298,get_tags,200,200,0.1055,1.7970000000000002,0.008985
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,602,restore_original_limits,600,600,1.5307000000000002,4.3046999999999995,0.021523499999999997
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,699,_set_threadpool_limits,600,600,1.2469,3.0253,0.015126500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\parallel.py,169,wrapper,600,600,1.9712000000000003,110.9076,0.554538
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,119,info,1800,1800,3.0402000000000005,9.713600000000001,0.04856800000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<string>,2,__init__,200,200,0.11090000000000001,0.1418,0.000709
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,132,num_threads,1800,1800,0.5857000000000001,3.7807,0.0189035
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,581,__init__,600,600,0.9271,16.2104,0.081052
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_tags.py,133,<lambda>,200,200,0.0309,0.0309,0.00015450000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,126,<dictcomp>,1800,1800,2.2533000000000003,2.2533000000000003,0.011266500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,827,info,600,600,0.3012,10.863199999999999,0.054315999999999996
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,870,limit,600,600,0.5966000000000001,16.807000000000002,0.08403500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\parallel.py,150,_get_threadpool_controller,600,600,0.11480000000000001,0.11480000000000001,0.0005740000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,190,get_num_threads,1200,1200,1.2842,2.6005,0.013002499999999998
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,493,get_num_threads,600,600,0.48290000000000005,0.5945000000000001,0.0029725000000000007
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,497,set_num_threads,600,600,0.5251,0.6230000000000001,0.0031150000000000006
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,156,_get_symbol,3600,3600,1.9179000000000002,3.2497000000000003,0.016248500000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,196,set_num_threads,2400,2400,1.996,3.9294000000000002,0.019647
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,669,<dictcomp>,600,600,0.22110000000000002,0.22110000000000002,0.0011055000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,589,__enter__,600,600,0.0547,0.0547,0.0002735
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,592,__exit__,600,600,0.27780000000000005,4.5825000000000005,0.022912500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\threadpoolctl.py,829,<listcomp>,600,600,0.8484,10.562,0.052809999999999996
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\extmath.py,1212,stable_cumsum,3000,3000,12.379500000000002,177.4122,0.8870610000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,849,__init__,200,200,0.3019,0.3019,0.0015095
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,1180,__sklearn_tags__,200,200,0.17,1.6915,0.0084575
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,1377,__init__,200,200,0.3245,0.6264000000000001,0.0031320000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,279,_tolerance,200,200,0.6699,12.215100000000001,0.061075500000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\cluster\_kmeans.py,1403,_check_params_vs_input,200,200,0.23290000000000002,13.686700000000002,0.06843350000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v6\graph.py,50,_statistics,200,200,57.2841,88.73890000000002,0.4436945000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\audit.py,103,capture,200,200,0.6314000000000001,91.4547,0.4572735
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v5\graph.py,23,__init__,1000,1000,0.2301,0.2301,0.0011505
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v5\graph.py,92,<genexpr>,2000,2000,1.5203,1.5203,0.0076015
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v5\graph.py,76,<listcomp>,200,200,0.6147,27.4612,0.137306
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v6\statistics.py,21,cross_statistics,3000,3000,5.609800000000001,31.320100000000004,0.15660050000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v5\graph.py,91,_nearest,1000,1000,1.5895000000000001,25.231800000000003,0.12615900000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v5\graph.py,37,width,1000,1000,0.5845,0.5845,0.0029225
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v6\graph.py,37,_rows,1000,1000,1.5249000000000001,193.2326,0.966163
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v6\graph.py,59,<genexpr>,1200,1200,0.2544,0.2544,0.0012720000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numba\core\serialize.py,30,_numba_unpickle,3000,3000,1.0970000000000002,1.0970000000000002,0.005485000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,88,<listcomp>,200,200,0.6989,0.929,0.004645
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,154,<genexpr>,400,400,0.2042,0.2042,0.001021
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,21,cache_depth,1000,1000,0.2786,0.2786,0.0013930000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,120,<listcomp>,200,200,0.5886,193.8212,0.969106
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,169,<genexpr>,200,200,0.2149,0.2149,0.0010745
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\models.py,64,<genexpr>,400,400,0.5828000000000001,0.6574000000000001,0.0032870000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,84,<listcomp>,200,200,0.34650000000000003,2.4098,0.012049
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,97,<listcomp>,200,200,0.038900000000000004,0.038900000000000004,0.0001945
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\models.py,79,<genexpr>,400,400,0.1967,0.1967,0.0009835
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,91,<listcomp>,200,200,0.1986,0.1986,0.000993
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\models.py,31,deleted_,200,200,0.0457,0.0457,0.0002285
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8\compact_graph.py,98,<dictcomp>,200,200,0.21370000000000003,0.21370000000000003,0.0010685000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,84,gc_event,2,2,0.0037,0.004000000000000001,2.0000000000000005e-05
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,146,capture,200,200,0.8955000000000001,19.9033,0.09951650000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,119,capture,1400,1400,1.6811,26.6491,0.13324550000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,137,capture,600,600,1.0318,112.02340000000001,0.5601170000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,129,capture,200,200,0.45180000000000003,91.9758,0.45987900000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,D:\MAS_genAI\mvunlearn\v8_2\profile_stream.py,97,capture,1000,1000,1.9298000000000002,21.442000000000004,0.10721000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\enum.py,193,__get__,9424,9424,3.7279,4.9946,0.024973000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,65,_recreate_cm,200,200,0.023100000000000002,0.023100000000000002,0.00011550000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py,332,decode,200,200,0.45420000000000005,2.7502000000000004,0.013751000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py,22,decode,200,200,0.2136,0.5464000000000001,0.0027320000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,78,inner,200,200,0.42950000000000005,13.3574,0.066787
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\enum.py,688,__call__,2000,2000,0.898,1.2752,0.006376
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,132,__enter__,3800,3800,1.8266,7.813200000000001,0.039066000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\warnings.py,441,__init__,200,200,0.11820000000000001,0.11820000000000001,0.000591
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\warnings.py,166,simplefilter,200,200,0.20280000000000004,0.7742000000000001,0.0038710000000000007
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,104,__init__,3800,3800,3.3602000000000003,3.9769,0.0198845
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,299,helper,3800,3800,2.2116000000000002,6.1885,0.0309425
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\warnings.py,182,_add_filter,200,200,0.35590000000000005,0.5564000000000001,0.0027820000000000006
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\warnings.py,488,__exit__,200,200,0.1592,0.1829,0.0009145000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\enum.py,1257,value,9424,9424,1.2667000000000002,1.2667000000000002,0.006333500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\contextlib.py,141,__exit__,3800,3800,3.1578,9.079500000000001,0.04539750000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\einsumfunc.py,1009,einsum,5424,5424,2.4066,17.201,0.086005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\enum.py,1095,__new__,2000,2000,0.3772,0.3772,0.0018859999999999999
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,56,parse_parts,200,200,0.6997,1.0794000000000001,0.005397000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\warnings.py,467,__enter__,200,200,0.33120000000000005,0.3652,0.0018260000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,484,_parse_args,200,200,0.5914,1.8264000000000002,0.009132000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2331,_signature_from_function,200,200,3.5660000000000003,11.201200000000002,0.05600600000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2435,_signature_from_callable,200,200,1.4356,13.2398,0.06619900000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\json\__init__.py,299,loads,200,200,0.3551,3.2314000000000003,0.016157
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,147,splitroot,200,200,0.2198,0.2198,0.001099
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\copy.py,259,_reconstruct,200,200,0.3725,0.7869000000000002,0.0039345000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\getlimits.py,685,__init__,6000,6000,5.3781,5.3781,0.026890499999999998
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,33,seterr,6800,6800,10.257900000000001,21.5763,0.1078815
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\copy.py,66,copy,200,200,0.7300000000000001,2.1327,0.0106635
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\copyreg.py,104,__newobj__,200,200,0.1207,0.1859,0.0009295000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,515,_from_parsed_parts,200,200,0.1563,0.22340000000000002,0.0011170000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,765,__truediv__,200,200,0.117,2.8478000000000003,0.014239000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,1036,open,200,200,0.1487,10.015400000000001,0.05007700000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,1053,read_text,200,200,0.5238,18.785,0.093925
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\json\decoder.py,343,raw_decode,200,200,1.9403000000000001,1.9403000000000001,0.0097015
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,523,_format_parsed_parts,200,200,0.20240000000000002,0.275,0.0013750000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\random.py,800,getrandbits,200,200,0.33240000000000003,0.6559,0.0032795000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,536,__str__,200,200,0.5048,0.7798,0.003899
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,530,_make_child,200,200,0.5977,2.7308000000000003,0.013654000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numerictypes.py,357,issubdtype,10800,10800,8.785900000000002,19.8813,0.0994065
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,94,join_parsed_parts,200,200,0.0833,0.0833,0.0004165
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,546,__fspath__,200,200,0.1261,0.9059,0.0045295000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\pathlib.py,622,name,200,200,0.14650000000000002,0.1684,0.000842
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\getlimits.py,709,max,3000,3000,0.7496,0.7496,0.003748
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3385,mean,200,200,0.26220000000000004,2.2213000000000003,0.011106500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3654,var,200,200,0.389,9.030700000000001,0.045153500000000006
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,71,_wrapreduction,16000,16000,19.1002,61.16480000000001,0.30582400000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,40,_wrapit,1624,1624,2.6378,4.627400000000001,0.023137000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,67,zeros_like,600,600,2.2074,2.7777000000000003,0.013888500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,136,ones,200,200,0.7092,0.89,0.00445
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2170,allclose,3000,3000,8.3513,131.8725,0.6593625
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,346,where,1624,1624,0.2426,0.2426,0.001213
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,1080,copyto,3413,3413,0.5095000000000001,0.5095000000000001,0.0025475000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,1393,may_share_memory,200,200,0.029800000000000004,0.029800000000000004,0.00014900000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,274,full,1613,1613,3.446,4.5669,0.0228345
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,90,_clip,3000,3000,7.4624,7.4624,0.037312
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,1855,isscalar,400,400,0.2922,0.3348,0.001674
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,85,empty_like,3600,3600,0.385,0.385,0.001925
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,503,can_cast,6000,6000,0.6819999999999999,0.6819999999999999,0.00341
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,669,result_type,3000,3000,0.3471,0.3471,0.0017355
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,63,_zeros_like_dispatcher,600,600,0.0873,0.0873,0.00043650000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,337,_full_like_dispatcher,1000,1000,0.1409,0.1409,0.0007044999999999999
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\multiarray.py,153,concatenate,200,200,0.0374,0.0374,0.00018700000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1140,argmax,1624,1624,1.3414000000000001,8.067900000000002,0.04033950000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1236,argmin,3000,3000,2.4518,7.626900000000001,0.0381345
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,200,reshape,3600,3600,1.8591,7.681,0.038405
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,423,repeat,1000,1000,0.7261000000000001,2.9986,0.014993000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2100,clip,3000,3000,1.9359000000000002,12.7979,0.0639895
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,67,_count_reduce_items,600,600,1.5049,1.6998,0.008499
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2249,isclose,3000,3000,16.964800000000004,108.9084,0.544542
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2378,array_equal,1624,1624,3.2344,8.2209,0.0411045
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,101,_mean,400,400,2.261,6.4424,0.032212
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,135,_var,200,200,4.0514,8.6417,0.043208500000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\getlimits.py,484,__new__,1200,1200,0.509,0.7259,0.0036295
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\twodim_base.py,234,diag,200,200,0.3821,1.0881,0.0054405
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\index_tricks.py,34,ix_,5000,5000,16.6115,39.814,0.19907
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\linalg\linalg.py,2383,norm,200,200,1.4824,2.7509,0.013754500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\arraysetops.py,138,unique,400,400,0.5114000000000001,4.0004,0.020002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\arraysetops.py,323,_unique1d,400,400,2.544,3.1831000000000005,0.015915500000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2669,__init__,2000,2000,2.7756,4.660200000000001,0.023301000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,264,get_index_dtype,3000,3000,17.9909,26.910600000000002,0.134553
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,381,_coo_to_compressed,1000,1000,5.7042,24.612000000000002,0.12306
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,735,unwrap,200,200,0.3121,0.45030000000000003,0.0022515
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,118,_getnnz,7964,7964,2.3746,2.3746,0.011873
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,167,get_annotations,200,200,0.3057,0.44630000000000003,0.0022315
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\_lib\_util.py,410,_asarray_validated,200,200,0.5287,3.0917000000000003,0.015458500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2955,__init__,200,200,0.9947,1.8690000000000002,0.009345000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,452,_no_nep50_warning,7200,7200,2.8427000000000002,7.0685,0.0353425
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,435,__exit__,3400,3400,2.6431,11.3941,0.0569705
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2166,_allclose_dispatcher,3000,3000,0.36970000000000003,0.36970000000000003,0.0018485
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2245,_isclose_dispatcher,3000,3000,0.3447,0.3447,0.0017235
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2374,_array_equal_dispatcher,1624,1624,0.2041,0.2041,0.0010205
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1136,_argmax_dispatcher,1624,1624,0.22060000000000002,0.22060000000000002,0.001103
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1232,_argmin_dispatcher,3000,3000,0.4253,0.4253,0.0021265
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1328,_searchsorted_dispatcher,3000,3000,0.37810000000000005,0.37810000000000005,0.0018905000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1695,_trace_dispatcher,200,200,0.0293,0.0293,0.0001465
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,53,_wrapfunc,18224,18224,12.047400000000001,47.755500000000005,0.23877750000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\type_check.py,302,iscomplexobj,200,200,0.1719,0.20120000000000002,0.0010060000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2177,sum,3200,3200,3.3668,17.955500000000004,0.08977750000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1565,diagonal,200,200,0.27370000000000005,0.6072,0.0030359999999999996
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1700,trace,200,200,0.183,0.8106000000000001,0.004053
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,2330,within_tol,3000,3000,17.065,59.8584,0.299292
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,132,geterr,6800,6800,7.4350000000000005,7.9749,0.0398745
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numerictypes.py,283,issubclass_,21600,21600,7.1930000000000005,10.2234,0.051116999999999996
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2421,all,9000,9000,5.1969,42.119800000000005,0.21059900000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2692,max,3800,3800,2.3680000000000003,12.454400000000001,0.06227200000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,72,<dictcomp>,16000,16000,6.885000000000001,6.885000000000001,0.034425000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,39,_amax,2000,2000,0.6269,4.6204,0.023102
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,43,_amin,2000,2000,0.553,2.9553000000000003,0.014776500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,47,_sum,12024,12024,3.2147,20.070500000000003,0.10035250000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1332,searchsorted,3000,3000,1.6128000000000002,7.6048,0.038024
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2512,cumsum,3000,3000,1.8932,12.798700000000002,0.06399350000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\numeric.py,341,full_like,1000,1000,3.0485,3.3048,0.016524
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3176,ndim,2000,2000,0.33640000000000003,0.33640000000000003,0.0016820000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_methods.py,61,_all,10824,10824,3.6612000000000005,18.3058,0.09152900000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,195,_reshape_dispatcher,3600,3600,0.4417,0.4417,0.0022085
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,419,_repeat_dispatcher,1000,1000,0.1216,0.1216,0.000608
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,1561,_diagonal_dispatcher,200,200,0.0258,0.0258,0.000129
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3172,_ndim_dispatcher,2000,2000,0.2432,0.2432,0.001216
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2096,_clip_dispatcher,3000,3000,0.3809,0.3809,0.0019045000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2172,_sum_dispatcher,3200,3200,0.41220000000000007,0.41220000000000007,0.0020610000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2416,_all_dispatcher,9000,9000,1.1697000000000002,1.1697000000000002,0.005848500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2508,_cumsum_dispatcher,3000,3000,0.42540000000000006,0.42540000000000006,0.0021270000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,2687,_max_dispatcher,3800,3800,0.47020000000000006,0.47020000000000006,0.0023510000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3380,_mean_dispatcher,200,200,0.0351,0.0351,0.00017549999999999998
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\fromnumeric.py,3649,_var_dispatcher,200,200,0.0388,0.0388,0.000194
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,426,__init__,3200,3200,0.7826000000000001,0.7826000000000001,0.003913000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\_ufunc_config.py,430,__enter__,3400,3400,2.6559,15.481200000000001,0.077406
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\getlimits.py,696,min,3000,3000,1.1258000000000001,1.1258000000000001,0.005629
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\core\einsumfunc.py,1001,_einsum_dispatcher,27120,27120,3.4525,3.4525,0.0172625
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\type_check.py,205,_is_type_dispatcher,200,200,0.024100000000000003,0.024100000000000003,0.00012050000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\index_tricks.py,30,_ix__dispatcher,5000,5000,0.7407,0.7407,0.0037035
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\linalg\linalg.py,2379,_norm_dispatcher,200,200,0.044000000000000004,0.044000000000000004,0.00022000000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\twodim_base.py,230,_diag_dispatcher,200,200,0.031900000000000005,0.031900000000000005,0.00015950000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\typing.py,2287,cast,200,200,0.0233,0.0233,0.00011650000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\function_base.py,564,asarray_chkfinite,200,200,1.0639,2.0305,0.0101525
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\arraysetops.py,125,_unpack_tuple,400,400,0.1887,0.24470000000000003,0.0012235000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\arraysetops.py,133,_unique_dispatcher,400,400,0.06330000000000001,0.06330000000000001,0.00031650000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,96,to_native,1000,1000,0.3158,0.3158,0.001579
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,372,isshape,2000,2000,1.4348,3.7645,0.0188225
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\_lib\_util.py,141,_prune_array,3982,3982,1.1843000000000001,1.1843000000000001,0.0059215000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\ma\core.py,6485,isMaskedArray,200,200,0.0911,0.1258,0.000629
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,378,isfunction,400,400,0.1099,0.13970000000000002,0.0006985000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,112,getdtype,1000,1000,1.5725,1.5725,0.0078625
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,350,isintlike,2000,2000,1.5642000000000003,2.1438,0.010719000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2722,name,5800,5800,0.5192,0.5192,0.002596
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,2734,kind,3600,3600,0.2861,0.2861,0.0014305000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,3015,parameters,200,200,0.0238,0.0238,0.000119
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,3261,signature,200,200,0.1561,13.586800000000002,0.06793400000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,3002,<genexpr>,2200,2200,0.6584000000000001,0.8743000000000001,0.0043715
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\inspect.py,3007,from_callable,200,200,0.19090000000000001,13.4307,0.0671535
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_base.py,138,__init__,2000,2000,1.5241,1.8444000000000003,0.009222000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\blas.py,395,getter,200,200,0.3163,0.4692,0.002346
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,142,getdata,1000,1000,0.7517,2.5071,0.0125355
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,202,_get_param_names,200,200,1.1805,17.0575,0.0852875
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1109,prune,1991,1991,5.8595,12.843,0.064215
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,166,check_format,1000,1000,2.8281,9.5081,0.047540500000000006
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,165,_getnnz,2000,2000,2.5824000000000003,7.3794,0.036897
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2380,_get_feature_names,200,200,0.15000000000000002,0.3637,0.0018185
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,202,_check,1000,1000,6.3796,31.913400000000003,0.15956700000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\_lib\_util.py,1203,wrapper,200,200,1.5707000000000002,90.1566,0.450783
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,90,_assert_all_finite,200,200,1.8487000000000002,8.5545,0.042772500000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,444,check_shape,2000,2000,4.3831,8.988000000000001,0.04494000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,30,__init__,1000,1000,5.199000000000001,62.483000000000004,0.312415
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,30,__init__,1000,1000,5.639600000000001,132.9438,0.6647190000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2790,_check_n_features,200,200,0.1361,0.6894,0.003447
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\lapack.py,1059,_check_work_float,400,400,0.4948,0.4948,0.002474
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\_decomp.py,284,eigh,200,200,82.2052,88.44550000000001,0.44222750000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2128,_check_sample_weight,200,200,0.5878000000000001,4.181000000000001,0.020905000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2845,validate_data,200,200,1.1089000000000002,22.312600000000003,0.11156300000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,447,_check_params,400,400,0.4487,1.1681000000000001,0.005840500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,233,get_params,200,200,0.8499,18.208000000000002,0.09104000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,381,_num_samples,400,400,1.4968000000000001,3.224,0.016120000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,328,_num_features,200,200,0.44960000000000006,0.5533,0.0027665
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2697,_check_feature_names,200,200,0.1419,0.5317000000000001,0.0026585000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,486,__contains__,1200,1200,1.889,3.5380000000000003,0.01769
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,734,check_array,200,200,2.7662000000000004,18.116300000000003,0.09058150000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,104,make_constraint,2400,2400,2.5625,8.7302,0.043651
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,28,validate_parameter_constraints,200,200,2.1368000000000005,19.432100000000002,0.09716050000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\common\_aliases.py,594,isdtype,200,400,0.6793000000000001,1.5657,0.0078285
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,477,<genexpr>,6000,6000,0.8643000000000001,0.8643000000000001,0.004321500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_base.py,94,ndim,2000,2000,0.5906,0.7656000000000001,0.0038280000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_base.py,365,nnz,9964,9964,3.0245,12.778500000000001,0.0638925
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_base.py,98,_shape_as_2d,4982,4982,1.4874,1.9110000000000003,0.009555000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_base.py,1532,_get_index_dtype,3000,3000,4.8284,33.5889,0.16794450000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1069,has_sorted_indices,991,991,0.8238000000000001,1.4991,0.0074955
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1025,has_canonical_format,1000,1000,1.6053,2.8880000000000003,0.014440000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1054,sum_duplicates,1000,1000,2.257,17.9048,0.089524
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_sputils.py,472,<genexpr>,6000,6000,1.6229,2.0447,0.010223500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\_lib\_sparse.py,10,issparse,30824,30824,7.2893,30.0298,0.150149
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\lapack.py,1025,_compute_lwork,200,200,1.0533000000000001,2.0474,0.010237000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_csr.py,127,_swap,5982,5982,0.5307000000000001,0.5307000000000001,0.0026535000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1048,has_canonical_format,1991,1991,0.7113,0.8961,0.0044805
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_data.py,24,dtype,1000,1000,0.17590000000000003,0.17590000000000003,0.0008795000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_data.py,21,__init__,2000,2000,0.8528,2.6972000000000005,0.013486000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1085,has_sorted_indices,1991,1991,0.4186,0.4186,0.0020930000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_matrix.py,13,_coo_container,1000,1000,2.1209000000000002,2.9613,0.0148065
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_matrix.py,65,get_shape,8000,8000,0.9751,0.9751,0.0048755
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_compressed.py,1101,sort_indices,991,991,1.1364,3.974,0.019870000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,60,<genexpr>,3000,3000,0.7912,1.3095,0.0065475
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,168,<genexpr>,6000,6000,1.3030000000000002,1.5866,0.007933
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,215,<genexpr>,3000,3000,0.7110000000000001,1.0414,0.005207000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\lapack.py,1055,<genexpr>,600,600,0.3109,0.8057,0.0040285
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\sparse\_coo.py,172,<genexpr>,6000,6000,0.8715,0.8715,0.0043575
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,1348,wrapper,200,200,1.3583,729.2444,3.6462220000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\_misc.py,181,_datacopied,200,200,0.04150000000000001,0.04150000000000001,0.00020750000000000006
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,463,_validate_params,200,200,0.39010000000000006,38.0302,0.19015100000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,127,_check_array_api_dispatch,200,200,0.031700000000000006,0.031700000000000006,0.00015850000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\scipy\linalg\_decomp.py,503,<genexpr>,600,600,0.1642,0.1642,0.0008210000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\_config.py,233,config_context,400,400,0.43700000000000006,2.2184,0.011092
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,834,__sklearn_tags__,200,200,0.24850000000000003,1.5215,0.0076075000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\_config.py,63,set_config,400,400,1.0391000000000001,1.4875,0.0074375000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\_config.py,27,_get_threadlocal_config,14424,14424,4.5415,7.0079,0.0350395
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,305,_is_arraylike,400,400,0.2745,0.8280000000000001,0.0041400000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,231,<listcomp>,200,200,0.335,0.4706000000000001,0.0023530000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,664,__sklearn_tags__,200,200,0.14200000000000002,1.1312000000000002,0.005656000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\_config.py,35,get_config,14024,14024,6.5539000000000005,15.390200000000002,0.076951
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,216,<listcomp>,200,200,1.0321,1.3513000000000002,0.006756500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\base.py,454,__sklearn_tags__,200,200,0.41960000000000003,0.9892,0.004946
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,368,is_satisfied_by,600,600,0.23970000000000002,0.28640000000000004,0.0014320000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,573,<genexpr>,400,400,0.10250000000000001,0.9434,0.004717
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,572,is_satisfied_by,200,200,0.191,1.2217,0.0061085
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,597,<genexpr>,400,400,0.1404,0.2126,0.0010630000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,564,__init__,200,200,0.5419,1.6917000000000002,0.0084585
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,589,__init__,200,200,0.4351,0.7160000000000001,0.0035800000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,313,_is_arraylike_not_scalar,400,400,0.3375,1.5003000000000002,0.007501500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,296,__init__,1000,1000,0.43040000000000006,0.559,0.002795
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,681,_check_estimator_name,200,200,0.1178,0.15410000000000001,0.0007705
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,729,_is_extension_array_dtype,200,200,0.09010000000000001,0.13520000000000001,0.0006760000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,613,__init__,200,200,0.3665,1.1940000000000002,0.0059700000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,264,__init__,2600,2600,0.3771,0.3771,0.0018855
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,75,<listcomp>,1800,1800,0.8408000000000001,9.571000000000002,0.04785500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,300,is_satisfied_by,200,200,0.0568,0.0722,0.000361
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,502,is_satisfied_by,1200,1200,0.6965000000000001,6.076600000000001,0.030383000000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,438,__init__,400,400,0.3388,1.576,0.00788
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,2344,_is_pandas_df,600,600,0.39630000000000004,0.48950000000000005,0.0024475
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,596,is_satisfied_by,200,200,0.32970000000000005,0.6385000000000001,0.0031925000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,622,<genexpr>,400,400,0.0916,0.8916000000000001,0.004458
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py,621,is_satisfied_by,200,200,0.15140000000000003,1.1192000000000002,0.005596000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,318,_use_interchange_protocol,400,400,0.2546,0.5984,0.0029920000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,671,_ensure_no_complex_data,200,200,0.1437,0.2018,0.0010090000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\validation.py,1488,check_random_state,200,200,14.157300000000001,28.634900000000002,0.1431745
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,154,_single_array_device,7200,7200,3.1262,3.7852,0.018926000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\common\_helpers.py,660,_check_device,9624,9624,4.8879,6.2185,0.0310925
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,351,_remove_non_arrays,7200,7200,11.5556,27.509800000000002,0.137549
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,473,get_namespace_and_device,3600,3600,7.962500000000001,51.270900000000005,0.25635450000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,736,_asarray_with_order,200,200,0.3618,2.2634,0.011316999999999999
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,171,device,3600,3600,5.7234,21.529300000000003,0.10764650000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\numpy\_aliases.py,89,asarray,9424,9424,10.151100000000001,29.7789,0.1488945
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\common\_aliases.py,122,ones,200,200,0.25150000000000006,1.3106,0.006553
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,387,get_namespace,13424,13424,5.8747,20.416800000000002,0.10208400000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,231,_is_numpy_namespace,9424,9424,2.1015,2.1015,0.010507500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_array_api.py,977,_modify_in_place_if_numpy,3600,3600,5.7846,6.4397,0.0321985
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\_internal.py,32,wrapped_f,4000,4000,2.5893,16.911600000000004,0.08455800000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\common\_aliases.py,447,reshape,3600,3600,3.3233000000000006,11.446000000000002,0.05723000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\externals\array_api_compat\common\_aliases.py,612,<genexpr>,400,400,0.18780000000000002,1.0151999999999999,0.005076
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\deprecation.py,129,_deprecate_force_all_finite,200,200,0.05380000000000001,0.05380000000000001,0.00026900000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method scipy.sparse._sparsetools.csr_sort_indices>,991,991,1.0338,1.0338,0.005169
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method scipy.sparse._sparsetools.csr_sum_duplicates>,991,991,0.7736000000000001,0.7736000000000001,0.0038680000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method scipy.sparse._sparsetools.csr_has_sorted_indices>,991,991,0.5032,0.5032,0.002516
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method scipy.sparse._sparsetools.csr_has_canonical_format>,1000,1000,0.6283000000000001,0.6283000000000001,0.0031415
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method scipy.sparse._sparsetools.coo_tocsr>,1000,1000,1.9574000000000003,1.9574000000000003,0.009787
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<frozen codecs>,260,__init__,200,200,0.1072,0.1072,0.000536
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<frozen importlib._bootstrap>,1207,_handle_fromlist,1000,1000,0.8947,1.2948,0.006474
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<frozen os>,742,check_str,200,200,0.0906,0.1132,0.000566
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<frozen os>,748,encodekey,200,200,0.1632,0.3224,0.0016120000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<frozen os>,674,__getitem__,200,200,0.2524,0.5748,0.002874
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<frozen os>,773,getenv,200,200,0.1194,0.8218,0.004109
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<frozen _collections_abc>,771,get,200,200,0.12760000000000002,0.7024,0.003512
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<frozen abc>,121,__subclasscheck__,3400,3400,0.7952,1.8050000000000002,0.009025
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<frozen abc>,117,__instancecheck__,37224,37224,8.3788,18.3755,0.0918775
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,<frozen importlib._bootstrap>,405,parent,4200,4200,1.9633000000000003,2.8006,0.014003000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method __new__ of type object at 0x00007FFB2E570FD0>,400,400,0.13230000000000003,0.13230000000000003,0.0006615000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method _abc._abc_instancecheck>,37224,37224,8.191699999999999,9.9967,0.0499835
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method _abc._abc_subclasscheck>,3400,3400,1.0098000000000003,1.0098000000000003,0.005049000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method _codecs.charmap_decode>,200,200,0.3328,0.3328,0.001664
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'match' of 're.Pattern' objects>,400,400,0.27540000000000003,0.27540000000000003,0.0013770000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'end' of 're.Match' objects>,400,400,0.0476,0.0476,0.000238
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method _operator.index>,4000,4000,0.4218,0.4218,0.002109
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method _operator.lt>,1200,1200,0.162,0.162,0.0008100000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method _operator.gt>,200,200,0.027100000000000003,0.027100000000000003,0.00013550000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method _operator.ge>,1000,1000,0.1647,0.1647,0.0008235
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method nt.urandom>,200,200,0.26,0.26,0.0013
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method nt.fspath>,200,200,0.0323,0.0323,0.00016150000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method time.process_time>,400,400,0.3413,0.3413,0.0017065
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method time.perf_counter>,8402,8402,1.0415,1.0415,0.0052075
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method '__exit__' of '_io._IOBase' objects>,200,200,2.3135,2.3135,0.0115675
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'read' of '_io.TextIOWrapper' objects>,200,200,5.3409,5.887300000000001,0.029436500000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method io.open>,200,200,8.834299999999999,9.8474,0.049237
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method io.text_encoding>,400,400,0.06430000000000001,0.06430000000000001,0.00032150000000000006
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'values' of 'mappingproxy' objects>,200,200,0.0675,0.0675,0.0003375
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'get' of 'dict' objects>,16624,16624,2.3792,2.3792,0.011896
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'items' of 'dict' objects>,18000,18000,1.8344,1.8344,0.009172
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'update' of 'dict' objects>,600,600,0.29760000000000003,0.29760000000000003,0.0014880000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'copy' of 'dict' objects>,14224,14224,2.0453,2.0453,0.010226500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'append' of 'list' objects>,29000,29000,2.8922000000000003,2.8922000000000003,0.014461000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'insert' of 'list' objects>,200,200,0.055700000000000006,0.055700000000000006,0.00027850000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'remove' of 'list' objects>,200,200,0.1267,0.1267,0.0006335000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'reverse' of 'list' objects>,200,200,0.025300000000000003,0.025300000000000003,0.0001265
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method from_bytes>,200,200,0.0635,0.0635,0.0003175
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method '__contains__' of 'frozenset' objects>,2000,2000,0.22520000000000004,0.22520000000000004,0.0011260000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'update' of 'set' objects>,200,200,0.1494,0.1494,0.000747
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method '__reduce_ex__' of 'object' objects>,200,200,0.3239,0.3239,0.0016195
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'replace' of 'str' objects>,200,200,0.0741,0.0741,0.0003705
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'join' of 'str' objects>,200,200,0.0726,0.0726,0.000363
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'rpartition' of 'str' objects>,4200,4200,0.8373,0.8373,0.0041865
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'upper' of 'str' objects>,200,200,0.046,0.046,0.00023
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'startswith' of 'str' objects>,200,200,0.09910000000000001,0.09910000000000001,0.0004955000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'isidentifier' of 'str' objects>,2000,2000,0.24090000000000003,0.24090000000000003,0.0012045
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method _warnings._filters_mutated>,600,600,0.0758,0.0758,0.00037900000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.abs>,9800,9800,4.4656,4.4656,0.022328
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.any>,7600,7600,4.0894,11.4012,0.057005999999999994
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.callable>,400,400,0.048,0.048,0.00024
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.getattr>,42048,42048,7.470400000000001,7.470400000000001,0.037352
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.hasattr>,22615,22615,3.9525,3.9525,0.019762500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.id>,200,200,0.049,0.049,0.000245
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.isinstance>,101824,101824,18.0544,36.3189,0.1815945
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.issubclass>,34200,34200,4.2082999999999995,4.2082999999999995,0.021041499999999998
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.len>,57937,57937,4.925000000000001,4.925000000000001,0.024625000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.max>,3200,3200,0.8393,0.8393,0.004196500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.min>,200,200,0.1285,0.1285,0.0006425000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.next>,7600,7600,2.6214000000000004,11.9083,0.059541500000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.sorted>,400,400,0.4606,0.6755,0.0033775
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.sum>,1400,1400,0.9568000000000001,2.7315,0.0136575
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method builtins.vars>,1800,1800,0.4691,0.4691,0.0023455
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'set' of '_contextvars.ContextVar' objects>,3600,3600,2.4823000000000004,2.4863000000000004,0.012431500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'reset' of '_contextvars.ContextVar' objects>,3600,3600,1.7395000000000003,1.7395000000000003,0.008697500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method sys.getrecursionlimit>,200,200,0.038400000000000004,0.038400000000000004,0.000192
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method sys.intern>,200,200,0.0417,0.0417,0.0002085
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'disable' of '_lsprof.Profiler' objects>,200,200,0.0603,0.0603,0.0003015
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'all' of 'numpy.generic' objects>,9000,9000,7.1669,20.9026,0.104513
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'all' of 'numpy.ndarray' objects>,1824,1824,0.9108,5.4809,0.027404500000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'argmax' of 'numpy.ndarray' objects>,1624,1624,1.1265,1.1265,0.0056325
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'argmin' of 'numpy.ndarray' objects>,3000,3000,2.8733,2.8733,0.014366499999999999
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'astype' of 'numpy.ndarray' objects>,2000,2000,0.511,0.511,0.002555
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'clip' of 'numpy.ndarray' objects>,3000,3000,1.4191000000000003,8.8815,0.0444075
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'conj' of 'numpy.ndarray' objects>,200,200,0.07830000000000001,0.07830000000000001,0.00039150000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'copy' of 'numpy.ndarray' objects>,5000,5000,15.651100000000001,15.651100000000001,0.0782555
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'cumsum' of 'numpy.ndarray' objects>,3000,3000,8.594100000000001,8.594100000000001,0.0429705
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'diagonal' of 'numpy.ndarray' objects>,200,200,0.2584,0.2584,0.0012920000000000002
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'flatten' of 'numpy.ndarray' objects>,400,400,0.31310000000000004,0.31310000000000004,0.0015655000000000003
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'max' of 'numpy.ndarray' objects>,2000,2000,0.7772,5.397600000000001,0.026988
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'mean' of 'numpy.ndarray' objects>,200,200,0.1912,4.674500000000001,0.023372500000000004
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'min' of 'numpy.ndarray' objects>,2000,2000,0.6749,3.6302000000000003,0.018151
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'ravel' of 'numpy.ndarray' objects>,2000,2000,0.5523,0.5523,0.0027615
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'repeat' of 'numpy.ndarray' objects>,1000,1000,1.1421000000000001,1.1421000000000001,0.0057105
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'reshape' of 'numpy.ndarray' objects>,16600,16600,7.716700000000001,7.716700000000001,0.03858350000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'searchsorted' of 'numpy.ndarray' objects>,3000,3000,3.6995,3.6995,0.0184975
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'sort' of 'numpy.ndarray' objects>,400,400,0.0932,0.0932,0.00046600000000000005
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'sum' of 'numpy.ndarray' objects>,12024,12024,4.3635,24.434,0.12217
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'take' of 'numpy.ndarray' objects>,3000,3000,3.0989000000000004,3.0989000000000004,0.015494500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'trace' of 'numpy.ndarray' objects>,200,200,0.5894,0.5894,0.002947
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method numpy.array>,13024,13024,10.4176,15.4122,0.077061
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method numpy.asarray>,23320,23320,6.364000000000001,6.364000000000001,0.03182
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method numpy.asanyarray>,11200,11200,3.0066,3.0066,0.015033000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method numpy.arange>,1000,1000,1.1181,1.1181,0.005590500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method numpy.zeros>,2000,2000,1.3386,1.3386,0.006693
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method numpy.empty>,6013,6013,2.9355,2.9355,0.014677500000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method numpy.core._multiarray_umath.c_einsum>,5424,5424,14.794400000000001,14.794400000000001,0.07397200000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method numpy.core._multiarray_umath.normalize_axis_index>,600,600,0.1486,0.1486,0.0007430000000000001
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method numpy.seterrobj>,6800,6800,2.4867,2.4867,0.0124335
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<built-in method numpy.geterrobj>,13600,13600,1.3967,1.3967,0.0069835
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'reduce' of 'numpy.ufunc' objects>,34848,34848,53.3455,53.3455,0.2667275
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'choice' of 'numpy.random.mtrand.RandomState' objects>,600,600,14.064700000000002,16.6112,0.083056
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<method 'uniform' of 'numpy.random.mtrand.RandomState' objects>,3000,3000,10.5806,10.5806,0.052903000000000006
+Reuters,PUBLIC,v8,0,miss_positions_1801_to_2000,200,~,0,<function SeedSequence.generate_state at 0x000001D77DAE7560>,200,200,11.1042,11.1042,0.055521

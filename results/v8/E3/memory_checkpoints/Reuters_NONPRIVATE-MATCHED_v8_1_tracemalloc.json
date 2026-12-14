@@ -1,0 +1,9 @@
+{
+  "dataset": "Reuters",
+  "method": "NONPRIVATE-MATCHED",
+  "implementation": "v8",
+  "seed": 1,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 232067683,
+  "elapsed_seconds": 62.46094309998443
+}

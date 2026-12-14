@@ -1,0 +1,51 @@
+{
+  "checked_utc": "2026-12-05T18:14:56.729042+00:00",
+  "passed": true,
+  "protected_files": 6652,
+  "tests_passed": 104,
+  "row_counts": {
+    "pilot_results": 22050,
+    "base_health": 585,
+    "exactness": 990,
+    "scaling_v6": 35775,
+    "stream_privacy": 6,
+    "lsc_validation_all_seeds": 245,
+    "lsc_validation_summary": 35
+  },
+  "stream_rows": 2520,
+  "stream_audits": 36,
+  "sensitivity_rows": 210,
+  "context_statuses": {
+    "complete": 100,
+    "budget_skip": 20
+  },
+  "context_grid_rows": 900,
+  "tables": 14,
+  "figures": 6,
+  "decisions": [
+    {
+      "criterion": "F1",
+      "passed": true
+    },
+    {
+      "criterion": "F2",
+      "passed": true
+    },
+    {
+      "criterion": "F3",
+      "passed": false
+    },
+    {
+      "criterion": "F4",
+      "passed": true
+    },
+    {
+      "criterion": "F5",
+      "passed": true
+    },
+    {
+      "criterion": "F6",
+      "passed": true
+    }
+  ]
+}

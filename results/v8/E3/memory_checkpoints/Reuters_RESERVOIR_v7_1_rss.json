@@ -1,0 +1,13 @@
+{
+  "dataset": "Reuters",
+  "method": "RESERVOIR",
+  "implementation": "v7",
+  "seed": 1,
+  "mode": "rss",
+  "rss_after_fit": 358694912,
+  "logical_array_bytes_after_fit": 53712384,
+  "rss_after_50": 270274560,
+  "logical_array_bytes_after_50": 29853904,
+  "peak_rss_bytes": 452141056,
+  "elapsed_seconds": 0.9084503999911249
+}

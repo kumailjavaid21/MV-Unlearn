@@ -1,0 +1,358 @@
+
+T2_utility_20c
+     dataset NONPRIVATE+PUBLIC ACC NONPRIVATE+PUBLIC NMI NONPRIVATE+PUBLIC ARI PUBLIC+PUBLIC ACC PUBLIC+PUBLIC NMI PUBLIC+PUBLIC ARI    RANDOM+DI ACC  RANDOM+DI NMI    RANDOM+DI ARI RANDOM+PUBLIC ACC RANDOM+PUBLIC NMI RANDOM+PUBLIC ARI
+        ALOI         0.702 ± 0.013         0.830 ± 0.007         0.599 ± 0.016    0.759 ± 0.017†    0.853 ± 0.005†    0.658 ± 0.019†   0.793 ± 0.016† 0.857 ± 0.005†   0.675 ± 0.016†  *0.837 ± 0.009†*  *0.884 ± 0.003†*  *0.740 ± 0.010†*
+Caltech101-7         0.570 ± 0.037         0.578 ± 0.024         0.449 ± 0.033   *0.590 ± 0.022*   *0.579 ± 0.028*   *0.471 ± 0.036*    0.583 ± 0.025 0.534 ± 0.035†    0.429 ± 0.035     0.568 ± 0.027     0.555 ± 0.031     0.423 ± 0.040
+ Handwritten       *0.846 ± 0.017*       *0.870 ± 0.018*       *0.808 ± 0.019*     0.841 ± 0.017     0.870 ± 0.015     0.803 ± 0.014    0.836 ± 0.030 0.841 ± 0.016†   0.776 ± 0.026†     0.824 ± 0.049    0.840 ± 0.028†    0.775 ± 0.047†
+   MNIST-10k       *0.868 ± 0.009*       *0.769 ± 0.010*       *0.746 ± 0.014*    0.856 ± 0.011†     0.756 ± 0.009     0.728 ± 0.017   0.733 ± 0.019† 0.702 ± 0.017†   0.620 ± 0.026†    0.744 ± 0.047†    0.704 ± 0.022†    0.630 ± 0.044†
+    NUS-WIDE         0.213 ± 0.012         0.111 ± 0.010         0.041 ± 0.006    0.233 ± 0.013†     0.122 ± 0.012     0.049 ± 0.008 *0.240 ± 0.013†* 0.125 ± 0.012† *0.062 ± 0.008†*     0.232 ± 0.017  *0.127 ± 0.007†*     0.050 ± 0.007
+NUS-WIDE-OBJ         0.130 ± 0.004         0.118 ± 0.002         0.033 ± 0.002     0.134 ± 0.012     0.115 ± 0.005     0.036 ± 0.007    0.134 ± 0.005  0.121 ± 0.003   0.040 ± 0.004†  *0.143 ± 0.006†*  *0.127 ± 0.004†*  *0.047 ± 0.005†*
+OutdoorScene         0.642 ± 0.025       *0.554 ± 0.021*       *0.452 ± 0.024*     0.636 ± 0.031     0.541 ± 0.023     0.431 ± 0.030   0.589 ± 0.022† 0.504 ± 0.021†   0.380 ± 0.020†   *0.645 ± 0.028*     0.550 ± 0.013     0.441 ± 0.019
+     Reuters         0.389 ± 0.061         0.274 ± 0.044         0.097 ± 0.083    0.342 ± 0.014†    0.241 ± 0.009†     0.042 ± 0.011   0.315 ± 0.010† 0.177 ± 0.015†   0.010 ± 0.005†  *0.475 ± 0.059†*  *0.337 ± 0.032†*  *0.202 ± 0.056†*
+
+T2b_utility_5c
+     dataset NONPRIVATE+PUBLIC ACC NONPRIVATE+PUBLIC NMI NONPRIVATE+PUBLIC ARI PUBLIC+PUBLIC ACC PUBLIC+PUBLIC NMI PUBLIC+PUBLIC ARI   RANDOM+DI ACC  RANDOM+DI NMI   RANDOM+DI ARI RANDOM+PUBLIC ACC RANDOM+PUBLIC NMI RANDOM+PUBLIC ARI
+        ALOI         0.710 ± 0.013         0.824 ± 0.004         0.596 ± 0.016     0.706 ± 0.014     0.823 ± 0.006     0.595 ± 0.016  0.731 ± 0.011†  0.821 ± 0.005   0.606 ± 0.011  *0.782 ± 0.017†*  *0.855 ± 0.007†*  *0.673 ± 0.016†*
+Caltech101-7         0.572 ± 0.033       *0.563 ± 0.034*         0.445 ± 0.031   *0.586 ± 0.056*     0.543 ± 0.037   *0.457 ± 0.071*   0.556 ± 0.035 0.471 ± 0.034†  0.370 ± 0.057†     0.525 ± 0.051     0.495 ± 0.056    0.382 ± 0.056†
+ Handwritten       *0.905 ± 0.043*       *0.867 ± 0.026*       *0.834 ± 0.045*     0.895 ± 0.040     0.857 ± 0.025     0.816 ± 0.042  0.771 ± 0.046† 0.736 ± 0.038†  0.645 ± 0.056†    0.794 ± 0.050†    0.761 ± 0.027†    0.686 ± 0.041†
+   MNIST-10k       *0.829 ± 0.021*       *0.728 ± 0.010*       *0.688 ± 0.024*     0.819 ± 0.024     0.712 ± 0.018     0.667 ± 0.030  0.676 ± 0.039† 0.608 ± 0.024†  0.517 ± 0.040†    0.681 ± 0.051†    0.585 ± 0.036†    0.488 ± 0.057†
+    NUS-WIDE         0.216 ± 0.013       *0.116 ± 0.007*         0.041 ± 0.010     0.202 ± 0.012     0.109 ± 0.009     0.032 ± 0.009 *0.222 ± 0.020*  0.104 ± 0.016 *0.052 ± 0.011*     0.216 ± 0.014     0.113 ± 0.011     0.041 ± 0.010
+NUS-WIDE-OBJ         0.129 ± 0.011       *0.112 ± 0.004*         0.031 ± 0.006   *0.134 ± 0.009*     0.109 ± 0.004     0.032 ± 0.006   0.131 ± 0.009 0.103 ± 0.005†   0.034 ± 0.006     0.131 ± 0.011     0.108 ± 0.006   *0.036 ± 0.008*
+OutdoorScene       *0.627 ± 0.039*       *0.526 ± 0.027*       *0.422 ± 0.028*     0.583 ± 0.037     0.509 ± 0.032     0.381 ± 0.036  0.505 ± 0.036† 0.425 ± 0.022†  0.287 ± 0.029†     0.573 ± 0.057     0.487 ± 0.034    0.361 ± 0.057†
+     Reuters         0.341 ± 0.017         0.187 ± 0.040         0.022 ± 0.014     0.335 ± 0.018     0.167 ± 0.029     0.014 ± 0.011  0.319 ± 0.023† 0.119 ± 0.036†   0.030 ± 0.009   *0.403 ± 0.062*   *0.245 ± 0.051*  *0.117 ± 0.072†*
+
+utility_inference
+     dataset  multiple strategy   prep metric  n_pairs  n_nonzero  wilcoxon_p   holm_p     HL difference [95% CI]
+        ALOI         5   PUBLIC PUBLIC    acc       10         10    0.625000 1.000000 -0.0031 [-0.0174, +0.0067]
+        ALOI         5   PUBLIC PUBLIC    nmi       10         10    1.000000 1.000000 -0.0003 [-0.0043, +0.0038]
+        ALOI         5   PUBLIC PUBLIC    ari       10         10    1.000000 1.000000 -0.0004 [-0.0161, +0.0146]
+        ALOI         5   RANDOM     DI    acc       10         10    0.001953 0.015625 +0.0206 [+0.0091, +0.0336]
+        ALOI         5   RANDOM     DI    nmi       10         10    0.083984 0.128906 -0.0028 [-0.0059, +0.0002]
+        ALOI         5   RANDOM     DI    ari       10         10    0.105469 0.316406 +0.0100 [-0.0018, +0.0219]
+        ALOI         5   RANDOM PUBLIC    acc       10         10    0.001953 0.015625 +0.0712 [+0.0590, +0.0836]
+        ALOI         5   RANDOM PUBLIC    nmi       10         10    0.001953 0.015625 +0.0321 [+0.0291, +0.0347]
+        ALOI         5   RANDOM PUBLIC    ari       10         10    0.001953 0.015625 +0.0774 [+0.0669, +0.0875]
+        ALOI        20   PUBLIC PUBLIC    acc       10         10    0.001953 0.015625 +0.0542 [+0.0423, +0.0683]
+        ALOI        20   PUBLIC PUBLIC    nmi       10         10    0.001953 0.015625 +0.0228 [+0.0185, +0.0271]
+        ALOI        20   PUBLIC PUBLIC    ari       10         10    0.001953 0.015625 +0.0562 [+0.0469, +0.0718]
+        ALOI        20   RANDOM     DI    acc       10         10    0.001953 0.015625 +0.0895 [+0.0745, +0.1035]
+        ALOI        20   RANDOM     DI    nmi       10         10    0.001953 0.015625 +0.0273 [+0.0219, +0.0331]
+        ALOI        20   RANDOM     DI    ari       10         10    0.001953 0.015625 +0.0742 [+0.0593, +0.0930]
+        ALOI        20   RANDOM PUBLIC    acc       10         10    0.001953 0.015625 +0.1343 [+0.1222, +0.1462]
+        ALOI        20   RANDOM PUBLIC    nmi       10         10    0.001953 0.015625 +0.0539 [+0.0495, +0.0589]
+        ALOI        20   RANDOM PUBLIC    ari       10         10    0.001953 0.015625 +0.1412 [+0.1289, +0.1549]
+Caltech101-7         5   PUBLIC PUBLIC    acc       10         10    0.865234 1.000000 +0.0028 [-0.0283, +0.0650]
+Caltech101-7         5   PUBLIC PUBLIC    nmi       10         10    0.375000 1.000000 -0.0217 [-0.0633, +0.0281]
+Caltech101-7         5   PUBLIC PUBLIC    ari       10         10    1.000000 1.000000 -0.0003 [-0.0396, +0.0693]
+Caltech101-7         5   RANDOM     DI    acc       10          9    0.261719 0.785156 -0.0170 [-0.0436, +0.0107]
+Caltech101-7         5   RANDOM     DI    nmi       10         10    0.003906 0.019531 -0.0955 [-0.1235, -0.0552]
+Caltech101-7         5   RANDOM     DI    ari       10         10    0.001953 0.015625 -0.0719 [-0.1030, -0.0493]
+Caltech101-7         5   RANDOM PUBLIC    acc       10          9    0.039062 0.156250 -0.0475 [-0.0928, -0.0023]
+Caltech101-7         5   RANDOM PUBLIC    nmi       10         10    0.013672 0.068359 -0.0656 [-0.1143, -0.0192]
+Caltech101-7         5   RANDOM PUBLIC    ari       10         10    0.009766 0.039062 -0.0635 [-0.1123, -0.0138]
+Caltech101-7        20   PUBLIC PUBLIC    acc       10         10    0.310547 1.000000 +0.0249 [-0.0170, +0.0498]
+Caltech101-7        20   PUBLIC PUBLIC    nmi       10         10    0.556641 1.000000 +0.0063 [-0.0292, +0.0255]
+Caltech101-7        20   PUBLIC PUBLIC    ari       10         10    0.160156 0.480469 +0.0273 [-0.0143, +0.0543]
+Caltech101-7        20   RANDOM     DI    acc       10         10    0.625000 0.625000 +0.0187 [-0.0260, +0.0515]
+Caltech101-7        20   RANDOM     DI    nmi       10         10    0.019531 0.039062 -0.0348 [-0.0880, -0.0100]
+Caltech101-7        20   RANDOM     DI    ari       10         10    0.492188 0.492188 -0.0146 [-0.0642, +0.0216]
+Caltech101-7        20   RANDOM PUBLIC    acc       10         10    0.748047 1.000000 -0.0011 [-0.0294, +0.0238]
+Caltech101-7        20   RANDOM PUBLIC    nmi       10         10    0.064453 0.128906 -0.0218 [-0.0513, +0.0076]
+Caltech101-7        20   RANDOM PUBLIC    ari       10         10    0.083984 0.167969 -0.0253 [-0.0564, +0.0022]
+ Handwritten         5   PUBLIC PUBLIC    acc       10         10    0.572266 1.000000 -0.0133 [-0.0587, +0.0404]
+ Handwritten         5   PUBLIC PUBLIC    nmi       10         10    0.625000 1.000000 -0.0046 [-0.0448, +0.0162]
+ Handwritten         5   PUBLIC PUBLIC    ari       10         10    0.431641 1.000000 -0.0147 [-0.0723, +0.0291]
+ Handwritten         5   RANDOM     DI    acc       10         10    0.003906 0.019531 -0.1450 [-0.1842, -0.0779]
+ Handwritten         5   RANDOM     DI    nmi       10         10    0.001953 0.015625 -0.1290 [-0.1657, -0.0995]
+ Handwritten         5   RANDOM     DI    ari       10         10    0.001953 0.015625 -0.1884 [-0.2433, -0.1392]
+ Handwritten         5   RANDOM PUBLIC    acc       10         10    0.001953 0.015625 -0.1092 [-0.1617, -0.0558]
+ Handwritten         5   RANDOM PUBLIC    nmi       10         10    0.001953 0.015625 -0.1050 [-0.1378, -0.0737]
+ Handwritten         5   RANDOM PUBLIC    ari       10         10    0.001953 0.015625 -0.1399 [-0.1968, -0.0950]
+ Handwritten        20   PUBLIC PUBLIC    acc       10          9    0.570312 1.000000 -0.0046 [-0.0208, +0.0108]
+ Handwritten        20   PUBLIC PUBLIC    nmi       10         10    0.845703 1.000000 -0.0008 [-0.0125, +0.0133]
+ Handwritten        20   PUBLIC PUBLIC    ari       10         10    0.492188 0.984375 -0.0047 [-0.0180, +0.0089]
+ Handwritten        20   RANDOM     DI    acc       10          9    0.250000 0.500000 -0.0088 [-0.0312, +0.0096]
+ Handwritten        20   RANDOM     DI    nmi       10         10    0.001953 0.015625 -0.0266 [-0.0429, -0.0155]
+ Handwritten        20   RANDOM     DI    ari       10         10    0.001953 0.015625 -0.0307 [-0.0535, -0.0109]
+ Handwritten        20   RANDOM PUBLIC    acc       10         10    0.445312 1.000000 -0.0067 [-0.0725, +0.0088]
+ Handwritten        20   RANDOM PUBLIC    nmi       10         10    0.001953 0.015625 -0.0286 [-0.0404, -0.0153]
+ Handwritten        20   RANDOM PUBLIC    ari       10         10    0.001953 0.015625 -0.0243 [-0.0657, -0.0149]
+   MNIST-10k         5   PUBLIC PUBLIC    acc       10         10    0.375000 1.000000 -0.0096 [-0.0408, +0.0192]
+   MNIST-10k         5   PUBLIC PUBLIC    nmi       10         10    0.130859 1.000000 -0.0162 [-0.0350, +0.0029]
+   MNIST-10k         5   PUBLIC PUBLIC    ari       10         10    0.193359 0.966797 -0.0194 [-0.0570, +0.0144]
+   MNIST-10k         5   RANDOM     DI    acc       10         10    0.001953 0.015625 -0.1530 [-0.1863, -0.1158]
+   MNIST-10k         5   RANDOM     DI    nmi       10         10    0.001953 0.015625 -0.1200 [-0.1362, -0.1042]
+   MNIST-10k         5   RANDOM     DI    ari       10         10    0.001953 0.015625 -0.1697 [-0.2032, -0.1306]
+   MNIST-10k         5   RANDOM PUBLIC    acc       10         10    0.001953 0.015625 -0.1517 [-0.1940, -0.0992]
+   MNIST-10k         5   RANDOM PUBLIC    nmi       10         10    0.001953 0.015625 -0.1431 [-0.1713, -0.1154]
+   MNIST-10k         5   RANDOM PUBLIC    ari       10         10    0.001953 0.015625 -0.2039 [-0.2497, -0.1504]
+   MNIST-10k        20   PUBLIC PUBLIC    acc       10         10    0.009766 0.048828 -0.0107 [-0.0218, -0.0028]
+   MNIST-10k        20   PUBLIC PUBLIC    nmi       10         10    0.037109 0.185547 -0.0115 [-0.0219, -0.0021]
+   MNIST-10k        20   PUBLIC PUBLIC    ari       10         10    0.013672 0.095703 -0.0174 [-0.0339, -0.0041]
+   MNIST-10k        20   RANDOM     DI    acc       10         10    0.001953 0.015625 -0.1320 [-0.1506, -0.1192]
+   MNIST-10k        20   RANDOM     DI    nmi       10         10    0.001953 0.015625 -0.0608 [-0.0866, -0.0558]
+   MNIST-10k        20   RANDOM     DI    ari       10         10    0.001953 0.015625 -0.1237 [-0.1496, -0.1076]
+   MNIST-10k        20   RANDOM PUBLIC    acc       10         10    0.001953 0.015625 -0.1338 [-0.1495, -0.0792]
+   MNIST-10k        20   RANDOM PUBLIC    nmi       10         10    0.001953 0.015625 -0.0661 [-0.0778, -0.0510]
+   MNIST-10k        20   RANDOM PUBLIC    ari       10         10    0.001953 0.015625 -0.1280 [-0.1411, -0.0813]
+    NUS-WIDE         5   PUBLIC PUBLIC    acc       10         10    0.029297 0.234375 -0.0111 [-0.0299, -0.0021]
+    NUS-WIDE         5   PUBLIC PUBLIC    nmi       10         10    0.193359 1.000000 -0.0073 [-0.0171, +0.0015]
+    NUS-WIDE         5   PUBLIC PUBLIC    ari       10         10    0.105469 0.632812 -0.0098 [-0.0198, +0.0024]
+    NUS-WIDE         5   RANDOM     DI    acc       10         10    0.695312 1.000000 +0.0031 [-0.0122, +0.0208]
+    NUS-WIDE         5   RANDOM     DI    nmi       10         10    0.064453 0.128906 -0.0133 [-0.0271, +0.0001]
+    NUS-WIDE         5   RANDOM     DI    ari       10         10    0.037109 0.148438 +0.0119 [+0.0017, +0.0201]
+    NUS-WIDE         5   RANDOM PUBLIC    acc       10         10    0.904297 1.000000 -0.0014 [-0.0122, +0.0101]
+    NUS-WIDE         5   RANDOM PUBLIC    nmi       10         10    0.322266 0.322266 -0.0033 [-0.0100, +0.0018]
+    NUS-WIDE         5   RANDOM PUBLIC    ari       10         10    0.845703 0.845703 +0.0006 [-0.0073, +0.0073]
+    NUS-WIDE        20   PUBLIC PUBLIC    acc       10         10    0.003906 0.027344 +0.0201 [+0.0118, +0.0302]
+    NUS-WIDE        20   PUBLIC PUBLIC    nmi       10         10    0.027344 0.164062 +0.0115 [+0.0030, +0.0175]
+    NUS-WIDE        20   PUBLIC PUBLIC    ari       10         10    0.027344 0.164062 +0.0081 [+0.0025, +0.0132]
+    NUS-WIDE        20   RANDOM     DI    acc       10         10    0.001953 0.015625 +0.0281 [+0.0198, +0.0368]
+    NUS-WIDE        20   RANDOM     DI    nmi       10         10    0.003906 0.015625 +0.0134 [+0.0098, +0.0193]
+    NUS-WIDE        20   RANDOM     DI    ari       10         10    0.001953 0.015625 +0.0206 [+0.0168, +0.0262]
+    NUS-WIDE        20   RANDOM PUBLIC    acc       10         10    0.048828 0.195312 +0.0205 [+0.0003, +0.0382]
+    NUS-WIDE        20   RANDOM PUBLIC    nmi       10         10    0.001953 0.015625 +0.0148 [+0.0081, +0.0227]
+    NUS-WIDE        20   RANDOM PUBLIC    ari       10         10    0.048828 0.146484 +0.0091 [+0.0005, +0.0167]
+NUS-WIDE-OBJ         5   PUBLIC PUBLIC    acc       10         10    0.492188 1.000000 +0.0057 [-0.0077, +0.0215]
+NUS-WIDE-OBJ         5   PUBLIC PUBLIC    nmi       10         10    0.160156 1.000000 -0.0034 [-0.0071, +0.0004]
+NUS-WIDE-OBJ         5   PUBLIC PUBLIC    ari       10         10    0.845703 1.000000 +0.0012 [-0.0063, +0.0084]
+NUS-WIDE-OBJ         5   RANDOM     DI    acc       10         10    0.921875 1.000000 +0.0012 [-0.0060, +0.0133]
+NUS-WIDE-OBJ         5   RANDOM     DI    nmi       10         10    0.003906 0.019531 -0.0088 [-0.0139, -0.0046]
+NUS-WIDE-OBJ         5   RANDOM     DI    ari       10         10    0.695312 0.695312 +0.0010 [-0.0025, +0.0084]
+NUS-WIDE-OBJ         5   RANDOM PUBLIC    acc       10         10    0.769531 1.000000 +0.0021 [-0.0112, +0.0173]
+NUS-WIDE-OBJ         5   RANDOM PUBLIC    nmi       10         10    0.064453 0.128906 -0.0043 [-0.0088, +0.0002]
+NUS-WIDE-OBJ         5   RANDOM PUBLIC    ari       10         10    0.275391 0.550781 +0.0025 [-0.0039, +0.0127]
+NUS-WIDE-OBJ        20   PUBLIC PUBLIC    acc       10         10    0.375000 1.000000 +0.0019 [-0.0018, +0.0146]
+NUS-WIDE-OBJ        20   PUBLIC PUBLIC    nmi       10         10    0.083984 0.335938 -0.0034 [-0.0066, +0.0004]
+NUS-WIDE-OBJ        20   PUBLIC PUBLIC    ari       10         10    0.556641 0.984375 +0.0016 [-0.0025, +0.0078]
+NUS-WIDE-OBJ        20   RANDOM     DI    acc       10         10    0.037109 0.111328 +0.0044 [+0.0004, +0.0093]
+NUS-WIDE-OBJ        20   RANDOM     DI    nmi       10         10    0.105469 0.105469 +0.0034 [-0.0014, +0.0043]
+NUS-WIDE-OBJ        20   RANDOM     DI    ari       10         10    0.001953 0.015625 +0.0061 [+0.0028, +0.0098]
+NUS-WIDE-OBJ        20   RANDOM PUBLIC    acc       10         10    0.001953 0.015625 +0.0144 [+0.0091, +0.0185]
+NUS-WIDE-OBJ        20   RANDOM PUBLIC    nmi       10         10    0.003906 0.015625 +0.0095 [+0.0056, +0.0114]
+NUS-WIDE-OBJ        20   RANDOM PUBLIC    ari       10         10    0.001953 0.015625 +0.0133 [+0.0098, +0.0167]
+OutdoorScene         5   PUBLIC PUBLIC    acc       10         10    0.037109 0.259766 -0.0434 [-0.0847, -0.0043]
+OutdoorScene         5   PUBLIC PUBLIC    nmi       10         10    0.492188 1.000000 -0.0160 [-0.0495, +0.0166]
+OutdoorScene         5   PUBLIC PUBLIC    ari       10         10    0.019531 0.156250 -0.0418 [-0.0712, -0.0090]
+OutdoorScene         5   RANDOM     DI    acc       10         10    0.001953 0.015625 -0.1160 [-0.1622, -0.0810]
+OutdoorScene         5   RANDOM     DI    nmi       10         10    0.001953 0.015625 -0.1028 [-0.1253, -0.0796]
+OutdoorScene         5   RANDOM     DI    ari       10         10    0.001953 0.015625 -0.1323 [-0.1621, -0.1104]
+OutdoorScene         5   RANDOM PUBLIC    acc       10         10    0.048828 0.156250 -0.0450 [-0.1104, -0.0047]
+OutdoorScene         5   RANDOM PUBLIC    nmi       10         10    0.037109 0.111328 -0.0373 [-0.0778, -0.0007]
+OutdoorScene         5   RANDOM PUBLIC    ari       10         10    0.005859 0.029297 -0.0479 [-0.1115, -0.0201]
+OutdoorScene        20   PUBLIC PUBLIC    acc       10         10    0.867188 1.000000 -0.0016 [-0.0270, +0.0133]
+OutdoorScene        20   PUBLIC PUBLIC    nmi       10         10    0.193359 0.580078 -0.0116 [-0.0369, +0.0115]
+OutdoorScene        20   PUBLIC PUBLIC    ari       10         10    0.105469 0.421875 -0.0177 [-0.0489, +0.0011]
+OutdoorScene        20   RANDOM     DI    acc       10         10    0.001953 0.015625 -0.0515 [-0.0757, -0.0267]
+OutdoorScene        20   RANDOM     DI    nmi       10         10    0.001953 0.015625 -0.0518 [-0.0673, -0.0322]
+OutdoorScene        20   RANDOM     DI    ari       10         10    0.001953 0.015625 -0.0736 [-0.0927, -0.0533]
+OutdoorScene        20   RANDOM PUBLIC    acc       10         10    0.375000 1.000000 +0.0090 [-0.0335, +0.0285]
+OutdoorScene        20   RANDOM PUBLIC    nmi       10         10    0.556641 0.556641 -0.0071 [-0.0184, +0.0120]
+OutdoorScene        20   RANDOM PUBLIC    ari       10         10    0.375000 0.375000 -0.0126 [-0.0262, +0.0074]
+     Reuters         5   PUBLIC PUBLIC    acc       10         10    0.099609 0.597656 -0.0039 [-0.0131, +0.0012]
+     Reuters         5   PUBLIC PUBLIC    nmi       10         10    0.232422 1.000000 -0.0266 [-0.0501, +0.0081]
+     Reuters         5   PUBLIC PUBLIC    ari       10         10    0.064453 0.451172 -0.0085 [-0.0176, +0.0000]
+     Reuters         5   RANDOM     DI    acc       10         10    0.005859 0.023438 -0.0223 [-0.0369, -0.0067]
+     Reuters         5   RANDOM     DI    nmi       10         10    0.009766 0.029297 -0.0726 [-0.1002, -0.0283]
+     Reuters         5   RANDOM     DI    ari       10         10    0.160156 0.320312 +0.0096 [-0.0059, +0.0184]
+     Reuters         5   RANDOM PUBLIC    acc       10         10    0.025391 0.126953 +0.0614 [+0.0056, +0.1195]
+     Reuters         5   RANDOM PUBLIC    nmi       10         10    0.019531 0.078125 +0.0519 [+0.0097, +0.1049]
+     Reuters         5   RANDOM PUBLIC    ari       10         10    0.009766 0.039062 +0.0942 [+0.0352, +0.1504]
+     Reuters        20   PUBLIC PUBLIC    acc       10         10    0.005859 0.035156 -0.0359 [-0.0937, -0.0060]
+     Reuters        20   PUBLIC PUBLIC    nmi       10         10    0.003906 0.027344 -0.0230 [-0.0597, -0.0057]
+     Reuters        20   PUBLIC PUBLIC    ari       10         10    0.064453 0.322266 -0.0136 [-0.0990, +0.0014]
+     Reuters        20   RANDOM     DI    acc       10         10    0.001953 0.015625 -0.0611 [-0.1194, -0.0292]
+     Reuters        20   RANDOM     DI    nmi       10         10    0.001953 0.015625 -0.0934 [-0.1317, -0.0603]
+     Reuters        20   RANDOM     DI    ari       10         10    0.001953 0.015625 -0.0455 [-0.1340, -0.0324]
+     Reuters        20   RANDOM PUBLIC    acc       10         10    0.001953 0.015625 +0.0867 [+0.0363, +0.1320]
+     Reuters        20   RANDOM PUBLIC    nmi       10         10    0.005859 0.017578 +0.0612 [+0.0255, +0.0977]
+     Reuters        20   RANDOM PUBLIC    ari       10         10    0.001953 0.015625 +0.1045 [+0.0473, +0.1623]
+
+random_capacity_summary
+     dataset          strategy capacity   m             ACC             NMI             ARI      UPDATE (ms) anchor-hit fraction matched UPDATE (ms) ACC gap vs NONPRIVATE (points)
+   MNIST-10k NONPRIVATE+PUBLIC      20c 200 *0.868 ± 0.009* *0.769 ± 0.010* *0.746 ± 0.014*    299.92 ± 9.85                  --       299.92 ± 9.85                          +0.00
+   MNIST-10k NONPRIVATE+PUBLIC      40c 400 *0.885 ± 0.005* *0.789 ± 0.004* *0.775 ± 0.007*   702.60 ± 87.78                  --      702.60 ± 87.78                          +0.00
+   MNIST-10k NONPRIVATE+PUBLIC      80c 800 *0.898 ± 0.006* *0.802 ± 0.006* *0.796 ± 0.009*  1242.78 ± 21.26                  --     1242.78 ± 21.26                          +0.00
+   MNIST-10k         RANDOM+DI      20c 200   0.733 ± 0.019   0.702 ± 0.017   0.620 ± 0.026      6.22 ± 0.64       0.028 ± 0.023       299.92 ± 9.85                         -13.42
+   MNIST-10k         RANDOM+DI      40c 400   0.756 ± 0.014   0.738 ± 0.011   0.664 ± 0.017     27.85 ± 3.00       0.068 ± 0.032      702.60 ± 87.78                         -12.92
+   MNIST-10k         RANDOM+DI      80c 800   0.770 ± 0.007   0.763 ± 0.006   0.690 ± 0.010     92.42 ± 3.94       0.132 ± 0.043     1242.78 ± 21.26                         -12.85
+   MNIST-10k     RANDOM+PUBLIC      20c 200   0.744 ± 0.047   0.704 ± 0.022   0.630 ± 0.044      6.44 ± 0.46       0.046 ± 0.025       299.92 ± 9.85                         -12.36
+   MNIST-10k     RANDOM+PUBLIC      40c 400   0.762 ± 0.039   0.736 ± 0.015   0.664 ± 0.032     28.20 ± 3.07       0.058 ± 0.035      702.60 ± 87.78                         -12.29
+   MNIST-10k     RANDOM+PUBLIC      80c 800   0.767 ± 0.008   0.757 ± 0.007   0.682 ± 0.012     92.08 ± 4.63       0.128 ± 0.042     1242.78 ± 21.26                         -13.11
+OutdoorScene NONPRIVATE+PUBLIC      20c 160   0.642 ± 0.025 *0.554 ± 0.021* *0.452 ± 0.024*    107.21 ± 2.79                  --       107.21 ± 2.79                          +0.00
+OutdoorScene NONPRIVATE+PUBLIC      40c 320   0.575 ± 0.020   0.520 ± 0.015   0.394 ± 0.033    191.58 ± 3.89                  --       191.58 ± 3.89                          +0.00
+OutdoorScene NONPRIVATE+PUBLIC      80c 322   0.580 ± 0.021   0.521 ± 0.020   0.399 ± 0.024    193.47 ± 3.05                  --       193.47 ± 3.05                          +0.00
+OutdoorScene         RANDOM+DI      20c 160   0.589 ± 0.022   0.504 ± 0.021   0.380 ± 0.020      6.64 ± 0.50       0.130 ± 0.043       107.21 ± 2.79                          -5.28
+OutdoorScene         RANDOM+DI      40c 320   0.615 ± 0.024   0.527 ± 0.013   0.418 ± 0.020     23.06 ± 1.37       0.216 ± 0.064       191.58 ± 3.89                          +4.01
+OutdoorScene         RANDOM+DI      80c 322   0.615 ± 0.021   0.519 ± 0.014   0.406 ± 0.020     21.44 ± 2.00       0.208 ± 0.053       193.47 ± 3.05                          +3.49
+OutdoorScene     RANDOM+PUBLIC      20c 160 *0.645 ± 0.028*   0.550 ± 0.013   0.441 ± 0.019      6.31 ± 0.39       0.098 ± 0.048       107.21 ± 2.79                          +0.27
+OutdoorScene     RANDOM+PUBLIC      40c 320 *0.641 ± 0.034* *0.573 ± 0.014* *0.458 ± 0.018*     22.27 ± 0.59       0.178 ± 0.037       191.58 ± 3.89                          +6.61
+OutdoorScene     RANDOM+PUBLIC      80c 322 *0.636 ± 0.038* *0.569 ± 0.013* *0.454 ± 0.026*     21.89 ± 2.19       0.192 ± 0.069       193.47 ± 3.05                          +5.58
+     Reuters NONPRIVATE+PUBLIC      20c 120   0.389 ± 0.061   0.274 ± 0.044   0.097 ± 0.083  1100.98 ± 47.39                  --     1100.98 ± 47.39                          +0.00
+     Reuters NONPRIVATE+PUBLIC      40c 240   0.371 ± 0.059   0.251 ± 0.052   0.077 ± 0.084 2109.74 ± 285.72                  --    2109.74 ± 285.72                          +0.00
+     Reuters NONPRIVATE+PUBLIC      80c 480   0.358 ± 0.024   0.237 ± 0.034   0.067 ± 0.057 3184.80 ± 127.80                  --    3184.80 ± 127.80                          +0.00
+     Reuters         RANDOM+DI      20c 120   0.315 ± 0.010   0.177 ± 0.015   0.010 ± 0.005      5.49 ± 1.32       0.016 ± 0.016     1100.98 ± 47.39                          -7.31
+     Reuters         RANDOM+DI      40c 240   0.324 ± 0.010   0.189 ± 0.011   0.016 ± 0.008     14.60 ± 1.73       0.016 ± 0.016    2109.74 ± 285.72                          -4.74
+     Reuters         RANDOM+DI      80c 480   0.326 ± 0.006   0.188 ± 0.008   0.014 ± 0.006     67.94 ± 2.24       0.044 ± 0.023    3184.80 ± 127.80                          -3.24
+     Reuters     RANDOM+PUBLIC      20c 120 *0.475 ± 0.059* *0.337 ± 0.032* *0.202 ± 0.056*      4.94 ± 0.74       0.010 ± 0.011     1100.98 ± 47.39                          +8.62
+     Reuters     RANDOM+PUBLIC      40c 240 *0.493 ± 0.061* *0.359 ± 0.038* *0.213 ± 0.073*     15.42 ± 3.07       0.028 ± 0.019    2109.74 ± 285.72                         +12.19
+     Reuters     RANDOM+PUBLIC      80c 480 *0.377 ± 0.073* *0.243 ± 0.076* *0.069 ± 0.093*     67.79 ± 4.04       0.040 ± 0.028    3184.80 ± 127.80                          +1.90
+
+sensitivity (source: results/v6/sensitivity.csv; no new fits)
+    dataset   strategy   prep  multiple  n_anchors  k  dim  acc_mean  acc_std  nmi_mean  ari_mean  single_update_mean_ms  n_seeds
+Handwritten NONPRIVATE PUBLIC         5         50  5   50  0.905333 0.042859  0.867376  0.834414              62.709538       10
+Handwritten NONPRIVATE PUBLIC        10        100  5   50  0.846833 0.017664  0.859748  0.800271              93.239728       10
+Handwritten NONPRIVATE PUBLIC        20        200  3   50  0.842417 0.017535  0.863050  0.802086                    NaN       10
+Handwritten NONPRIVATE PUBLIC        20        200  5   50  0.846167 0.016705  0.869738  0.807594             170.125345       10
+Handwritten NONPRIVATE PUBLIC        20        200 10   50  0.848833 0.013536  0.868420  0.803583                    NaN       10
+Handwritten NONPRIVATE PUBLIC        40        240  5   50  0.839000 0.013737  0.868006  0.806354             203.797938       10
+Handwritten     RANDOM     DI         5         50  5   50  0.769583 0.043107  0.733463  0.646904               5.188085       10
+Handwritten     RANDOM     DI        10        100  5   50  0.815833 0.046682  0.811484  0.737708               8.070937       10
+Handwritten     RANDOM     DI        20        200  3   50  0.836167 0.024099  0.826720  0.762272                    NaN       10
+Handwritten     RANDOM     DI        20        200  5   25  0.810833 0.040938  0.823279  0.747462                    NaN       10
+Handwritten     RANDOM     DI        20        200  5   50  0.839833 0.030754  0.836914  0.775622              18.073936       10
+Handwritten     RANDOM     DI        20        200  5  100  0.849417 0.022354  0.854184  0.794197                    NaN       10
+Handwritten     RANDOM     DI        20        200 10   50  0.833417 0.030318  0.829558  0.759692                    NaN       10
+Handwritten     RANDOM     DI        40        240  5   50  0.840083 0.025223  0.852277  0.786465              23.949887       10
+  MNIST-10k NONPRIVATE PUBLIC         5         50  5   50  0.828300 0.023855  0.727180  0.688257             157.160060        5
+  MNIST-10k NONPRIVATE PUBLIC        10        100  5   50  0.861167 0.014776  0.758156  0.734435             240.221757        5
+  MNIST-10k NONPRIVATE PUBLIC        20        200  3   50  0.877867 0.006330  0.775622  0.761332                    NaN        5
+  MNIST-10k NONPRIVATE PUBLIC        20        200  5   50  0.870433 0.011351  0.772724  0.751216             394.995516        5
+  MNIST-10k NONPRIVATE PUBLIC        20        200 10   50  0.865933 0.013763  0.769898  0.745671                    NaN        5
+  MNIST-10k NONPRIVATE PUBLIC        40        400  5   50  0.885133 0.005108  0.787903  0.774301             763.278090        5
+  MNIST-10k     RANDOM     DI         5         50  5   50  0.615867 0.050453  0.570504  0.450550               4.568340        5
+  MNIST-10k     RANDOM     DI        10        100  5   50  0.708633 0.019307  0.662062  0.575024               5.541387        5
+  MNIST-10k     RANDOM     DI        20        200  3   50  0.751533 0.053580  0.709178  0.638011                    NaN        5
+  MNIST-10k     RANDOM     DI        20        200  5   25  0.705233 0.078537  0.669239  0.568473                    NaN        5
+  MNIST-10k     RANDOM     DI        20        200  5   50  0.754067 0.050368  0.712715  0.640588               8.746660        5
+  MNIST-10k     RANDOM     DI        20        200  5  100  0.754067 0.050368  0.712715  0.640588                    NaN        5
+  MNIST-10k     RANDOM     DI        20        200 10   50  0.728900 0.050075  0.688891  0.606777                    NaN        5
+  MNIST-10k     RANDOM     DI        40        400  5   50  0.741967 0.010238  0.735385  0.652149              33.724679        5
+
+stream_cumulative_by_seed (source: results/v6/stream_v6.csv; no new fits)
+     dataset  seed          method  measured_requests  measured_total_seconds
+NUS-WIDE-OBJ     0 MATCHED-RETRAIN                 20              152.069661
+NUS-WIDE-OBJ     0        R-DELETE                200               28.765076
+NUS-WIDE-OBJ     0      ROW-DELETE                200               28.170914
+NUS-WIDE-OBJ     1 MATCHED-RETRAIN                 20              155.589959
+NUS-WIDE-OBJ     1        R-DELETE                200               29.367124
+NUS-WIDE-OBJ     1      ROW-DELETE                200               28.652092
+NUS-WIDE-OBJ     2 MATCHED-RETRAIN                 20              153.962957
+NUS-WIDE-OBJ     2        R-DELETE                200               29.577642
+NUS-WIDE-OBJ     2      ROW-DELETE                200               29.223787
+     Reuters     0 MATCHED-RETRAIN                 20               25.955853
+     Reuters     0        R-DELETE                200                1.448634
+     Reuters     0      ROW-DELETE                200                1.074310
+     Reuters     1 MATCHED-RETRAIN                 20               25.247052
+     Reuters     1        R-DELETE                200                1.462945
+     Reuters     1      ROW-DELETE                200                1.127797
+     Reuters     2 MATCHED-RETRAIN                 20               24.199450
+     Reuters     2        R-DELETE                200                1.281016
+     Reuters     2      ROW-DELETE                200                1.150015
+
+stream_latency (source: results/v6/stream_v6.csv; MATCHED is measured every 10th request, without extrapolation; no new fits)
+     dataset          method  n_seeds  measured_requests_per_seed  timing_stride  mean_update_ms  p50_update_ms  p90_update_ms  p95_update_ms  p99_update_ms  cumulative_measured_mean_seconds  cumulative_measured_std_seconds
+NUS-WIDE-OBJ MATCHED-RETRAIN        3                          20             10     7693.709627     7577.90950     8403.11161    8731.340230    9223.772791                        153.874193                         1.761827
+NUS-WIDE-OBJ        R-DELETE        3                         200              1      146.183069      132.32215      176.22386     216.429365     378.344180                         29.236614                         0.421712
+NUS-WIDE-OBJ      ROW-DELETE        3                         200              1      143.411321      138.17555      178.19074     186.609215     217.427238                         28.682264                         0.527085
+     Reuters MATCHED-RETRAIN        3                          20             10     1256.705912     1242.59640     1378.55999    1458.703435    1647.434662                         25.134118                         0.883631
+     Reuters        R-DELETE        3                         200              1        6.987660        5.34305        7.52365       8.387980      87.396812                          1.397532                         0.101159
+     Reuters      ROW-DELETE        3                         200              1        5.586869        5.14630        7.34120       8.117655      10.329352                          1.117374                         0.038914
+
+stream_checkpoints (source: results/v6/exactness.csv; no new fits)
+     dataset   strategy   prep  request  n_audits  passed  max_abs_diff  labels_identical
+NUS-WIDE-OBJ NONPRIVATE PUBLIC    100.0         3       3           0.0              True
+NUS-WIDE-OBJ NONPRIVATE PUBLIC    200.0         3       3           0.0              True
+NUS-WIDE-OBJ     PUBLIC PUBLIC    100.0         3       3           0.0              True
+NUS-WIDE-OBJ     PUBLIC PUBLIC    200.0         3       3           0.0              True
+NUS-WIDE-OBJ     RANDOM     DI    100.0         3       3           0.0              True
+NUS-WIDE-OBJ     RANDOM     DI    200.0         3       3           0.0              True
+     Reuters NONPRIVATE PUBLIC    100.0         3       3           0.0              True
+     Reuters NONPRIVATE PUBLIC    200.0         3       3           0.0              True
+     Reuters     PUBLIC PUBLIC    100.0         3       3           0.0              True
+     Reuters     PUBLIC PUBLIC    200.0         3       3           0.0              True
+     Reuters     RANDOM     DI    100.0         3       3           0.0              True
+     Reuters     RANDOM     DI    200.0         3       3           0.0              True
+
+scaling_slopes (source: results/v6/scaling_v6.csv; all slopes in CSV, single/5% UPDATE below; no new fits)
+     dataset   strategy          method request_type timing_mode  mean_slope  median_slope
+        ALOI NONPRIVATE ANCHOR-DOWNDATE   batch_5pct      UPDATE    0.770855      0.750566
+        ALOI NONPRIVATE ANCHOR-DOWNDATE       single      UPDATE    0.670024      0.677156
+        ALOI NONPRIVATE   FRESH-RETRAIN   batch_5pct      UPDATE    0.775472      0.755902
+        ALOI NONPRIVATE   FRESH-RETRAIN       single      UPDATE    0.840938      0.843423
+        ALOI NONPRIVATE MATCHED-RETRAIN   batch_5pct      UPDATE    0.841909      0.873805
+        ALOI NONPRIVATE MATCHED-RETRAIN       single      UPDATE    0.930155      0.934375
+        ALOI     PUBLIC       OWN-FRESH   batch_5pct      UPDATE    0.737992      0.742982
+        ALOI     PUBLIC       OWN-FRESH       single      UPDATE    0.711601      0.713264
+        ALOI     PUBLIC     OWN-REBUILD   batch_5pct      UPDATE    0.714157      0.705560
+        ALOI     PUBLIC     OWN-REBUILD       single      UPDATE    0.723508      0.702629
+        ALOI     PUBLIC      ROW-DELETE   batch_5pct      UPDATE   -0.114026     -0.099331
+        ALOI     PUBLIC      ROW-DELETE       single      UPDATE   -0.038904     -0.035619
+        ALOI     RANDOM       OWN-FRESH   batch_5pct      UPDATE    0.694691      0.688913
+        ALOI     RANDOM       OWN-FRESH       single      UPDATE    0.722305      0.701258
+        ALOI     RANDOM     OWN-REBUILD   batch_5pct      UPDATE    0.718193      0.751412
+        ALOI     RANDOM     OWN-REBUILD       single      UPDATE    0.724907      0.702737
+        ALOI     RANDOM        R-DELETE   batch_5pct      UPDATE    0.434464      0.403772
+        ALOI     RANDOM        R-DELETE       single      UPDATE   -0.076414     -0.078770
+   MNIST-10k NONPRIVATE ANCHOR-DOWNDATE   batch_5pct      UPDATE    0.742498      0.747081
+   MNIST-10k NONPRIVATE ANCHOR-DOWNDATE       single      UPDATE    0.786382      0.797367
+   MNIST-10k NONPRIVATE   FRESH-RETRAIN   batch_5pct      UPDATE    0.970689      0.987323
+   MNIST-10k NONPRIVATE   FRESH-RETRAIN       single      UPDATE    0.945318      0.930227
+   MNIST-10k NONPRIVATE MATCHED-RETRAIN   batch_5pct      UPDATE    1.164486      1.138770
+   MNIST-10k NONPRIVATE MATCHED-RETRAIN       single      UPDATE    1.119243      1.104176
+   MNIST-10k     PUBLIC       OWN-FRESH   batch_5pct      UPDATE    0.869642      0.820909
+   MNIST-10k     PUBLIC       OWN-FRESH       single      UPDATE    0.884928      0.861990
+   MNIST-10k     PUBLIC     OWN-REBUILD   batch_5pct      UPDATE    0.956649      0.872507
+   MNIST-10k     PUBLIC     OWN-REBUILD       single      UPDATE    0.905949      0.888059
+   MNIST-10k     PUBLIC      ROW-DELETE   batch_5pct      UPDATE    0.107398      0.089074
+   MNIST-10k     PUBLIC      ROW-DELETE       single      UPDATE    0.028951      0.051571
+   MNIST-10k     RANDOM       OWN-FRESH   batch_5pct      UPDATE    0.924011      0.859617
+   MNIST-10k     RANDOM       OWN-FRESH       single      UPDATE    0.895350      0.881433
+   MNIST-10k     RANDOM     OWN-REBUILD   batch_5pct      UPDATE    0.915125      0.923751
+   MNIST-10k     RANDOM     OWN-REBUILD       single      UPDATE    0.896099      0.873710
+   MNIST-10k     RANDOM        R-DELETE   batch_5pct      UPDATE    0.958612      0.948440
+   MNIST-10k     RANDOM        R-DELETE       single      UPDATE    0.042727      0.014023
+NUS-WIDE-OBJ NONPRIVATE ANCHOR-DOWNDATE   batch_5pct      UPDATE    0.847340      0.841854
+NUS-WIDE-OBJ NONPRIVATE ANCHOR-DOWNDATE       single      UPDATE    0.796704      0.801798
+NUS-WIDE-OBJ NONPRIVATE   FRESH-RETRAIN   batch_5pct      UPDATE    1.062455      1.069116
+NUS-WIDE-OBJ NONPRIVATE   FRESH-RETRAIN       single      UPDATE    1.089875      1.096417
+NUS-WIDE-OBJ NONPRIVATE MATCHED-RETRAIN   batch_5pct      UPDATE    1.094015      1.100294
+NUS-WIDE-OBJ NONPRIVATE MATCHED-RETRAIN       single      UPDATE    1.122824      1.123192
+NUS-WIDE-OBJ     PUBLIC       OWN-FRESH   batch_5pct      UPDATE    0.851177      0.839003
+NUS-WIDE-OBJ     PUBLIC       OWN-FRESH       single      UPDATE    0.866966      0.868583
+NUS-WIDE-OBJ     PUBLIC     OWN-REBUILD   batch_5pct      UPDATE    0.858873      0.861545
+NUS-WIDE-OBJ     PUBLIC     OWN-REBUILD       single      UPDATE    0.865108      0.874678
+NUS-WIDE-OBJ     PUBLIC      ROW-DELETE   batch_5pct      UPDATE   -0.012313     -0.058516
+NUS-WIDE-OBJ     PUBLIC      ROW-DELETE       single      UPDATE   -0.010533     -0.011811
+NUS-WIDE-OBJ     RANDOM       OWN-FRESH   batch_5pct      UPDATE    0.883433      0.873023
+NUS-WIDE-OBJ     RANDOM       OWN-FRESH       single      UPDATE    0.877257      0.880630
+NUS-WIDE-OBJ     RANDOM     OWN-REBUILD   batch_5pct      UPDATE    0.874379      0.865246
+NUS-WIDE-OBJ     RANDOM     OWN-REBUILD       single      UPDATE    0.874092      0.882742
+NUS-WIDE-OBJ     RANDOM        R-DELETE   batch_5pct      UPDATE    0.725360      0.702140
+NUS-WIDE-OBJ     RANDOM        R-DELETE       single      UPDATE   -0.024234     -0.011314
+     Reuters NONPRIVATE ANCHOR-DOWNDATE   batch_5pct      UPDATE    0.876614      0.840858
+     Reuters NONPRIVATE ANCHOR-DOWNDATE       single      UPDATE    0.881136      0.896133
+     Reuters NONPRIVATE   FRESH-RETRAIN   batch_5pct      UPDATE    1.103950      1.093200
+     Reuters NONPRIVATE   FRESH-RETRAIN       single      UPDATE    1.117623      1.112437
+     Reuters NONPRIVATE MATCHED-RETRAIN   batch_5pct      UPDATE    1.289758      1.299639
+     Reuters NONPRIVATE MATCHED-RETRAIN       single      UPDATE    1.221775      1.207899
+     Reuters     PUBLIC       OWN-FRESH   batch_5pct      UPDATE    0.962004      0.964473
+     Reuters     PUBLIC       OWN-FRESH       single      UPDATE    0.934807      0.922247
+     Reuters     PUBLIC     OWN-REBUILD   batch_5pct      UPDATE    0.942501      0.953945
+     Reuters     PUBLIC     OWN-REBUILD       single      UPDATE    0.946243      0.924555
+     Reuters     PUBLIC      ROW-DELETE   batch_5pct      UPDATE    0.133549      0.130294
+     Reuters     PUBLIC      ROW-DELETE       single      UPDATE    0.011352      0.017412
+     Reuters     RANDOM       OWN-FRESH   batch_5pct      UPDATE    0.973457      0.965308
+     Reuters     RANDOM       OWN-FRESH       single      UPDATE    0.941520      0.930408
+     Reuters     RANDOM     OWN-REBUILD   batch_5pct      UPDATE    0.959220      0.981577
+     Reuters     RANDOM     OWN-REBUILD       single      UPDATE    0.947576      0.949112
+     Reuters     RANDOM        R-DELETE   batch_5pct      UPDATE    0.793812      0.844146
+     Reuters     RANDOM        R-DELETE       single      UPDATE    0.098730      0.012340
+
+capacity_law (source: results/v6/capacity_law_correlation.csv; no new fits)
+ spearman_rho      p_value  n_cells
+    -0.708897 5.051047e-08       45
+........................................................................ [ 61%]
+..............................................                           [100%]
+118 passed in 33.85s
+

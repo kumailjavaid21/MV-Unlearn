@@ -1,0 +1,13 @@
+{
+  "dataset": "NUS-WIDE-OBJ",
+  "method": "RESERVOIR",
+  "implementation": "v7",
+  "seed": 0,
+  "mode": "rss",
+  "rss_after_fit": 836628480,
+  "logical_array_bytes_after_fit": 162110848,
+  "rss_after_50": 338694144,
+  "logical_array_bytes_after_50": 123950848,
+  "peak_rss_bytes": 1422544896,
+  "elapsed_seconds": 48.06809929999872
+}

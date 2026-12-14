@@ -1,0 +1,2 @@
+dataset,seed,method,prep,n_anchors,n_train,request_type,request,update_seconds,retrain_trigger,anchors_changed,path,timing_source
+MNIST-10k,1,NONPRIVATE-MATCHED,PUBLIC,200,6000,batch_5pct,0,0.3572819998953491,True,True,matched_retrain,v7 A identical requests/call protocol

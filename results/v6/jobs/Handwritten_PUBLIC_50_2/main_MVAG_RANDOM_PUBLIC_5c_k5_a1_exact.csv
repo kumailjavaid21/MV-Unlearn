@@ -1,0 +1,3 @@
+dataset,seed,model,pipeline,strategy,prep,anchor_type,multiple,rho,g_scale,epsilon,T,alpha,dim,public_fraction,shift,study,status,n_anchors,m_cap_reason,chosen_m,n_train,n_never,n_shadows,setting,rate,method,matrix,max_abs_diff,labels_identical,anchors_are_retained_samples,passed
+Handwritten,2,MVAG,MVAG,RANDOM,PUBLIC,random,5,0.0,0.0,,0,1.0,50,0.2,False,main,complete,50,requested,,1200,400,16,random,0.05,R-DELETE,s0_,0.0,True,True,True
+Handwritten,2,MVAG,MVAG,RANDOM,PUBLIC,random,5,0.0,0.0,,0,1.0,50,0.2,False,main,complete,50,requested,,1200,400,16,random,0.1,R-DELETE,s0_,0.0,True,True,True

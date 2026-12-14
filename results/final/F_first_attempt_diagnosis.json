@@ -1,0 +1,48 @@
+{
+  "classification": "packaging/known-value failure",
+  "assertion": "raise AssertionError('An expected-value check failed. The measured values and check records were retained.')",
+  "return_condition": "bool(not len(mismatches) and all(row[\"passed\"] for row in checks))",
+  "mismatches": [
+    {
+      "metric": "cost_error_median_pct",
+      "observed": 44.56153218742198,
+      "expected": 1.7,
+      "decimals": 1,
+      "passed": false
+    },
+    {
+      "metric": "cost_error_max_pct",
+      "observed": 258.17215122734024,
+      "expected": 6.6,
+      "decimals": 1,
+      "passed": false
+    }
+  ],
+  "recomputations_passed": 130,
+  "recomputations_total": 130,
+  "incomplete_E4_used_by_assertion": false,
+  "cause": "The v8 brief named 32 cells without a source. The packager selected the v6 dispatcher table. The expected values describe the v7 Theorem-5 reservoir model.",
+  "corrected_theorem5_checks": [
+    {
+      "metric": "cost_model_cell_count",
+      "observed": 32.0,
+      "expected": 32.0,
+      "decimals": 0.0,
+      "passed": true
+    },
+    {
+      "metric": "cost_error_median_pct",
+      "observed": 1.739822099008201,
+      "expected": 1.7,
+      "decimals": 1.0,
+      "passed": true
+    },
+    {
+      "metric": "cost_error_max_pct",
+      "observed": 6.573111566270555,
+      "expected": 6.6,
+      "decimals": 1.0,
+      "passed": true
+    }
+  ]
+}

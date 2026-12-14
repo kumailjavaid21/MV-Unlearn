@@ -1,0 +1,25 @@
+Scaling checkpoints 2644, previously resumed 0, pending 356
+Scaling 2 RESERVOIR+DI TRAIN=7500: 6/356 resumed
+Scaling 2 RESERVOIR+DI TRAIN=15000: 56/356 resumed
+Scaling 2 RESERVOIR+DI TRAIN=30000: 106/356 resumed
+Scaling 2 RESERVOIR+DI TRAIN=60899: 156/356 resumed
+Scaling 2 RESERVOIR+PUBLIC TRAIN=7500: 206/356 resumed
+Scaling 2 RESERVOIR+PUBLIC TRAIN=15000: 256/356 resumed
+Scaling 2 RESERVOIR+PUBLIC TRAIN=30000: 306/356 resumed
+Scaling 2 RESERVOIR+PUBLIC TRAIN=60899: 356/356 resumed
+large YouTubeFace_sel_fea_PUBLIC_v7_0_rss: recorded
+large YouTubeFace_sel_fea_PUBLIC_v7_0_tracemalloc: recorded
+large YouTubeFace_sel_fea_PUBLIC_v8_0_rss: recorded
+large YouTubeFace_sel_fea_PUBLIC_v8_0_tracemalloc: recorded
+large YouTubeFace_sel_fea_RANDOM_v7_0_rss: recorded
+large YouTubeFace_sel_fea_RANDOM_v7_0_tracemalloc: recorded
+large YouTubeFace_sel_fea_RANDOM_v8_0_rss: recorded
+large YouTubeFace_sel_fea_RANDOM_v8_0_tracemalloc: recorded
+large YouTubeFace_sel_fea_RESERVOIR_v7_0_rss: recorded
+large YouTubeFace_sel_fea_RESERVOIR_v7_0_tracemalloc: recorded
+large YouTubeFace_sel_fea_RESERVOIR_v8_0_rss: recorded
+large YouTubeFace_sel_fea_RESERVOIR_v8_0_tracemalloc: recorded
+large YouTubeFace_sel_fea_NONPRIVATE-MATCHED_v7_0_rss: recorded
+large YouTubeFace_sel_fea_NONPRIVATE-MATCHED_v7_0_tracemalloc: recorded
+large YouTubeFace_sel_fea_NONPRIVATE-MATCHED_v8_0_rss: recorded
+large YouTubeFace_sel_fea_NONPRIVATE-MATCHED_v8_0_tracemalloc: recorded

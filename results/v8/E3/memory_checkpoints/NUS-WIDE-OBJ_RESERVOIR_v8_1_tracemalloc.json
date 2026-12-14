@@ -1,0 +1,9 @@
+{
+  "dataset": "NUS-WIDE-OBJ",
+  "method": "RESERVOIR",
+  "implementation": "v8",
+  "seed": 1,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 381478506,
+  "elapsed_seconds": 54.117466499999864
+}

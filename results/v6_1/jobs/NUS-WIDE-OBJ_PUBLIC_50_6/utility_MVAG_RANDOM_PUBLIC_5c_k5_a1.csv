@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,multiple,n_anchors,n_train,m_cap_reason,acc,nmi,ari,fit_update_seconds,label_seconds,spectral_seed,anchor_n_init,source,context_source
+NUS-WIDE-OBJ,6,RANDOM,PUBLIC,5,155,18000,requested,0.1282222222222222,0.10884207750515666,0.03625638460182671,0.49193409993313253,0.030405200086534023,1805975249,3,v6.1 new seed,"v6 prepare, new seed"

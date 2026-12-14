@@ -1,0 +1,13 @@
+{
+  "dataset": "Handwritten",
+  "method": "NONPRIVATE-MATCHED",
+  "implementation": "v7",
+  "seed": 1,
+  "mode": "rss",
+  "rss_after_fit": 278392832,
+  "logical_array_bytes_after_fit": 20120848,
+  "rss_after_50": 282411008,
+  "logical_array_bytes_after_50": 22407648,
+  "peak_rss_bytes": 319557632,
+  "elapsed_seconds": 9.57916860000114
+}

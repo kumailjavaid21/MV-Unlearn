@@ -1,0 +1,56 @@
+{
+  "status": "Complete",
+  "active_phase": "complete",
+  "verified_utc": "2026-12-10T09:40:32.587621+00:00",
+  "utility_cells": 320,
+  "baseline_cells": 180,
+  "exactness_audits": 952,
+  "memory_cases": 67,
+  "memory_call_rows": 279,
+  "tests_passed": 141,
+  "expected_upstream_failures": 9,
+  "protected_files": 21372,
+  "plots_visually_reviewed": true,
+  "historical_recovery_state": {
+    "active_phase": "B_baselines",
+    "timing_log": "timing_run.log",
+    "timing_session": 67896,
+    "cache_junction": "results/v7/cache -> C:/Users/Kumail/.[redacted]/cache/mvunlearn_v7",
+    "utility_complete": 320,
+    "exactness_audits": 792,
+    "distribution_pvalues": [
+      0.3125603762989242,
+      0.5844631626636774
+    ],
+    "protected_files": 21372,
+    "tests_passed": 139,
+    "ginart_repo_commit": "014d4c49f6037fe0c8a0d590b7021da07221b8f8",
+    "paper_version": "v2",
+    "pdf_sha256": "0bf30f21084a4a2606867c3fa80aba4ff47db02234506a3559cb0cce448ab11e",
+    "notes": "A utility320complete; G2 primaryDI5m MNIST gap-3.25points passes<=5, macro4DSgap-3.7218 fails<=2 => G2FAIL. Exactness792/792zero incl6Reutersstreams. Chi p.31256,.58446pass. A timing320RES cells complete, references200cells/scaling180cells ongoing. privacy.py/privacy_fit.py implemented; helperPTY52735 waits timingcomplete then phaseprivacy in UTF8 privacy_run.log. Budgetplan uses measuredrefs + conservative Ginart proxy; savesflags beforefits; defaultgrid Qdefault/half,DCdefault+8+32 unlessbudgetcuts; asyncDCpreference stillpending (no reply yet). ginart_adapters.py implemented exact coupledQ+DC; tests corrected geometry pass. 9 strict expected upstream failures +passing fixes +conditional Gaussian forwardparity pass, ledger ginart_corrections.mdcomplete. ginart_validation.py runs original toy/Handwritten appendix inB (notyetexecuted), protected clone unedited and generatedpycachearchivedprivate(imports nowdisablebytecode). baselines.py implemented privatecase checkpoints, utility first then200stream+50single+batch, LPTschedule. Still implement memory.py,paper.py,finalverification,optionalfileabsentskip,maybe smoke B functionality. Need monitor A timing/auto privacy; launch B afterprivacy manually (notfinishuntilmissingmodulesready). Fulltests aftereveryphase and21372oldhashes. NewprivatecachejunctionC81GBfree, D4.4GB. Preserveallfiles/noinstalls. User approves paperarxivabs/PDFonly versionv2PDFsha0bf30...; retrievedPDF/textlocalprovenance. Keys nestedacrossr/preps; Fprivate? fixed acrossr/deletion andpreps. KeyBanknewinitializationlockedtoavoidsharedprepraces. Publicrefsloadv6/v6_1models andPUBLICanchors strictlyreadonly. Modelcache compactGZIP; loadrestoresviews/cross/learnersx andgraphmetadata. Sourcewarningsr=mdupepoints expected; record health notexclude. Needcompleteallplots3:no suptitle,panel labelsv6style. Printalltables+decision; visuallyinspect; source/artifactsha; reportactualbudget/cuts honestly.",
+    "privacy_continuation_session": 52735,
+    "continuation_session": 34974,
+    "implementation": "All v7 modules now implemented; timing_final reruns only 40 new FRESH reference cells with private anchor seed after preserving old preliminary v7 files in cache/protocol_archive. Helper34974 waits privacy complete then sequential timing/baselines/memory/paper; helper52735 starts privacy after current timing. Memory seed0 covers all methods/datasets, separate traced calls; instrument ratio honesty. Paper all tables/gates/3figures implemented; final verification.py must run after visual image inspection. Need runtime/debug science when stages execute. Full tests next-stage expected137 passed plus9 strict upstream xfails. No optional large input. Pending optional DC choice defaults+8+32 interpreted as union, budget flags may drop alternatives.",
+    "privacy_result": {
+      "excess_auc": -0.0012816278354171057,
+      "tpr_ratio": 0.882279116834273,
+      "calibrated_cells": 16,
+      "total_cells": 16
+    },
+    "notes_latest": "A ALLcomplete inclprivacy80cells480rows G4PASSexcess-.00128163 ratio.882279 all16freshcalibrate; 40correctedprivateFRESHtimingcells replacedarchivedprelim, referenceprotocol2; allold21372hashespass, fullsuite139+9xfail. Helper34974 active B->memory->paper automatic, writes baselines_final_run.log UTF8. BdefaultQ/DC40utilityfitscomplete. Unmodified toyQ/DCcomplete butHandwrittenbothNaNprob failure appendixexcluded; conditionalGaussianbothcentreerr0. DCnominalHand8 reduced4, otherMNIST/Reuters/NUS16unchanged, fullleafsizes recorded,caps0. Current4BactiveNUS Q0/DC0/Q1/DC1, Qsingle~17s allretrain,DC~11s nowstreambegin, longmandatorybaseline run. Approxforecastsinitial10.7h afterallbudgetcuts vsactualunknownNIfreshNUSstillold32secproxy; full200requests allmandated. NIrefsblock50 preservescoldsameoutputs2unitstests; Aidenticalsingles+batch reusedexplicitly forB3datasets5seeds, NUSnewall. Allsource/figs/paper/memory/verification implementedandparsed. Future monitorstreamauditfailures; no subagents/install/network/delete. Iftime ample afterall mandatory canconsider restoringoriginalpreregisteredsens grid purelybudgetbased butcurrentlyfrozendefaultsonly; do not change scientificprimaryr5m/G2/G3. G2FAILmacro3.7218/MNIST3.25; G3FAILMNISTbatch1.143 despiteMNISTsingle5.267 &Reuters63.35/batch2.895, DIslopes-.7648/-.6847; G1A792auditszero,p.31256,.58446; expectB160 more=952total. NeedCmemoryhonesttracemallocoverheaddiagnostic; helperthenpaperALLTABLES+3PDFPNG -> viewall3PNGs, fixbugsifany, verify_results(True)21372hashes+clonecommit/PDF/source/artifacts. READMEallmetadata/limits/guaranteeprivatefixedrequests/referenceshisttrain tagged. optionalfileabsentraw_inventorymax30k. Bfullsummary180 cells if2defaults, gridsprivacyr5only. Needcopyrecoveryfinalstatusbeforeartifacthashes toavoidstaleactive claim.",
+    "ginart_utility_complete": 40,
+    "latest_memory_and_paper": "Memory now counts duplicate retained feature arrays and additionally profiles evolved B state (PUBLIC/RANDOM replay199+trace200, NI reconstruct199+trace200, RES/Ginart cached200+trace201); no extra scientific timing/attacks. Unitmemory2pass withshared/duplicate feature checks. memory_instrumentation_test.csv exposes state/overhead PASS/FAIL separately. Paper exports ginart_structure.csv allQ/DC per-requestparams and fullleafsizes, T7e reductions/caps; allfig panels carrym/n/seeds; primaryParetoQ/DCdefaults only, sensitivities labelledseparateifany. Privacy aggregatepoint excessTPR appendedarithmeticallyatpaperstage (CIsalreadycomputed), no newfits. Pendingasyncbudgetquestion asks finishmandatorysoft10 vsstop10; no reply asof17:20. EarliestNUSDC100audits2passS0zero,Qstream~75,DC~150, totalBstill0finishedcellsheavyfirst. initialforecast10.71h aftercuts; earlyQNUS17s/DC11vsproxy16 combined adds1h, v6NUSfresh28s matched9 (read-onlyolddata) suggests~11-12totaluncertain. Do not dropmandatorycellswithoutusersteering; allcutsalreadyused. CurrentBchildcodeallbeforelatestpaper/memorypatchesnotaffected. Finalverifyexpected952audits,180baselinecells,privacy480seedrows/48summary,structure10040rows,3PDFPNG,protected21372oldfiles,139tests9xfails. NeedCmemory/paper runtimefixes ifany, inspect3PNGs, markrecoverycomplete beforeartifacthashes andverify_results(True).",
+    "last_update": "2026-12-06 19:36 Asia/Shanghai",
+    "baseline_cells_complete": 10,
+    "baseline_audits_observed": 20,
+    "latest_notes": "AllNUS5seedQ/DC10casesfull251callsdone; all20Bcheckpoints100/200passed,S0zero. Now4workersNI FRESHblocks,3/240refitblockscompleteas19:36. OtherDSGinartutilityallfittedbuttiminglaterLPT. SoftbudgetexplicituserfinishmandatoryKEEPcuts. LastJSmonitor350ended; noactiveJSmonitorcurrently. Addedlogicalrow-view/backingdiagfieldsC: actualnearestprobe8x10order6view384Bbacking640B; 2memoryunitspass, no legacycorefix. Mainresident maxallcalls unchangedavoidcherrypick, docsunusedargsortretention/cachepicklecompactionnotfundamentallowerbounds. SourceCpoststreamtrace200/201donecode, keysprivateall. Additionalimportantdisclosure: privateExpRacekppgeneratesglobalpopvectorperstepthenIDgather evenDCleaf, soGinartadaptertimingsincludeextraRNGcouplingoverheadnotpaperDCasymptoticbound; explicitlyinledgerREADME,no newalgorithmretuningormodelchanges. NewCLIreprocommandspaper-onlyscientificnofits/progressstd. Cactualnotrunyet0memorycells; paperalltables+figsneededtheninspect3PNG andverify_results(True)full21372oldhashes+clone/papersha. ExpecteddefaultB180cases,structure10040rows,exactness952A+B; memory67cases~279calls, tests139+9xfail. No moreoptionalbudgetquestionsorsensrestoration; completegridthenfinalreport.",
+    "budget_clarification": {
+      "budget": "soft",
+      "instruction": "Finish the mandatory grid; treat 10 hours as a soft budget",
+      "recorded_utc": "2026-12-06T10:16:29.585544+00:00",
+      "source": "explicit user reply",
+      "retain_existing_reductions": true
+    },
+    "budget_question_pending": false
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "seeds": [
+    0
+  ],
+  "scope": "Every Stage A/B method and dataset; independent cold train, hit/miss when defined, and 5% batch calls. Stage B methods additionally profile request 200 (PUBLIC/RANDOM replay, independent NONPRIVATE refit) or request 201 from the saved 200-request reservoir/Ginart state.",
+  "peak": "Peak live tracemalloc allocation above preloaded input/cache; not process RSS and may omit untracked native allocations",
+  "resident": "Unique NumPy backing allocations plus full logical memmapped key vectors. Logical row-view nbytes and unused backing allocations are also reported: nearest-neighbor slices can retain full argsort buffers, while serialized caches compact them. These are implementation footprints, not space lower bounds. TRAIN feature stores including duplicate retained-fit arrays are separate; Python container overhead and shared experiment/public/never-source context excluded",
+  "released": "Unique released NumPy backing allocations and protocol-5 pickle bytes; no rows, keys, or learner metadata",
+  "instrumentation_ratio": 3.2149914633861827,
+  "material_threshold": 0.1,
+  "material": true,
+  "timing_policy": "All scientific timing samples are measured without tracemalloc; traced times are diagnostic only"
+}

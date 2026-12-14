@@ -1,0 +1,9 @@
+role,model,seed,converged,iterations,final_objective,chosen_m,anchor_objective,anchor_iterations,fusion_iterations,candidate_m,seconds
+fuzzifier_candidate,MVFCM,4,True,5,11.386933103429696,2.0,,[],0,2.0,
+fuzzifier_candidate,MVFCM,4,True,6,25.46195649027794,1.5,,[],0,1.5,
+fuzzifier_candidate,MVFCM,4,True,8,35.1306166315249,1.3,,[],0,1.3,
+fuzzifier_candidate,MVFCM,4,True,11,41.265087997145386,1.2,,[],0,1.2,
+fuzzifier_candidate,MVFCM,4,True,49,48.75278222213517,1.1,,[],0,1.1,
+fuzzifier_candidate,MVFCM,4,True,37,51.06468918646788,1.05,,[],0,1.05,
+original,MVFCM,4,True,37,51.06468918646788,1.05,,[],0,,0.010146899847313762
+original,MVAnchor,4,True,20,12.918405944043917,,44.390423822359224,"[11, 7]",2,,0.13683429989032447

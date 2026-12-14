@@ -1,0 +1,13 @@
+{
+  "dataset": "Handwritten",
+  "method": "RESERVOIR",
+  "implementation": "v8",
+  "seed": 0,
+  "mode": "rss",
+  "rss_after_fit": 257138688,
+  "logical_array_bytes_after_fit": 17835248,
+  "rss_after_50": 251232256,
+  "logical_array_bytes_after_50": 15233648,
+  "peak_rss_bytes": 264585216,
+  "elapsed_seconds": 43.277107199974125
+}

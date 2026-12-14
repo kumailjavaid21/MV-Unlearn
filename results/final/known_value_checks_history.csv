@@ -1,0 +1,3 @@
+metric,observed,expected,decimals,passed,model,resolution
+cost_error_median_pct,44.56153218742198,1.7,1,False,v6_dispatcher,The v8 brief named 32 cells without a source. The packager selected the v6 dispatcher table. The expected values describe the v7 Theorem-5 reservoir model.
+cost_error_max_pct,258.17215122734024,6.6,1,False,v6_dispatcher,The v8 brief named 32 cells without a source. The packager selected the v6 dispatcher table. The expected values describe the v7 Theorem-5 reservoir model.

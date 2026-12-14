@@ -1,0 +1,13 @@
+{
+  "dataset": "MNIST-10k",
+  "method": "RESERVOIR",
+  "implementation": "v8",
+  "seed": 0,
+  "mode": "rss",
+  "rss_after_fit": 251871232,
+  "logical_array_bytes_after_fit": 11737624,
+  "rss_after_50": 245202944,
+  "logical_array_bytes_after_50": 7993624,
+  "peak_rss_bytes": 277159936,
+  "elapsed_seconds": 2.694569599989336
+}

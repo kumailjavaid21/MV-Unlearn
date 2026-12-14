@@ -1,0 +1,33 @@
+{
+  "status": "Stage A complete; all tests passed",
+  "command": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe experiments/run_pilot.py --datasets BBCSport --seeds 0 --output results/smoke",
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "h5py": "3.15.1",
+    "pytest": "9.1.1"
+  },
+  "threads": 1,
+  "seeds": [
+    0
+  ],
+  "started_utc": "2026-12-03T09:20:02.971565+00:00",
+  "wall_seconds": 5.946119100088254,
+  "datasets": [
+    "BBCSport"
+  ],
+  "checksums": {
+    "Handwritten.mat": "6092a69891afa22785bffd5a4348f52d49a764aa5d40751ec2c4dc0f6ed48a44",
+    "BBCSport.mat": "98dbf2c405c132cc7e6558fd5da904626e7069915c510392e71baeaf4925d708",
+    "Caltech101-7.mat": "47ad154415474857dcc9ab9a03b507705cd96f821c5c889e7fa576e505cea78e",
+    "OutdoorScene.mat": "dbe0406747008da96b88e9c3bfda166369acd883c92d93704ac1c458ab3b0498"
+  },
+  "skipped": [
+    "Scene15.mat not supplied.",
+    "Stage B optional; not requested for this command."
+  ]
+}

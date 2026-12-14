@@ -1,0 +1,9 @@
+{
+  "dataset": "Handwritten",
+  "method": "DC",
+  "implementation": "v8",
+  "seed": 2,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 35471993,
+  "elapsed_seconds": 20.350416800007224
+}

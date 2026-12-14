@@ -1,0 +1,9 @@
+{
+  "dataset": "Handwritten",
+  "method": "Q",
+  "implementation": "v8",
+  "seed": 2,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 57713171,
+  "elapsed_seconds": 19.506789000006393
+}

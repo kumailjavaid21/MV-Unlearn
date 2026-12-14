@@ -1,0 +1,9 @@
+{
+  "dataset": "NUS-WIDE-OBJ",
+  "method": "NONPRIVATE-MATCHED",
+  "implementation": "v7",
+  "seed": 0,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 2106102440,
+  "elapsed_seconds": 379.36997300000075
+}

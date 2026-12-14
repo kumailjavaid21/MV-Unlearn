@@ -1,0 +1,2 @@
+dataset,seed,method,prep,n_anchors,n_train,request_type,request,update_seconds,retrain_trigger,anchors_changed,path,timing_source,epsilon_by_view,requested_width,nominal_widths_by_view,widths_by_view,width_reductions,minimum_leaf_sizes,leaf_sizes_by_view,leaf_caps,root_padding
+NUS-WIDE-OBJ,2,NONPRIVATE-FRESH,PUBLIC,620,18000,batch_5pct,0,30.960365100065246,True,True,fresh_retrain,v7 B measured,,,,,0,,,0,0

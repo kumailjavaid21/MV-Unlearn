@@ -1,0 +1,16 @@
+{
+  "budget_forecast_basis": "Measured reservoir cold fits/shadow counts and measured v7 reference calls; Ginart cost proxy .25x NONPRIVATE FRESH per variant, five variants, 15% stage margin; 30-minute memory/report reserve.",
+  "forecast_seconds_before_reductions": 49617.1368336567,
+  "forecast_seconds_after_reductions": 38568.77026079684,
+  "privacy_multiples": [
+    5
+  ],
+  "ginart_defaults_only": true,
+  "ginart_dc_sensitivity": false,
+  "ginart_q_alternative": false,
+  "reductions": [
+    "Privacy restricted to r=5m",
+    "DC widths 8/32 sensitivity dropped; paper default retained",
+    "Q half-granularity alternative dropped; Ginart paper defaults only"
+  ]
+}

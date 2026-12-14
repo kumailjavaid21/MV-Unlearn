@@ -1,0 +1,13 @@
+{
+  "dataset": "Handwritten",
+  "method": "DC",
+  "implementation": "v7",
+  "seed": 2,
+  "mode": "rss",
+  "rss_after_fit": 269668352,
+  "logical_array_bytes_after_fit": 21828240,
+  "rss_after_50": 256524288,
+  "logical_array_bytes_after_50": 19225440,
+  "peak_rss_bytes": 285052928,
+  "elapsed_seconds": 13.607165900000837
+}

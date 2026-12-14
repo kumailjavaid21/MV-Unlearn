@@ -1,0 +1,3 @@
+dataset,seed,prep,r_multiple,study,method,request,request_type,n_deleted,max_abs_diff,labels_identical,passed
+Reuters,0,DI,5,B_stream,RESERVOIR-DI,100,checkpoint,100,0.0,True,True
+Reuters,0,DI,5,B_stream,RESERVOIR-DI,200,checkpoint,200,0.0,True,True

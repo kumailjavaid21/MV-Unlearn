@@ -1,0 +1,37 @@
+Publication-ready MATLAB defaults loaded.
+MATLAB 24.2.0.2712019 (R2024b); maxNumCompThreads=1
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 4 workers.
+
+ans =
+
+     1
+
+
+ans =
+
+     1
+
+
+ans =
+
+     1
+
+
+ans =
+
+     1
+
+
+ans =
+
+     1
+
+LMVSC seed=2 alpha=0.001 time=3.78778
+LMVSC seed=2 alpha=0.01 time=3.21181
+LMVSC seed=2 alpha=0.1 time=3.10294
+LMVSC seed=2 alpha=1 time=2.85832
+LMVSC seed=2 alpha=10 time=2.97575
+LMVSC seed=2 alpha=100 time=2.9055
+LMVSC seed=2 alpha=1000 time=2.79129
+Parallel pool using the 'Processes' profile is shutting down.

@@ -1,0 +1,4 @@
+role,model,seed,converged,iterations,final_objective,chosen_m,anchor_objective,anchor_iterations,fusion_iterations,candidate_m,seconds
+fuzzifier_candidate,MVFCM,4,True,34,300.9715469571706,2.0,,[],0,2.0,
+original,MVFCM,4,True,34,300.9715469571706,2.0,,[],0,,0.061903800116851926
+original,MVAnchor,4,True,27,102.20967751520033,,215846.08609563016,"[9, 8, 7, 17, 7, 12]",7,,2.0620287000201643

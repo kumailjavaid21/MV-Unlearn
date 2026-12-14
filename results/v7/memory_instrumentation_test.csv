@@ -1,0 +1,3 @@
+check,observed,threshold,passed
+outputs unchanged,max S0 diff=0; identical labels=True,S0 diff <1e-8 and identical labels,True
+raw tracemalloc overhead,traced/untraced=3.21499,"ratio within [0.9,1.1]",False

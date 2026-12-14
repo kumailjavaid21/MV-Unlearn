@@ -1,0 +1,6 @@
+dataset,seed,kind,status,seconds
+Handwritten,0,lmvsc,complete,41.17670389986597
+OutdoorScene,0,lmvsc,complete,30.018011699896306
+MNIST-10k,0,lmvsc,complete,36.89514399995096
+Reuters,0,lmvsc,complete,54.283319800160825
+NUS-WIDE-OBJ,0,lmvsc,complete,121.64744649990462

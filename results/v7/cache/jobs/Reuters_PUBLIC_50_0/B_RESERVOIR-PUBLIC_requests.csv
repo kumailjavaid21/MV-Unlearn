@@ -1,0 +1,252 @@
+dataset,seed,method,prep,n_anchors,n_train,request_type,request,update_seconds,retrain_trigger,anchors_changed,path,timing_source,epsilon_by_view,requested_width,nominal_widths_by_view,widths_by_view,width_reductions,minimum_leaf_sizes,leaf_sizes_by_view,leaf_caps,root_padding
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,0,0.0066426000557839,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,1,0.0055846001487225,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,2,0.0053338999859988,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,3,0.0052654999308288,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,4,0.0052646999247372,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,5,0.0053497001063078,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,6,0.0052798001561313,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,7,0.0053526998963207,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,8,0.0051967001054435,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,9,0.005212599877268,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,10,0.0054691999685019,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,11,0.0053041998762637,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,12,0.0053150998428463,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,13,0.0053132001776248,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,14,0.0051430999301373,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,15,0.0056049001868814,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,16,0.0060426001437008,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,17,0.0054651000536978,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,18,0.4445946000050753,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,19,0.0063521999400109,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,20,0.0056024000514298,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,21,0.0054651999380439,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,22,0.005311399931088,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,23,0.005303299985826,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,24,0.005292700137943,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,25,0.0052916998974978,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,26,0.0053350999951362,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,27,0.0054243998602032,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,28,0.0055147998500615,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,29,0.0054601998999714,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,30,0.0054106998723,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,31,0.5508498998824507,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,32,0.0068900999613106,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,33,0.0062516999896615,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,34,0.0061278999783098,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,35,0.0063369001727551,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,36,0.0061441001016646,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,37,0.0059946000110358,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,38,0.0053040999919176,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,39,0.0059590998571366,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,40,0.0059684000443667,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,41,0.0058543998748064,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,42,0.0058762000408023,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,43,0.0059403001796454,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,44,0.0052681998349726,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,45,0.0057824000250548,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,46,0.005898900097236,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,47,0.0058720000088214,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,48,0.0058935999404639,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,single,49,0.0059974000323563,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,batch_5pct,0,0.4187769000418484,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,1,0.00637830002233386,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,2,0.005999699933454394,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,3,0.004955100128427148,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,4,0.004280799999833107,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,5,0.00415010005235672,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,6,0.004272800171747804,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,7,0.004105800064280629,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,8,0.004044600063934922,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,9,0.0042119999416172504,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,10,0.004152999958023429,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,11,0.00606140005402267,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,12,0.005616700043901801,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,13,0.005637800088152289,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,14,0.0054743001237511635,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,15,0.006167300045490265,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,16,0.007021900033578277,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,17,0.006971800001338124,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,18,0.006921999854966998,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,19,0.00692049995996058,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,20,0.006913400022312999,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,21,0.004653500160202384,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,22,0.004333799937739968,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,23,0.004209399921819568,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,24,0.004063700092956424,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,25,0.00418239994905889,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,26,0.00405069999396801,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,27,0.003986299969255924,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,28,0.004520399961620569,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,29,0.003995500039309263,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,30,0.003930300008505583,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,31,0.007051900029182434,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,32,0.005353099899366498,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,33,0.004283399786800146,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,34,0.0042351000010967255,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,35,0.004229200072586536,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,36,0.004078800091519952,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,37,0.004669000161811709,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,38,0.004358500009402633,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,39,0.00416040001437068,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,40,0.004159699892625213,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,41,0.004758699797093868,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,42,0.004230099963024259,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,43,0.004115399904549122,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,44,0.004047499969601631,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,45,0.004119300050660968,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,46,0.004131400026381016,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,47,0.004045499954372644,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,48,0.004172000102698803,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,49,0.004351200070232153,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,50,0.004334200173616409,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,51,0.007207699818536639,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,52,0.006724099861457944,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,53,0.006626300048083067,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,54,0.0066374000161886215,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,55,0.0066255999263376,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,56,0.0058843998704105616,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,57,0.005843000020831823,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,58,0.5365395001135767,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,59,0.00456800009123981,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,60,0.004494700115174055,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,61,0.007121700095012784,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,62,0.006905100075528026,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,63,0.006900099804624915,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,64,0.00475149997510016,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,65,0.0042975000105798244,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,66,0.0046762998681515455,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,67,0.004180400166660547,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,68,0.004090899834409356,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,69,0.004874799866229296,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,70,0.0066142999567091465,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,71,0.004634100012481213,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,72,0.004156999988481402,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,73,0.00403170008212328,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,74,0.4160933999810368,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,75,0.004644199972972274,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,76,0.004164000041782856,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,77,0.42506109992973506,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,78,0.004962200066074729,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,79,0.00549959996715188,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,80,0.004643900087103248,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,81,0.0052507000509649515,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,82,0.004426799947395921,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,83,0.006534999934956431,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,84,0.004886999959126115,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,85,0.006022199988365173,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,86,0.004911300027742982,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,87,0.006122899940237403,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,88,0.007476600119844079,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,89,0.005618199938908219,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,90,0.006252799881622195,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,91,0.004643999971449375,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,92,0.0062744999304413795,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,93,0.007128200028091669,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,94,0.007076699985191226,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,95,0.007110700011253357,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,96,0.006994799943640828,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,97,0.007358599919825792,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,98,0.00690750009380281,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,99,0.006758800009265542,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,100,0.006744100013747811,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,101,0.37934699980542064,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,102,0.005172899924218655,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,103,0.004352699965238571,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,104,0.004239700036123395,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,105,0.004133699927479029,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,106,0.004086099797859788,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,107,0.004167900187894702,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,108,0.36367619992233813,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,109,0.004375400021672249,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,110,0.0042409999296069145,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,111,0.005636000074446201,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,112,0.004342400003224611,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,113,0.004094699863344431,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,114,0.004068499896675348,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,115,0.004297700012102723,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,116,0.004155700094997883,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,117,0.004061399959027767,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,118,0.004197499947622418,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,119,0.0039114998653531075,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,120,0.003918299917131662,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,121,0.005668699974194169,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,122,0.004339399980381131,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,123,0.00605980004183948,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,124,0.005080800037831068,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,125,0.005178800085559487,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,126,0.005366000114008784,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,127,0.3824704000726342,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,128,0.5260932000819594,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,129,0.007419300032779574,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,130,0.00718849990516901,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,131,0.007120099849998951,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,132,0.00690590008161962,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,133,0.005836899857968092,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,134,0.005680199945345521,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,135,0.006001299945637584,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,136,0.005584700033068657,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,137,0.0061883998569101095,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,138,0.0064656001050025225,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,139,0.005406700074672699,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,140,0.007102499948814511,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,141,0.006117000011727214,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,142,0.005761800101026893,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,143,0.0057363000232726336,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,144,0.00571500021032989,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,145,0.0057224000338464975,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,146,0.0062692000064998865,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,147,0.0066467998549342155,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,148,0.00699360016733408,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,149,0.5330781999509782,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,150,0.00724530010484159,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,151,0.006440899800509214,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,152,0.5429100000765175,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,153,0.006748999934643507,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,154,0.006933900061994791,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,155,0.007512399926781654,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,156,0.00703019998036325,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,157,0.006958900019526482,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,158,0.007659000111743808,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,159,0.007329699816182256,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,160,0.007452199934050441,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,161,0.007697999943047762,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,162,0.0069373000878840685,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,163,0.007840999867767096,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,164,0.0070640998892486095,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,165,0.007697799941524863,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,166,0.008309300057590008,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,167,0.008061900036409497,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,168,0.006512900115922093,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,169,0.007544499821960926,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,170,0.007124100113287568,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,171,0.00628950004465878,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,172,0.0064292000606656075,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,173,0.004641199950128794,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,174,0.0054796000476926565,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,175,0.006974800024181604,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,176,0.0045276000164449215,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,177,0.0047114999033510685,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,178,0.005404300056397915,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,179,0.0046443999744951725,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,180,0.4851442000363022,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,181,0.008235299959778786,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,182,0.008063799934461713,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,183,0.006383999949321151,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,184,0.005811200011521578,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,185,0.004448200110346079,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,186,0.0049535001162439585,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,187,0.004519199952483177,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,188,0.005378100089728832,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,189,0.007065899902954698,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,190,0.005410999990999699,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,191,0.006001299945637584,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,192,0.0048229999374598265,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,193,0.005539200035855174,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,194,0.004806499928236008,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,195,0.00579450000077486,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,196,0.004858900094404817,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,197,0.005888700019568205,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,198,0.0051796999759972095,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,199,0.004657599842175841,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,0,RESERVOIR-PUBLIC,PUBLIC,120,11254,stream,200,0.004432199988514185,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0

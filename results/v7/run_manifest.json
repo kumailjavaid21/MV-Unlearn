@@ -1,0 +1,70 @@
+{
+  "started_utc": "2026-12-06T06:34:34.496323+00:00",
+  "budget_started_epoch": 1796537010.3539097,
+  "preflight_allowance_seconds": 600,
+  "stage_seconds": {
+    "A_utility": 249.63509560003877,
+    "A_exactness": 572.7268554000184,
+    "A_timing": 5665.873099899851,
+    "A_privacy": 538.9777552001178,
+    "B_baselines": 26902.553681500023,
+    "C_memory": 448.08017609998933,
+    "paper": 349.33005749998847
+  },
+  "reductions": [
+    "Privacy restricted to r=5m",
+    "DC widths 8/32 sensitivity dropped; paper default retained",
+    "Q half-granularity alternative dropped; Ginart paper defaults only"
+  ],
+  "status": "Complete",
+  "phase": "paper",
+  "workers": 4,
+  "threads_per_worker": 1,
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "master_seed_sha256": "b5907c947b4cab65fdea0f4b7c8946dc61d13e0aef6e7395ec2d09bea97b8fcb",
+  "budget_elapsed_seconds": 37309.637591362,
+  "tests_passed": 141,
+  "protected_files": 21372,
+  "budget_forecast_basis": "Measured reservoir cold fits/shadow counts and measured v7 reference calls; Ginart cost proxy .25x NONPRIVATE FRESH per variant, five variants, 15% stage margin; 30-minute memory/report reserve.",
+  "forecast_seconds_before_reductions": 49617.1368336567,
+  "privacy_multiples": [
+    5
+  ],
+  "ginart_defaults_only": true,
+  "ginart_dc_sensitivity": false,
+  "ginart_q_alternative": false,
+  "forecast_seconds_after_reductions": 38568.77026079684,
+  "expected_upstream_failures": 9,
+  "reference_seed_protocol": 2,
+  "budget_execution_optimisations": [
+    "Reuse identical v7 A reference/reservoir singles and batches for B, with explicit provenance",
+    "Schedule independent NONPRIVATE refits in 50-call blocks over four workers"
+  ],
+  "budget_policy": {
+    "budget": "soft",
+    "instruction": "Finish the mandatory grid; treat 10 hours as a soft budget",
+    "recorded_utc": "2026-12-06T10:16:29.585544+00:00",
+    "source": "explicit user reply",
+    "retain_existing_reductions": true
+  },
+  "interruptions": [
+    {
+      "stage": "C_memory",
+      "last_checkpoint_epoch": 1796573162.40388,
+      "resumed_epoch": 1796894475.0,
+      "last_checkpoint_utc": "2026-12-06T16:06:02.403880+00:00",
+      "resumed_utc": "2026-12-10T09:21:15+00:00",
+      "note": "Previous runner is no longer present and no termination timestamp was recorded. Excluding the unobserved checkpoint-to-resume window gives a lower bound on active wall time; any uncheckpointed execution within that window is unknown."
+    }
+  ],
+  "calendar_span_seconds": 358622.2337114811,
+  "unobserved_window_seconds": 321312.5961201191,
+  "accounted_execution_seconds_lower_bound": 37309.637591362,
+  "memory_instrumentation_ratio": 3.2149914633861827,
+  "memory_instrumentation_material_threshold": 0.1,
+  "memory_instrumentation_material": true,
+  "optional_large": "Skipped: no user-supplied >=100000-record dataset was present in the initial raw-data inventory; YouTubeFace_sel_fea.mat remains absent.",
+  "report_elapsed_seconds": 36946.67784309387,
+  "verified_utc": "2026-12-10T09:40:32.587621+00:00",
+  "validation_status": "verified"
+}

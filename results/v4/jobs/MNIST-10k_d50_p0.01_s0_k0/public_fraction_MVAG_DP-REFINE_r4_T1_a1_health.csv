@@ -1,0 +1,2 @@
+dataset,seed,model,strategy,rho,g_scale,n_anchors,epsilon,chosen_m,n_train,n_never,n_shadows,pipeline,dim,public_fraction,shift,T,alpha,m_cap_reason,study,status,acc,nmi,ari,occupied_clusters,effective_clusters,max_membership,converged,iterations,final_objective,seconds
+MNIST-10k,0,MVAG,DP-REFINE,4.0,0.0,50,17.572280848830225,,7900,2000,8,MVAG,50,0.01,False,1,1.0,5c,public_fraction,complete,0.7022784810126582,0.6258567629075515,0.5398343384477473,10,10,0.572807777400685,True,35,96.62127946665319,0.08998579997569323

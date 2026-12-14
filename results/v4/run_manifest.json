@@ -1,0 +1,105 @@
+{
+  "status": "Complete",
+  "stage_seconds": {
+    "stage2_main": 518.5060030999593,
+    "stage1_scaling": 387.55759078636765,
+    "stage3_variants": 310.0369258997962,
+    "stage4_public": 333.82552361069247,
+    "stage0_validation": 8.188794099725783,
+    "stage5_lsc": 541.9769592001103,
+    "stage6_stream": 30.222812100080773,
+    "stage7_audit_report": 56.091875799931586
+  },
+  "skipped": [
+    "NUS-WIDE-26K: skipped_invalid: Expected N/V/classes=26315/5/31; got 30000/5/31"
+  ],
+  "started_utc": "2026-12-04T02:14:09.373206+00:00",
+  "wall_seconds": 2189.7767546970863,
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "h5py": "3.15.1",
+    "pytest": "9.1.1"
+  },
+  "workers": 4,
+  "master_seed_sha256": "b5907c947b4cab65fdea0f4b7c8946dc61d13e0aef6e7395ec2d09bea97b8fcb",
+  "command": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe experiments/run_pilot_v4.py --phase all",
+  "datasets": [
+    "Caltech101-7",
+    "Handwritten",
+    "OutdoorScene",
+    "NUS-WIDE",
+    "MNIST-10k",
+    "ALOI",
+    "Reuters"
+  ],
+  "external_records": [
+    {
+      "dataset": "Reuters",
+      "status": "valid",
+      "reason": "",
+      "path": "D:\\MAS_genAI\\mvunlearn\\data\\raw\\yeqinglee\\Reuters.mat",
+      "sha256": "2d162578af29b0506bcc23999cb37e2dfd04fe7fd2815ab4ceaa99f696c63aff",
+      "dims": "[21531, 24892, 34251, 15506, 11547]"
+    },
+    {
+      "dataset": "NUS-WIDE-26K",
+      "status": "skipped_invalid",
+      "reason": "Expected N/V/classes=26315/5/31; got 30000/5/31",
+      "path": "D:\\MAS_genAI\\mvunlearn\\data\\raw\\yeqinglee\\NUSWIDEOBJ.mat",
+      "sha256": "b26af5c76f42df42bc45a8b7f7f4387f73f7ce4a8349ead80427b05a3ee9ac88"
+    }
+  ],
+  "forecast": {
+    "projected_total_seconds": 3116.0826055472717,
+    "budget_seconds": 28800,
+    "remaining_seconds": 1296.2650077498984,
+    "basis": "2.5 times measured Stage 2, conservative allowance for variants, public studies, LSC and streams"
+  },
+  "reduce_stream": false,
+  "reduce_shift": false,
+  "protected_files": 1949,
+  "stage1_timing_note": "Recovered from scaling log creation/final-write timestamps after a newly added test failed; corrected test passed before Stage 2.",
+  "executed_phases": [
+    {
+      "phase": "remaining",
+      "utc": "2026-12-04T02:28:23.289102+00:00"
+    },
+    {
+      "phase": "remaining",
+      "utc": "2026-12-04T02:36:32.244714+00:00"
+    },
+    {
+      "phase": "all",
+      "utc": "2026-12-04T03:23:32.691607+00:00"
+    },
+    {
+      "phase": "all",
+      "utc": "2026-12-04T03:25:00.762890+00:00"
+    }
+  ],
+  "interrupted_attempts": [
+    {
+      "log": "remaining_run.log",
+      "seconds": 294.4722340106964,
+      "reason": "Concurrent context cache read during write; fixed with retained per-cache process locks, 69 tests pass"
+    }
+  ],
+  "audit": {
+    "protected_files": 1949,
+    "selected_rows": 4032,
+    "v3_columns_preserved": 68,
+    "selected_copies_exact": true,
+    "exact_checks": 115,
+    "exact_checks_passed": 115
+  },
+  "health_failures": 150,
+  "calibration_cells": 356,
+  "uncalibrated_cells": 15,
+  "finished_utc": "2026-12-04T03:35:03.528486+00:00",
+  "elapsed_since_start_seconds": 4854.15528
+}

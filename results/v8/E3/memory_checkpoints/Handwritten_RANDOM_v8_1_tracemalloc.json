@@ -1,0 +1,9 @@
+{
+  "dataset": "Handwritten",
+  "method": "RANDOM",
+  "implementation": "v8",
+  "seed": 1,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 29692879,
+  "elapsed_seconds": 2.183978399989428
+}

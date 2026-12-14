@@ -1,0 +1,13 @@
+{
+  "dataset": "MNIST-10k",
+  "method": "RANDOM",
+  "implementation": "v7",
+  "seed": 2,
+  "mode": "rss",
+  "rss_after_fit": 275951616,
+  "logical_array_bytes_after_fit": 8396824,
+  "rss_after_50": 280424448,
+  "logical_array_bytes_after_50": 8660632,
+  "peak_rss_bytes": 292216832,
+  "elapsed_seconds": 0.443621099984739
+}

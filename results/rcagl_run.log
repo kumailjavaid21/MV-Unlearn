@@ -1,0 +1,13 @@
+Publication-ready MATLAB defaults loaded.
+MATLAB 24.2.0.2712019 (R2024b)
+{Error using assert
+RCAGL requires the Statistics and Machine Learning Toolbox (kmeans); nothing is installed by this wrapper.
+
+Error in run_rcagl (line 12)
+assert(~isempty(ver('stats')) && license('test','Statistics_Toolbox'), ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in run (line 112)
+evalin('caller', strcat(scriptStem, ';'));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

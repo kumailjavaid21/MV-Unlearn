@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "seconds": 4743.580311900034,
+  "component_comparisons": 29680,
+  "mismatches": 0,
+  "pending_short_cohorts": 0,
+  "short_deleted_probes": true,
+  "initial_seconds": 3137.99507970002,
+  "resumed_seconds": 1605.5852322000137
+}

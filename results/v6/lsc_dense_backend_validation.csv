@@ -1,0 +1,2 @@
+rows,code_width,bit_identical,legacy_seconds,tiled_seconds,speedup,backend
+128,1600,True,0.16990779992192984,0.07361830002628267,2.3079560362202143,safe int64 tiled sums split into identical hi/lo limbs

@@ -1,0 +1,2 @@
+dataset,seed,method,prep,n_anchors,n_train,request_type,request,update_seconds,retrain_trigger,anchors_changed,path,timing_source
+Reuters,3,NONPRIVATE-FRESH,PUBLIC,120,11254,batch_5pct,0,3.592141800094396,True,True,fresh_retrain,v7 A identical requests/call protocol

@@ -1,0 +1,42 @@
+v7 memory MNIST-10k PUBLIC PUBLIC r=0 complete
+v7 memory MNIST-10k DI RANDOM-DI r=0 complete
+v7 memory Handwritten PUBLIC DC-default r=0 complete
+v7 memory Handwritten PUBLIC NONPRIVATE-MATCHED r=0 complete
+v7 memory MNIST-10k PUBLIC RANDOM-PUBLIC r=0 complete
+v7 memory MNIST-10k PUBLIC NONPRIVATE-MATCHED r=0 complete
+v7 memory MNIST-10k PUBLIC Q-default r=0 complete
+v7 memory MNIST-10k PUBLIC NONPRIVATE-FRESH r=0 complete
+v7 memory MNIST-10k PUBLIC DC-default r=0 complete
+v7 memory Handwritten PUBLIC NONPRIVATE-FRESH r=0 complete
+v7 memory NUS-WIDE-OBJ DI RESERVOIR-DI r=5 complete
+v7 memory NUS-WIDE-OBJ PUBLIC PUBLIC r=0 complete
+v7 memory NUS-WIDE-OBJ DI RANDOM-DI r=0 complete
+v7 memory NUS-WIDE-OBJ PUBLIC RANDOM-PUBLIC r=0 complete
+v7 memory NUS-WIDE-OBJ PUBLIC RESERVOIR-PUBLIC r=5 complete
+v7 memory NUS-WIDE-OBJ PUBLIC NONPRIVATE-MATCHED r=0 complete
+v7 memory OutdoorScene PUBLIC PUBLIC r=0 complete
+v7 memory OutdoorScene DI RANDOM-DI r=0 complete
+v7 memory OutdoorScene PUBLIC RANDOM-PUBLIC r=0 complete
+v7 memory OutdoorScene PUBLIC NONPRIVATE-MATCHED r=0 complete
+v7 memory OutdoorScene PUBLIC NONPRIVATE-FRESH r=0 complete
+v7 memory Reuters PUBLIC PUBLIC r=0 complete
+v7 memory NUS-WIDE-OBJ PUBLIC Q-default r=0 complete
+v7 memory Reuters DI RANDOM-DI r=0 complete
+v7 memory Reuters PUBLIC RANDOM-PUBLIC r=0 complete
+v7 memory Reuters PUBLIC NONPRIVATE-MATCHED r=0 complete
+v7 memory Reuters PUBLIC Q-default r=0 complete
+v7 memory Reuters PUBLIC NONPRIVATE-FRESH r=0 complete
+v7 memory Reuters PUBLIC DC-default r=0 complete
+v7 memory NUS-WIDE-OBJ PUBLIC DC-default r=0 complete
+v7 memory NUS-WIDE-OBJ PUBLIC NONPRIVATE-FRESH r=0 complete
+........................................................................ [ 48%]
+......................................................xxxxxxxxx......... [ 96%]
+......                                                                   [100%]
+============================== warnings summary ===============================
+tests/test_v7_ginart_upstream_bugs.py::test_upstream_handles_small_leaves
+  D:\MAS_genAI\mvunlearn\third_party\deletion-efficient-kmeans\del_eff_kmeans.py:118: RuntimeWarning: invalid value encountered in divide
+    P = P / sum(P)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+141 passed, 9 xfailed, 1 warning in 38.73s
+

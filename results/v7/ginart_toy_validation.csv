@@ -1,0 +1,3 @@
+method,case,max_abs_centre_difference,passed,unmodified_loss,adapter_loss
+Q,"notebook Gaussian toy, recorded initialization/phases",0.0,True,0.09693559828967546,0.09693559828967552
+DC,"notebook Gaussian toy, recorded partition/node initializations",0.0,True,,

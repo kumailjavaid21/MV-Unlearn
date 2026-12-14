@@ -1,0 +1,3 @@
+## Capacity sweep
+
+NONPRIVATE on the five small datasets, five seeds, m in {2c,5c,10c,20c} capped at floor(n_train/5), duplicates removed. NO-UNLEARN and fresh full-output attacks use paired 5%/10% random deletions and controls. The m=5c cells reuse the identical main experiment. The lowest-capacity point is v2 MVFCM with c centres, reselected training-only m and v3 PUBLIC preprocessing/clipping; its original two-feature fuzzy LiRA is identified separately. Capacity calibration is checked independently at each model/capacity; uncalibrated cells are marked in capacity.csv and shown with open markers. No capacity cells enter the main calibrated headline mean.

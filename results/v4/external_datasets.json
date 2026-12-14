@@ -1,0 +1,22 @@
+{
+  "paths": {
+    "Reuters": "D:\\MAS_genAI\\mvunlearn\\data\\raw\\yeqinglee\\Reuters.mat"
+  },
+  "records": [
+    {
+      "dataset": "Reuters",
+      "status": "valid",
+      "reason": "",
+      "path": "D:\\MAS_genAI\\mvunlearn\\data\\raw\\yeqinglee\\Reuters.mat",
+      "sha256": "2d162578af29b0506bcc23999cb37e2dfd04fe7fd2815ab4ceaa99f696c63aff",
+      "dims": "[21531, 24892, 34251, 15506, 11547]"
+    },
+    {
+      "dataset": "NUS-WIDE-26K",
+      "status": "skipped_invalid",
+      "reason": "Expected N/V/classes=26315/5/31; got 30000/5/31",
+      "path": "D:\\MAS_genAI\\mvunlearn\\data\\raw\\yeqinglee\\NUSWIDEOBJ.mat",
+      "sha256": "b26af5c76f42df42bc45a8b7f7f4387f73f7ce4a8349ead80427b05a3ee9ac88"
+    }
+  ]
+}

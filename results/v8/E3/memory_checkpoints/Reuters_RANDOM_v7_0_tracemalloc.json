@@ -1,0 +1,9 @@
+{
+  "dataset": "Reuters",
+  "method": "RANDOM",
+  "implementation": "v7",
+  "seed": 0,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 140850381,
+  "elapsed_seconds": 1.305642200022703
+}

@@ -1,0 +1,5 @@
+label,dataset,method,status,seconds,used_in_comparisons,seed,error,parameters
+unmodified prototype,notebook Gaussian toy,Q,completed one fit and deletion,0.0645671000238508,False,,,
+unmodified prototype,notebook Gaussian toy,DC,completed one fit and deletion,0.17094439989887178,False,,,
+unmodified prototype,Handwritten,Q,failed,7.2847870998084545,False,0.0,ValueError: probabilities contain NaN,"[0.5, 0.5, 0.5]"
+unmodified prototype,Handwritten,DC,failed,0.11142059997655451,False,0.0,ValueError: probabilities contain NaN,[]

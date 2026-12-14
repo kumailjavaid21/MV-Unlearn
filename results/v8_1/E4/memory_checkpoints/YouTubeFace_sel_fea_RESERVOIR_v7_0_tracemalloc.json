@@ -1,0 +1,9 @@
+{
+  "dataset": "YouTubeFace_sel_fea",
+  "method": "RESERVOIR",
+  "implementation": "v7",
+  "seed": 0,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 3931629763,
+  "elapsed_seconds": 121.15488400000322
+}

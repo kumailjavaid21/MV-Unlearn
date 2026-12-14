@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,multiple,n_anchors,n_train,m_cap_reason,acc,nmi,ari,fit_update_seconds,label_seconds,spectral_seed,anchor_n_init,source,context_source
+Reuters,9,PUBLIC,PUBLIC,20,120,11254,requested,0.3523191754043007,0.24087157038949003,0.04174791546207558,1.0499726999551058,0.01308669988065958,2162462871,3,v6.1 new seed,"v6 prepare, new seed"

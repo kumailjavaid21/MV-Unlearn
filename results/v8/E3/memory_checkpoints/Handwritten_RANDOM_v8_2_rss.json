@@ -1,0 +1,13 @@
+{
+  "dataset": "Handwritten",
+  "method": "RANDOM",
+  "implementation": "v8",
+  "seed": 2,
+  "mode": "rss",
+  "rss_after_fit": 250290176,
+  "logical_array_bytes_after_fit": 15394448,
+  "rss_after_50": 254459904,
+  "logical_array_bytes_after_50": 15686192,
+  "peak_rss_bytes": 267251712,
+  "elapsed_seconds": 0.731372599984752
+}

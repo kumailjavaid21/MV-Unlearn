@@ -1,0 +1,2 @@
+dataset,seed,model,strategy,rho,g_scale,n_anchors,epsilon,chosen_m,n_train,n_never,n_shadows,pipeline,dim,public_fraction,shift,T,alpha,m_cap_reason,study,status,acc,nmi,ari,occupied_clusters,effective_clusters,max_membership,converged,iterations,final_objective,seconds
+Handwritten,0,LSC,PUBLIC,0.0,0.0,50,,,1200,400,16,LSC,50,0.2,False,1,10.0,5c,lsc,complete,0.7008333333333333,0.6601557368307005,0.5752244905435714,10,10,0.28474072090465263,True,33,675.3814509228749,1.1685103999916464

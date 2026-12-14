@@ -1,0 +1,21 @@
+{
+  "reviewed_on": "2026-12-10",
+  "checks": {
+    "F1_pareto": {
+      "png_sha256": "21086383efc31917574373b955ec4431f8594321d262f2eb77862be832d480ed",
+      "pdf_pages": 1,
+      "visually_reviewed": true
+    },
+    "F2_reservoir_scaling": {
+      "png_sha256": "b655ad3291d739fa2333a80e5eaa9fedc7f9f7790f92aeb48291cf6a3bb64290",
+      "pdf_pages": 1,
+      "visually_reviewed": true
+    },
+    "F3_memory": {
+      "png_sha256": "eb1454506bf873885dc144a40996313c982b46b42f9eeb83a5789f38849c6ae9",
+      "pdf_pages": 1,
+      "visually_reviewed": true
+    }
+  },
+  "notes": "F1 reviewed after moving metadata out of data area; F2/F3 unchanged from inspected PNGs. Panel labels, axes, legends and standalone one-page PDFs checked."
+}

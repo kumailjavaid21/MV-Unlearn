@@ -1,0 +1,19 @@
+{
+  "n": 101499,
+  "view_count": 5,
+  "view_dims": [
+    64,
+    512,
+    64,
+    647,
+    838
+  ],
+  "classes": 31,
+  "bytes": 257143453,
+  "sha256": "3ff8ff6df7b849dde1e1e8ad20ae4e119b7fd9199295cfdbbc54f42137b944e2",
+  "path": "data/raw/large/YouTubeFace_sel_fea.mat",
+  "url": "https://drive.usercontent.google.com/download?id=1G8CfO0KNU8ZPmoKjDSF2oGQn7-6xM_dw&export=download&confirm=t",
+  "n_public": 20299,
+  "n_train": 60899,
+  "n_never": 20301
+}

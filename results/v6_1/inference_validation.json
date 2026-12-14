@@ -1,0 +1,7 @@
+{
+  "paired_contrasts_checked": 144,
+  "scipy_exhaustive_pvalues_identical": true,
+  "max_abs_p_difference": 0.0,
+  "all_n_pairs_ten": true,
+  "all_hl_intervals_ordered": true
+}

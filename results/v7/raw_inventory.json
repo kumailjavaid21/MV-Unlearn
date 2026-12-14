@@ -1,0 +1,276 @@
+[
+  {
+    "path": "data\\raw\\ALOI.mat",
+    "bytes": 10563851,
+    "variables": [
+      {
+        "name": "X",
+        "shape": [
+          4,
+          1
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "y",
+        "shape": [
+          10800,
+          1
+        ],
+        "type": "double"
+      }
+    ]
+  },
+  {
+    "path": "data\\raw\\BBCSport.mat",
+    "bytes": 873335,
+    "variables": [
+      {
+        "name": "X",
+        "shape": [
+          2,
+          1
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "y",
+        "shape": [
+          544,
+          1
+        ],
+        "type": "double"
+      }
+    ]
+  },
+  {
+    "path": "data\\raw\\Caltech101-7.mat",
+    "bytes": 22530733,
+    "variables": [
+      {
+        "name": "X",
+        "shape": [
+          6,
+          1
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "y",
+        "shape": [
+          1474,
+          1
+        ],
+        "type": "double"
+      }
+    ]
+  },
+  {
+    "path": "data\\raw\\Handwritten.mat",
+    "bytes": 3483654,
+    "variables": [
+      {
+        "name": "X",
+        "shape": [
+          6,
+          1
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "y",
+        "shape": [
+          2000,
+          1
+        ],
+        "type": "double"
+      }
+    ]
+  },
+  {
+    "path": "data\\raw\\MNIST-10k.mat",
+    "bytes": 4895118,
+    "variables": [
+      {
+        "name": "X",
+        "shape": [
+          3,
+          1
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "y",
+        "shape": [
+          10000,
+          1
+        ],
+        "type": "double"
+      }
+    ]
+  },
+  {
+    "path": "data\\raw\\NUS-WIDE.mat",
+    "bytes": 9981162,
+    "variables": [
+      {
+        "name": "X",
+        "shape": [
+          5,
+          1
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "y",
+        "shape": [
+          2400,
+          1
+        ],
+        "type": "double"
+      }
+    ]
+  },
+  {
+    "path": "data\\raw\\NUSWIDEOBJ.mat",
+    "bytes": 118086490,
+    "variables": [
+      {
+        "name": "Y",
+        "shape": [
+          30000,
+          1
+        ],
+        "type": "double"
+      },
+      {
+        "name": "X",
+        "shape": [
+          1,
+          5
+        ],
+        "type": "cell"
+      }
+    ]
+  },
+  {
+    "path": "data\\raw\\OutdoorScene.mat",
+    "bytes": 14652819,
+    "variables": [
+      {
+        "name": "X",
+        "shape": [
+          4,
+          1
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "y",
+        "shape": [
+          2688,
+          1
+        ],
+        "type": "double"
+      }
+    ]
+  },
+  {
+    "path": "data\\raw\\Reuters.mat",
+    "bytes": 50848651,
+    "variables": [
+      {
+        "name": "langs",
+        "shape": [
+          1,
+          5
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "category",
+        "shape": [
+          1,
+          6
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "X",
+        "shape": [
+          1,
+          5
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "Y",
+        "shape": [
+          18758,
+          1
+        ],
+        "type": "double"
+      }
+    ]
+  },
+  {
+    "path": "data\\raw\\yeqinglee\\NUSWIDEOBJ.mat",
+    "bytes": 118086490,
+    "variables": [
+      {
+        "name": "Y",
+        "shape": [
+          30000,
+          1
+        ],
+        "type": "double"
+      },
+      {
+        "name": "X",
+        "shape": [
+          1,
+          5
+        ],
+        "type": "cell"
+      }
+    ]
+  },
+  {
+    "path": "data\\raw\\yeqinglee\\Reuters.mat",
+    "bytes": 50848651,
+    "variables": [
+      {
+        "name": "langs",
+        "shape": [
+          1,
+          5
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "category",
+        "shape": [
+          1,
+          6
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "X",
+        "shape": [
+          1,
+          5
+        ],
+        "type": "cell"
+      },
+      {
+        "name": "Y",
+        "shape": [
+          18758,
+          1
+        ],
+        "type": "double"
+      }
+    ]
+  }
+]

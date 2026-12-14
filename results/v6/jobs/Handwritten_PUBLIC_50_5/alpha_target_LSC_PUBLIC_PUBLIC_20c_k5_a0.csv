@@ -1,0 +1,8 @@
+dataset,seed,model,pipeline,strategy,prep,anchor_type,multiple,rho,g_scale,epsilon,T,alpha,dim,public_fraction,shift,study,status,n_anchors,m_cap_reason,chosen_m,n_train,n_never,n_shadows,relative_eigengap,selected
+Handwritten,5,LSC,LSC,PUBLIC,PUBLIC,public,20,0.0,0.0,,0,0.001,50,0.2,False,lsc_alpha,complete,200,requested;public_floor_n_over_2,,1200,400,16,0.01478687837353706,False
+Handwritten,5,LSC,LSC,PUBLIC,PUBLIC,public,20,0.0,0.0,,0,0.01,50,0.2,False,lsc_alpha,complete,200,requested;public_floor_n_over_2,,1200,400,16,0.009110778929119273,False
+Handwritten,5,LSC,LSC,PUBLIC,PUBLIC,public,20,0.0,0.0,,0,0.1,50,0.2,False,lsc_alpha,complete,200,requested;public_floor_n_over_2,,1200,400,16,0.026139050703335078,False
+Handwritten,5,LSC,LSC,PUBLIC,PUBLIC,public,20,0.0,0.0,,0,1.0,50,0.2,False,lsc_alpha,complete,200,requested;public_floor_n_over_2,,1200,400,16,0.033658604117861673,False
+Handwritten,5,LSC,LSC,PUBLIC,PUBLIC,public,20,0.0,0.0,,0,10.0,50,0.2,False,lsc_alpha,complete,200,requested;public_floor_n_over_2,,1200,400,16,0.03508311386429992,False
+Handwritten,5,LSC,LSC,PUBLIC,PUBLIC,public,20,0.0,0.0,,0,100.0,50,0.2,False,lsc_alpha,complete,200,requested;public_floor_n_over_2,,1200,400,16,0.09745448316077579,True
+Handwritten,5,LSC,LSC,PUBLIC,PUBLIC,public,20,0.0,0.0,,0,1000.0,50,0.2,False,lsc_alpha,complete,200,requested;public_floor_n_over_2,,1200,400,16,0.02664199498243826,False

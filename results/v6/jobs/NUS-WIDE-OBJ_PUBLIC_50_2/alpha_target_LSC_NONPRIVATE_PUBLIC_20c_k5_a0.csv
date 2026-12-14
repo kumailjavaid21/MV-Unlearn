@@ -1,0 +1,8 @@
+dataset,seed,model,pipeline,strategy,prep,anchor_type,multiple,rho,g_scale,epsilon,T,alpha,dim,public_fraction,shift,study,status,n_anchors,m_cap_reason,chosen_m,n_train,n_never,n_shadows,relative_eigengap,selected
+NUS-WIDE-OBJ,2,LSC,LSC,NONPRIVATE,PUBLIC,kmeans,20,0.0,0.0,,0,0.001,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.01897917679723222,False
+NUS-WIDE-OBJ,2,LSC,LSC,NONPRIVATE,PUBLIC,kmeans,20,0.0,0.0,,0,0.01,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.02140766326711528,False
+NUS-WIDE-OBJ,2,LSC,LSC,NONPRIVATE,PUBLIC,kmeans,20,0.0,0.0,,0,0.1,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.027402531125473403,True
+NUS-WIDE-OBJ,2,LSC,LSC,NONPRIVATE,PUBLIC,kmeans,20,0.0,0.0,,0,1.0,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.007419229751718265,False
+NUS-WIDE-OBJ,2,LSC,LSC,NONPRIVATE,PUBLIC,kmeans,20,0.0,0.0,,0,10.0,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.012013428474528558,False
+NUS-WIDE-OBJ,2,LSC,LSC,NONPRIVATE,PUBLIC,kmeans,20,0.0,0.0,,0,100.0,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.016629560913812805,False
+NUS-WIDE-OBJ,2,LSC,LSC,NONPRIVATE,PUBLIC,kmeans,20,0.0,0.0,,0,1000.0,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.016897237102175007,False

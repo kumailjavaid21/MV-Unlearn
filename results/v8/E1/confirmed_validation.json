@@ -1,0 +1,19 @@
+{
+  "grid_cases": 420,
+  "rows": 29680,
+  "mismatches": 0,
+  "probe_counts": {
+    "1": 120,
+    "12": 15,
+    "50": 60,
+    "60": 30,
+    "100": 60,
+    "113": 15,
+    "180": 15,
+    "200": 105
+  },
+  "short_cases": 315,
+  "summary_matches_detail": true,
+  "summary_cases": 420,
+  "summary_components": 29680
+}

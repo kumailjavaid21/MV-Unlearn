@@ -1,0 +1,13 @@
+{
+  "dataset": "NUS-WIDE-OBJ",
+  "method": "PUBLIC",
+  "implementation": "v8",
+  "seed": 1,
+  "mode": "rss",
+  "rss_after_fit": 358559744,
+  "logical_array_bytes_after_fit": 126098448,
+  "rss_after_50": 336728064,
+  "logical_array_bytes_after_50": 126098448,
+  "peak_rss_bytes": 613220352,
+  "elapsed_seconds": 7.643311300023925
+}

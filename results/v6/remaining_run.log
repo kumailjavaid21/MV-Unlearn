@@ -1,0 +1,435 @@
+v6 scaling NUS-WIDE-OBJ seed=1 n=2000 complete
+v6 scaling NUS-WIDE-OBJ seed=2 n=2000 complete
+v6 scaling NUS-WIDE-OBJ seed=3 n=2000 complete
+v6 scaling NUS-WIDE-OBJ seed=0 n=2000 complete
+v6 scaling NUS-WIDE-OBJ seed=1 n=4000 complete
+v6 scaling NUS-WIDE-OBJ seed=2 n=4000 complete
+v6 scaling NUS-WIDE-OBJ seed=3 n=4000 complete
+v6 scaling NUS-WIDE-OBJ seed=0 n=4000 complete
+v6 scaling NUS-WIDE-OBJ seed=2 n=8000 complete
+v6 scaling NUS-WIDE-OBJ seed=0 n=8000 complete
+v6 scaling NUS-WIDE-OBJ seed=3 n=8000 complete
+v6 scaling NUS-WIDE-OBJ seed=1 n=8000 complete
+v6 scaling NUS-WIDE-OBJ seed=0 n=16000 complete
+v6 scaling NUS-WIDE-OBJ seed=1 n=16000 complete
+v6 scaling NUS-WIDE-OBJ seed=2 n=16000 complete
+v6 scaling NUS-WIDE-OBJ seed=3 n=16000 complete
+v6 scaling NUS-WIDE-OBJ seed=2 n=18000 complete
+v6 scaling NUS-WIDE-OBJ seed=3 n=18000 complete
+v6 scaling NUS-WIDE-OBJ seed=1 n=18000 complete
+v6 scaling NUS-WIDE-OBJ seed=0 n=18000 complete
+v6 scaling Reuters seed=0 n=2000 complete
+v6 scaling Reuters seed=1 n=2000 complete
+v6 scaling Reuters seed=2 n=2000 complete
+v6 scaling Reuters seed=0 n=4000 complete
+v6 scaling NUS-WIDE-OBJ seed=4 n=2000 complete
+v6 scaling Reuters seed=1 n=4000 complete
+v6 scaling Reuters seed=2 n=4000 complete
+v6 scaling Reuters seed=0 n=8000 complete
+v6 scaling Reuters seed=1 n=8000 complete
+v6 scaling Reuters seed=2 n=8000 complete
+v6 scaling NUS-WIDE-OBJ seed=4 n=4000 complete
+v6 scaling Reuters seed=0 n=11254 complete
+v6 scaling Reuters seed=1 n=11254 complete
+v6 scaling Reuters seed=2 n=11254 complete
+v6 scaling Reuters seed=3 n=2000 complete
+v6 scaling MNIST-10k seed=0 n=2000 complete
+v6 scaling Reuters seed=4 n=2000 complete
+v6 scaling MNIST-10k seed=0 n=4000 complete
+v6 scaling Reuters seed=3 n=4000 complete
+v6 scaling Reuters seed=4 n=4000 complete
+v6 scaling MNIST-10k seed=0 n=6000 complete
+v6 scaling MNIST-10k seed=1 n=2000 complete
+v6 scaling Reuters seed=3 n=8000 complete
+v6 scaling MNIST-10k seed=1 n=4000 complete
+v6 scaling NUS-WIDE-OBJ seed=4 n=8000 complete
+v6 scaling Reuters seed=4 n=8000 complete
+v6 scaling MNIST-10k seed=1 n=6000 complete
+v6 scaling MNIST-10k seed=2 n=2000 complete
+v6 scaling MNIST-10k seed=2 n=4000 complete
+v6 scaling Reuters seed=3 n=11254 complete
+v6 scaling MNIST-10k seed=2 n=6000 complete
+v6 scaling MNIST-10k seed=3 n=2000 complete
+v6 scaling MNIST-10k seed=4 n=2000 complete
+v6 scaling Reuters seed=4 n=11254 complete
+v6 scaling MNIST-10k seed=3 n=4000 complete
+v6 scaling MNIST-10k seed=4 n=4000 complete
+v6 scaling ALOI seed=0 n=2000 complete
+v6 scaling MNIST-10k seed=3 n=6000 complete
+v6 scaling MNIST-10k seed=4 n=6000 complete
+v6 scaling ALOI seed=1 n=2000 complete
+v6 scaling ALOI seed=2 n=2000 complete
+v6 scaling ALOI seed=0 n=4000 complete
+v6 scaling ALOI seed=1 n=4000 complete
+v6 scaling ALOI seed=2 n=4000 complete
+v6 scaling ALOI seed=0 n=6480 complete
+v6 scaling ALOI seed=1 n=6480 complete
+v6 scaling ALOI seed=3 n=2000 complete
+v6 scaling ALOI seed=2 n=6480 complete
+v6 scaling NUS-WIDE-OBJ seed=4 n=16000 complete
+v6 scaling ALOI seed=4 n=2000 complete
+v6 scaling ALOI seed=3 n=4000 complete
+v6 scaling ALOI seed=4 n=4000 complete
+v6 scaling ALOI seed=3 n=6480 complete
+v6 scaling ALOI seed=4 n=6480 complete
+v6 scaling NUS-WIDE-OBJ seed=4 n=18000 complete
+........................................................................ [ 69%]
+...............................                                          [100%]
+103 passed in 28.58s
+
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.01) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.01) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.1) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('ALOI', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.01) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.1) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.01) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Caltech101-7', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'lsc', 'LSC', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'lsc', 'LSC', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'lsc', 'LSC', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'lsc', 'LSC', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'lsc', 'LSC', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Handwritten', 'lsc', 'LSC', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.01) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.01) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Handwritten', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'lsc', 'LSC', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'lsc', 'LSC', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'lsc', 'LSC', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'lsc', 'LSC', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'lsc', 'LSC', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'lsc', 'LSC', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.01) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.01) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('MNIST-10k', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'lsc', 'LSC', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'lsc', 'LSC', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'lsc', 'LSC', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'lsc', 'LSC', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'lsc', 'LSC', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'lsc', 'LSC', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('OutdoorScene', 'lsc', 'LSC', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'lsc', 'LSC', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('OutdoorScene', 'lsc', 'LSC', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'lsc', 'LSC', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'lsc', 'LSC', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'lsc', 'LSC', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('NUS-WIDE-OBJ', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.01) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.1) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.01) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('OutdoorScene', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'lsc', 'LSC', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'lsc', 'LSC', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'lsc', 'LSC', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'lsc', 'LSC', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Reuters', 'lsc', 'LSC', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'lsc', 'LSC', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'NONPRIVATE', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'PUBLIC', 'PUBLIC', 20, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.01) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'DI', 5, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.01) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'adversarial', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'DI', 20, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'adversarial', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.01) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 5, 'random', 0.1) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.01) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.05) complete
+v6 bootstrap ('Reuters', 'main', 'MVAG', 'RANDOM', 'PUBLIC', 20, 'random', 0.1) complete
+........................................................................ [ 69%]
+...............................                                          [100%]
+103 passed in 27.65s
+
+v6 stream Reuters seed=0 request=25 complete
+v6 stream Reuters seed=0 request=50 complete
+v6 stream Reuters seed=0 request=75 complete
+v6 stream Reuters seed=0 request=100 complete
+v6 stream Reuters seed=0 request=125 complete
+v6 stream Reuters seed=0 request=150 complete
+v6 stream Reuters seed=0 request=175 complete
+v6 stream NUS-WIDE-OBJ seed=1 request=25 complete
+v6 stream NUS-WIDE-OBJ seed=0 request=25 complete
+v6 stream NUS-WIDE-OBJ seed=2 request=25 complete
+v6 stream Reuters seed=0 request=200 complete
+v6 stream Reuters seed=1 request=25 complete
+v6 stream Reuters seed=1 request=50 complete
+v6 stream Reuters seed=1 request=75 complete
+v6 stream Reuters seed=1 request=100 complete
+v6 stream Reuters seed=1 request=125 complete
+v6 stream Reuters seed=1 request=150 complete
+v6 stream NUS-WIDE-OBJ seed=0 request=50 complete
+v6 stream NUS-WIDE-OBJ seed=2 request=50 complete
+v6 stream Reuters seed=1 request=175 complete
+v6 stream NUS-WIDE-OBJ seed=1 request=50 complete
+v6 stream Reuters seed=1 request=200 complete
+v6 stream Reuters seed=2 request=25 complete
+v6 stream Reuters seed=2 request=50 complete
+v6 stream Reuters seed=2 request=75 complete
+v6 stream NUS-WIDE-OBJ seed=0 request=75 complete
+v6 stream NUS-WIDE-OBJ seed=2 request=75 complete
+v6 stream Reuters seed=2 request=100 complete
+v6 stream NUS-WIDE-OBJ seed=1 request=75 complete
+v6 stream Reuters seed=2 request=125 complete
+v6 stream Reuters seed=2 request=150 complete
+v6 stream Reuters seed=2 request=175 complete
+v6 stream Reuters seed=2 request=200 complete
+v6 stream NUS-WIDE-OBJ seed=0 request=100 complete
+v6 stream NUS-WIDE-OBJ seed=2 request=100 complete
+v6 stream NUS-WIDE-OBJ seed=1 request=100 complete
+v6 stream NUS-WIDE-OBJ seed=0 request=125 complete
+v6 stream NUS-WIDE-OBJ seed=2 request=125 complete
+v6 stream NUS-WIDE-OBJ seed=1 request=125 complete
+v6 stream NUS-WIDE-OBJ seed=0 request=150 complete
+v6 stream NUS-WIDE-OBJ seed=2 request=150 complete
+v6 stream NUS-WIDE-OBJ seed=1 request=150 complete
+v6 stream NUS-WIDE-OBJ seed=0 request=175 complete
+v6 stream NUS-WIDE-OBJ seed=2 request=175 complete
+v6 stream NUS-WIDE-OBJ seed=1 request=175 complete
+v6 stream NUS-WIDE-OBJ seed=0 request=200 complete
+v6 stream NUS-WIDE-OBJ seed=2 request=200 complete
+v6 stream NUS-WIDE-OBJ seed=1 request=200 complete
+Traceback (most recent call last):
+  File "D:\MAS_genAI\mvunlearn\experiments\run_pilot_v6.py", line 6, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\MAS_genAI\mvunlearn\v6\run.py", line 52, in main
+    stage('stage6_streams',lambda:run_streams(200 if m.get('reduce_stream') else 500,m['matched_stream_stride']))
+  File "D:\MAS_genAI\mvunlearn\v6\run.py", line 18, in stage
+    fn()
+  File "D:\MAS_genAI\mvunlearn\v6\run.py", line 52, in <lambda>
+    stage('stage6_streams',lambda:run_streams(200 if m.get('reduce_stream') else 500,m['matched_stream_stride']))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MAS_genAI\mvunlearn\v6\streams.py", line 70, in run_streams
+    with np.load(Path(ctx['directory'])/f'stream_scores_{spec.key()}.npz') as data:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kumail\AppData\Local\Programs\Python\Python311\Lib\site-packages\numpy\lib\npyio.py", line 427, in load
+    fid = stack.enter_context(open(os_fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\MAS_genAI\\mvunlearn\\results\\v6\\jobs\\NUS-WIDE-OBJ_DI_50_0\\stream_scores_MVAG_RANDOM_DI_20c_k5_a1.npz'

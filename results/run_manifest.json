@@ -1,0 +1,44 @@
+{
+  "status": "Stage A complete; all tests passed",
+  "command": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe experiments/run_pilot.py",
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "h5py": "3.15.1",
+    "pytest": "9.1.1"
+  },
+  "threads": 1,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "started_utc": "2026-12-03T09:20:34.102007+00:00",
+  "wall_seconds": 581.8148125000298,
+  "datasets": [
+    "Handwritten",
+    "BBCSport",
+    "Caltech101-7",
+    "OutdoorScene"
+  ],
+  "checksums": {
+    "Handwritten.mat": "6092a69891afa22785bffd5a4348f52d49a764aa5d40751ec2c4dc0f6ed48a44",
+    "BBCSport.mat": "98dbf2c405c132cc7e6558fd5da904626e7069915c510392e71baeaf4925d708",
+    "Caltech101-7.mat": "47ad154415474857dcc9ab9a03b507705cd96f821c5c889e7fa576e505cea78e",
+    "OutdoorScene.mat": "dbe0406747008da96b88e9c3bfda166369acd883c92d93704ac1c458ab3b0498"
+  },
+  "skipped": [
+    "Scene15.mat not supplied.",
+    "Stage B comparison unavailable: Statistics and Machine Learning Toolbox is unavailable: the reference kmeans call requires it."
+  ],
+  "stage_b_commit": "1a1fa1c866e901ee13f8906cb74fb7c8567fd3c5",
+  "stage_b_wall_seconds": 9.098935100017115,
+  "validation": "29 pytest tests passed after Stage A; complete 2140-row artifact audit passed",
+  "stage_a_wall_seconds": 581.8148125000298
+}

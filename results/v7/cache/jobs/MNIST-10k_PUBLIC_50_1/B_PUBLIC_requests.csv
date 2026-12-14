@@ -1,0 +1,252 @@
+dataset,seed,method,prep,n_anchors,n_train,request_type,request,update_seconds,retrain_trigger,anchors_changed,path,timing_source,epsilon_by_view,requested_width,nominal_widths_by_view,widths_by_view,width_reductions,minimum_leaf_sizes,leaf_sizes_by_view,leaf_caps,root_padding
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,0,0.0074460001196712,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,1,0.0069309000391513,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,2,0.0067929001525044,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,3,0.0067674000747501,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,4,0.0072314999997615,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,5,0.0079622000921517,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,6,0.0079773000907152,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,7,0.0076820999383926,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,8,0.0080826999619603,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,9,0.0075882000382989,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,10,0.0071403998881578,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,11,0.0075984001159667,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,12,0.0074485999066382,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,13,0.0070273999590426,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,14,0.0076760998927056,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,15,0.00718649988994,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,16,0.0078936999198049,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,17,0.0070784999988973,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,18,0.0078596000093966,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,19,0.0071068999823182,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,20,0.0069925999268889,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,21,0.006557899992913,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,22,0.0067982000764459,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,23,0.0067962000612169,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,24,0.0067354999482631,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,25,0.0067819999530911,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,26,0.0063377001788467,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,27,0.0072329000104218,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,28,0.0063354999292641,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,29,0.0082009998150169,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,30,0.0082293997984379,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,31,0.0082268000114709,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,32,0.0075723000336438,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,33,0.0079916000831872,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,34,0.007465099915862,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,35,0.0079149999655783,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,36,0.0078960999380797,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,37,0.0078928999137133,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,38,0.0066943001002073,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,39,0.0069728000089526,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,40,0.0065522999502718,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,41,0.0068759999703615,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,42,0.0068787999916821,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,43,0.0065248999744653,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,44,0.0068461999762803,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,45,0.0073434999212622,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,46,0.0079389000311493,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,47,0.0085021001286804,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,48,0.008167500142008,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,single,49,0.0080214000772684,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,batch_5pct,0,0.0088098999112844,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,1,0.0070707001723349094,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,2,0.007518999977037311,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,3,0.007066099904477596,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,4,0.007136600092053413,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,5,0.006242100149393082,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,6,0.007240199949592352,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,7,0.007271699840202928,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,8,0.007288599852472544,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,9,0.013485699892044067,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,10,0.006083599990233779,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,11,0.006120200036093593,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,12,0.006113900104537606,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,13,0.006873699836432934,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,14,0.007202999899163842,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,15,0.007786900037899613,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,16,0.00856919982470572,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,17,0.007537500001490116,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,18,0.005758400075137615,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,19,0.007077599875628948,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,20,0.007347999839112163,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,21,0.0070512001402676105,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,22,0.007000999990850687,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,23,0.006998199969530106,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,24,0.007529800059273839,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,25,0.006915100151672959,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,26,0.0062581999227404594,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,27,0.007210899842903018,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,28,0.007145000156015158,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,29,0.007427699863910675,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,30,0.007488099858164787,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,31,0.007289600092917681,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,32,0.0058077999856323,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,33,0.00730119994841516,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,34,0.007031699875369668,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,35,0.007062599994242191,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,36,0.006978499935939908,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,37,0.007088300073519349,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,38,0.007869099965319037,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,39,0.008355200057849288,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,40,0.007212299853563309,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,41,0.007274699863046408,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,42,0.006956599885597825,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,43,0.007424300070852041,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,44,0.00676820008084178,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,45,0.007218600017949939,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,46,0.006994199939072132,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,47,0.00857819989323616,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,48,0.0076546999625861645,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,49,0.008161400211974978,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,50,0.008307200158014894,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,51,0.008336100028827786,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,52,0.008360000094398856,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,53,0.009460399858653545,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,54,0.008452299982309341,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,55,0.007885699858888984,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,56,0.007021300029009581,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,57,0.0070553000550717115,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,58,0.007153999991714954,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,59,0.008108300156891346,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,60,0.007756500039249659,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,61,0.007516200188547373,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,62,0.007601900026202202,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,63,0.008741799974814057,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,64,0.008174300193786621,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,65,0.009015300078317523,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,66,0.008821099996566772,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,67,0.00845710001885891,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,68,0.00882620015181601,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,69,0.007932099979370832,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,70,0.007663799915462732,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,71,0.008035199949517846,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,72,0.008358599850907922,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,73,0.008717100135982037,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,74,0.009195800172165036,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,75,0.0073130999226123095,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,76,0.0074830998200923204,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,77,0.007609199965372682,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,78,0.00752960005775094,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,79,0.007314799819141626,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,80,0.008106899913400412,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,81,0.008869099896401167,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,82,0.008529300102964044,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,83,0.00818290002644062,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,84,0.00802859989926219,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,85,0.006729699904099107,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,86,0.007240900071337819,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,87,0.00736499996855855,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,88,0.008490500040352345,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,89,0.008536099921911955,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,90,0.008188700070604682,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,91,0.009337600087746978,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,92,0.008894699858501554,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,93,0.008909499971196055,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,94,0.008366799913346767,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,95,0.0088514001108706,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,96,0.006516899913549423,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,97,0.007186800008639693,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,98,0.007109599886462092,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,99,0.0063322000205516815,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,100,0.008220700081437826,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,101,0.008382299914956093,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,102,0.00811309996061027,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,103,0.007375599816441536,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,104,0.007159900153055787,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,105,0.008105200016871095,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,106,0.007541100028902292,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,107,0.007288600085303187,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,108,0.007491600001230836,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,109,0.00941300019621849,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,110,0.007385799894109368,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,111,0.007346899947151542,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,112,0.007907999912276864,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,113,0.007564500207081437,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,114,0.007886899868026376,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,115,0.008123400155454874,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,116,0.007487499853596091,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,117,0.009595099836587906,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,118,0.008385100169107318,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,119,0.006948099937289953,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,120,0.007591899950057268,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,121,0.007160000037401915,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,122,0.008257699897512794,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,123,0.008378800004720688,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,124,0.0070460999850183725,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,125,0.007245299872010946,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,126,0.007011100184172392,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,127,0.008382099913433194,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,128,0.008177899988368154,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,129,0.007156699895858765,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,130,0.006990999914705753,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,131,0.008078499929979444,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,132,0.008077200036495924,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,133,0.0071813000831753016,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,134,0.0071066999807953835,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,135,0.007523400010541081,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,136,0.008324299938976765,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,137,0.0072200000286102295,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,138,0.007302899844944477,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,139,0.00717250001616776,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,140,0.007399699883535504,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,141,0.008483799872919917,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,142,0.00629219994880259,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,143,0.006813500076532364,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,144,0.007027599960565567,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,145,0.006700699916109443,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,146,0.00707009993493557,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,147,0.007370800012722611,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,148,0.008551300037652254,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,149,0.008689299924299121,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,150,0.008437299868091941,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,151,0.008451100206002593,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,152,0.008354600053280592,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,153,0.008359500207006931,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,154,0.008430300047621131,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,155,0.007341000018641353,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,156,0.007034000009298325,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,157,0.007094700122252107,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,158,0.007124399999156594,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,159,0.007062999997287989,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,160,0.007617099909111857,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,161,0.007638599956408143,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,162,0.007217500125989318,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,163,0.008346300106495619,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,164,0.007885999977588654,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,165,0.007036699913442135,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,166,0.00716949999332428,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,167,0.008121600141748786,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,168,0.007002299884334207,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,169,0.007082000141963363,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,170,0.0075304999481886625,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,171,0.007239100057631731,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,172,0.0076714998576790094,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,173,0.008305399911478162,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,174,0.008146699983626604,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,175,0.007994499988853931,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,176,0.008556899847462773,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,177,0.0073877000249922276,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,178,0.007227799855172634,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,179,0.006928600138053298,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,180,0.008142300182953477,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,181,0.008324300171807408,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,182,0.008217299822717905,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,183,0.00819149985909462,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,184,0.007015699986368418,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,185,0.00705250003375113,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,186,0.008076299913227558,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,187,0.0075889998115599155,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,188,0.008274400141090155,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,189,0.005706400144845247,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,190,0.020422699861228466,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,191,0.006180700147524476,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,192,0.007180999964475632,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,193,0.008051499957218766,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,194,0.008113000076264143,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,195,0.008314300095662475,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,196,0.009887099964544177,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,197,0.0099070998840034,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,198,0.007037699921056628,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,199,0.007293300004675984,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,1,PUBLIC,PUBLIC,200,6000,stream,200,0.007118299836292863,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0

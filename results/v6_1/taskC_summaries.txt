@@ -1,0 +1,155 @@
+
+sensitivity (source: results/v6/sensitivity.csv; no new fits)
+    dataset   strategy   prep  multiple  n_anchors  k  dim  acc_mean  acc_std  nmi_mean  ari_mean  single_update_mean_ms  n_seeds
+Handwritten NONPRIVATE PUBLIC         5         50  5   50  0.905333 0.042859  0.867376  0.834414              62.709538       10
+Handwritten NONPRIVATE PUBLIC        10        100  5   50  0.846833 0.017664  0.859748  0.800271              93.239728       10
+Handwritten NONPRIVATE PUBLIC        20        200  3   50  0.842417 0.017535  0.863050  0.802086                    NaN       10
+Handwritten NONPRIVATE PUBLIC        20        200  5   50  0.846167 0.016705  0.869738  0.807594             170.125345       10
+Handwritten NONPRIVATE PUBLIC        20        200 10   50  0.848833 0.013536  0.868420  0.803583                    NaN       10
+Handwritten NONPRIVATE PUBLIC        40        240  5   50  0.839000 0.013737  0.868006  0.806354             203.797938       10
+Handwritten     RANDOM     DI         5         50  5   50  0.769583 0.043107  0.733463  0.646904               5.188085       10
+Handwritten     RANDOM     DI        10        100  5   50  0.815833 0.046682  0.811484  0.737708               8.070937       10
+Handwritten     RANDOM     DI        20        200  3   50  0.836167 0.024099  0.826720  0.762272                    NaN       10
+Handwritten     RANDOM     DI        20        200  5   25  0.810833 0.040938  0.823279  0.747462                    NaN       10
+Handwritten     RANDOM     DI        20        200  5   50  0.839833 0.030754  0.836914  0.775622              18.073936       10
+Handwritten     RANDOM     DI        20        200  5  100  0.849417 0.022354  0.854184  0.794197                    NaN       10
+Handwritten     RANDOM     DI        20        200 10   50  0.833417 0.030318  0.829558  0.759692                    NaN       10
+Handwritten     RANDOM     DI        40        240  5   50  0.840083 0.025223  0.852277  0.786465              23.949887       10
+  MNIST-10k NONPRIVATE PUBLIC         5         50  5   50  0.828300 0.023855  0.727180  0.688257             157.160060        5
+  MNIST-10k NONPRIVATE PUBLIC        10        100  5   50  0.861167 0.014776  0.758156  0.734435             240.221757        5
+  MNIST-10k NONPRIVATE PUBLIC        20        200  3   50  0.877867 0.006330  0.775622  0.761332                    NaN        5
+  MNIST-10k NONPRIVATE PUBLIC        20        200  5   50  0.870433 0.011351  0.772724  0.751216             394.995516        5
+  MNIST-10k NONPRIVATE PUBLIC        20        200 10   50  0.865933 0.013763  0.769898  0.745671                    NaN        5
+  MNIST-10k NONPRIVATE PUBLIC        40        400  5   50  0.885133 0.005108  0.787903  0.774301             763.278090        5
+  MNIST-10k     RANDOM     DI         5         50  5   50  0.615867 0.050453  0.570504  0.450550               4.568340        5
+  MNIST-10k     RANDOM     DI        10        100  5   50  0.708633 0.019307  0.662062  0.575024               5.541387        5
+  MNIST-10k     RANDOM     DI        20        200  3   50  0.751533 0.053580  0.709178  0.638011                    NaN        5
+  MNIST-10k     RANDOM     DI        20        200  5   25  0.705233 0.078537  0.669239  0.568473                    NaN        5
+  MNIST-10k     RANDOM     DI        20        200  5   50  0.754067 0.050368  0.712715  0.640588               8.746660        5
+  MNIST-10k     RANDOM     DI        20        200  5  100  0.754067 0.050368  0.712715  0.640588                    NaN        5
+  MNIST-10k     RANDOM     DI        20        200 10   50  0.728900 0.050075  0.688891  0.606777                    NaN        5
+  MNIST-10k     RANDOM     DI        40        400  5   50  0.741967 0.010238  0.735385  0.652149              33.724679        5
+
+stream_cumulative_by_seed (source: results/v6/stream_v6.csv; no new fits)
+     dataset  seed          method  measured_requests  measured_total_seconds
+NUS-WIDE-OBJ     0 MATCHED-RETRAIN                 20              152.069661
+NUS-WIDE-OBJ     0        R-DELETE                200               28.765076
+NUS-WIDE-OBJ     0      ROW-DELETE                200               28.170914
+NUS-WIDE-OBJ     1 MATCHED-RETRAIN                 20              155.589959
+NUS-WIDE-OBJ     1        R-DELETE                200               29.367124
+NUS-WIDE-OBJ     1      ROW-DELETE                200               28.652092
+NUS-WIDE-OBJ     2 MATCHED-RETRAIN                 20              153.962957
+NUS-WIDE-OBJ     2        R-DELETE                200               29.577642
+NUS-WIDE-OBJ     2      ROW-DELETE                200               29.223787
+     Reuters     0 MATCHED-RETRAIN                 20               25.955853
+     Reuters     0        R-DELETE                200                1.448634
+     Reuters     0      ROW-DELETE                200                1.074310
+     Reuters     1 MATCHED-RETRAIN                 20               25.247052
+     Reuters     1        R-DELETE                200                1.462945
+     Reuters     1      ROW-DELETE                200                1.127797
+     Reuters     2 MATCHED-RETRAIN                 20               24.199450
+     Reuters     2        R-DELETE                200                1.281016
+     Reuters     2      ROW-DELETE                200                1.150015
+
+stream_latency (source: results/v6/stream_v6.csv; MATCHED is measured every 10th request, without extrapolation; no new fits)
+     dataset          method  n_seeds  measured_requests_per_seed  timing_stride  mean_update_ms  p50_update_ms  p90_update_ms  p95_update_ms  p99_update_ms  cumulative_measured_mean_seconds  cumulative_measured_std_seconds
+NUS-WIDE-OBJ MATCHED-RETRAIN        3                          20             10     7693.709627     7577.90950     8403.11161    8731.340230    9223.772791                        153.874193                         1.761827
+NUS-WIDE-OBJ        R-DELETE        3                         200              1      146.183069      132.32215      176.22386     216.429365     378.344180                         29.236614                         0.421712
+NUS-WIDE-OBJ      ROW-DELETE        3                         200              1      143.411321      138.17555      178.19074     186.609215     217.427238                         28.682264                         0.527085
+     Reuters MATCHED-RETRAIN        3                          20             10     1256.705912     1242.59640     1378.55999    1458.703435    1647.434662                         25.134118                         0.883631
+     Reuters        R-DELETE        3                         200              1        6.987660        5.34305        7.52365       8.387980      87.396812                          1.397532                         0.101159
+     Reuters      ROW-DELETE        3                         200              1        5.586869        5.14630        7.34120       8.117655      10.329352                          1.117374                         0.038914
+
+stream_checkpoints (source: results/v6/exactness.csv; no new fits)
+     dataset   strategy   prep  request  n_audits  passed  max_abs_diff  labels_identical
+NUS-WIDE-OBJ NONPRIVATE PUBLIC    100.0         3       3           0.0              True
+NUS-WIDE-OBJ NONPRIVATE PUBLIC    200.0         3       3           0.0              True
+NUS-WIDE-OBJ     PUBLIC PUBLIC    100.0         3       3           0.0              True
+NUS-WIDE-OBJ     PUBLIC PUBLIC    200.0         3       3           0.0              True
+NUS-WIDE-OBJ     RANDOM     DI    100.0         3       3           0.0              True
+NUS-WIDE-OBJ     RANDOM     DI    200.0         3       3           0.0              True
+     Reuters NONPRIVATE PUBLIC    100.0         3       3           0.0              True
+     Reuters NONPRIVATE PUBLIC    200.0         3       3           0.0              True
+     Reuters     PUBLIC PUBLIC    100.0         3       3           0.0              True
+     Reuters     PUBLIC PUBLIC    200.0         3       3           0.0              True
+     Reuters     RANDOM     DI    100.0         3       3           0.0              True
+     Reuters     RANDOM     DI    200.0         3       3           0.0              True
+
+scaling_slopes (source: results/v6/scaling_v6.csv; all slopes in CSV, single/5% UPDATE below; no new fits)
+     dataset   strategy          method request_type timing_mode  mean_slope  median_slope
+        ALOI NONPRIVATE ANCHOR-DOWNDATE   batch_5pct      UPDATE    0.770855      0.750566
+        ALOI NONPRIVATE ANCHOR-DOWNDATE       single      UPDATE    0.670024      0.677156
+        ALOI NONPRIVATE   FRESH-RETRAIN   batch_5pct      UPDATE    0.775472      0.755902
+        ALOI NONPRIVATE   FRESH-RETRAIN       single      UPDATE    0.840938      0.843423
+        ALOI NONPRIVATE MATCHED-RETRAIN   batch_5pct      UPDATE    0.841909      0.873805
+        ALOI NONPRIVATE MATCHED-RETRAIN       single      UPDATE    0.930155      0.934375
+        ALOI     PUBLIC       OWN-FRESH   batch_5pct      UPDATE    0.737992      0.742982
+        ALOI     PUBLIC       OWN-FRESH       single      UPDATE    0.711601      0.713264
+        ALOI     PUBLIC     OWN-REBUILD   batch_5pct      UPDATE    0.714157      0.705560
+        ALOI     PUBLIC     OWN-REBUILD       single      UPDATE    0.723508      0.702629
+        ALOI     PUBLIC      ROW-DELETE   batch_5pct      UPDATE   -0.114026     -0.099331
+        ALOI     PUBLIC      ROW-DELETE       single      UPDATE   -0.038904     -0.035619
+        ALOI     RANDOM       OWN-FRESH   batch_5pct      UPDATE    0.694691      0.688913
+        ALOI     RANDOM       OWN-FRESH       single      UPDATE    0.722305      0.701258
+        ALOI     RANDOM     OWN-REBUILD   batch_5pct      UPDATE    0.718193      0.751412
+        ALOI     RANDOM     OWN-REBUILD       single      UPDATE    0.724907      0.702737
+        ALOI     RANDOM        R-DELETE   batch_5pct      UPDATE    0.434464      0.403772
+        ALOI     RANDOM        R-DELETE       single      UPDATE   -0.076414     -0.078770
+   MNIST-10k NONPRIVATE ANCHOR-DOWNDATE   batch_5pct      UPDATE    0.742498      0.747081
+   MNIST-10k NONPRIVATE ANCHOR-DOWNDATE       single      UPDATE    0.786382      0.797367
+   MNIST-10k NONPRIVATE   FRESH-RETRAIN   batch_5pct      UPDATE    0.970689      0.987323
+   MNIST-10k NONPRIVATE   FRESH-RETRAIN       single      UPDATE    0.945318      0.930227
+   MNIST-10k NONPRIVATE MATCHED-RETRAIN   batch_5pct      UPDATE    1.164486      1.138770
+   MNIST-10k NONPRIVATE MATCHED-RETRAIN       single      UPDATE    1.119243      1.104176
+   MNIST-10k     PUBLIC       OWN-FRESH   batch_5pct      UPDATE    0.869642      0.820909
+   MNIST-10k     PUBLIC       OWN-FRESH       single      UPDATE    0.884928      0.861990
+   MNIST-10k     PUBLIC     OWN-REBUILD   batch_5pct      UPDATE    0.956649      0.872507
+   MNIST-10k     PUBLIC     OWN-REBUILD       single      UPDATE    0.905949      0.888059
+   MNIST-10k     PUBLIC      ROW-DELETE   batch_5pct      UPDATE    0.107398      0.089074
+   MNIST-10k     PUBLIC      ROW-DELETE       single      UPDATE    0.028951      0.051571
+   MNIST-10k     RANDOM       OWN-FRESH   batch_5pct      UPDATE    0.924011      0.859617
+   MNIST-10k     RANDOM       OWN-FRESH       single      UPDATE    0.895350      0.881433
+   MNIST-10k     RANDOM     OWN-REBUILD   batch_5pct      UPDATE    0.915125      0.923751
+   MNIST-10k     RANDOM     OWN-REBUILD       single      UPDATE    0.896099      0.873710
+   MNIST-10k     RANDOM        R-DELETE   batch_5pct      UPDATE    0.958612      0.948440
+   MNIST-10k     RANDOM        R-DELETE       single      UPDATE    0.042727      0.014023
+NUS-WIDE-OBJ NONPRIVATE ANCHOR-DOWNDATE   batch_5pct      UPDATE    0.847340      0.841854
+NUS-WIDE-OBJ NONPRIVATE ANCHOR-DOWNDATE       single      UPDATE    0.796704      0.801798
+NUS-WIDE-OBJ NONPRIVATE   FRESH-RETRAIN   batch_5pct      UPDATE    1.062455      1.069116
+NUS-WIDE-OBJ NONPRIVATE   FRESH-RETRAIN       single      UPDATE    1.089875      1.096417
+NUS-WIDE-OBJ NONPRIVATE MATCHED-RETRAIN   batch_5pct      UPDATE    1.094015      1.100294
+NUS-WIDE-OBJ NONPRIVATE MATCHED-RETRAIN       single      UPDATE    1.122824      1.123192
+NUS-WIDE-OBJ     PUBLIC       OWN-FRESH   batch_5pct      UPDATE    0.851177      0.839003
+NUS-WIDE-OBJ     PUBLIC       OWN-FRESH       single      UPDATE    0.866966      0.868583
+NUS-WIDE-OBJ     PUBLIC     OWN-REBUILD   batch_5pct      UPDATE    0.858873      0.861545
+NUS-WIDE-OBJ     PUBLIC     OWN-REBUILD       single      UPDATE    0.865108      0.874678
+NUS-WIDE-OBJ     PUBLIC      ROW-DELETE   batch_5pct      UPDATE   -0.012313     -0.058516
+NUS-WIDE-OBJ     PUBLIC      ROW-DELETE       single      UPDATE   -0.010533     -0.011811
+NUS-WIDE-OBJ     RANDOM       OWN-FRESH   batch_5pct      UPDATE    0.883433      0.873023
+NUS-WIDE-OBJ     RANDOM       OWN-FRESH       single      UPDATE    0.877257      0.880630
+NUS-WIDE-OBJ     RANDOM     OWN-REBUILD   batch_5pct      UPDATE    0.874379      0.865246
+NUS-WIDE-OBJ     RANDOM     OWN-REBUILD       single      UPDATE    0.874092      0.882742
+NUS-WIDE-OBJ     RANDOM        R-DELETE   batch_5pct      UPDATE    0.725360      0.702140
+NUS-WIDE-OBJ     RANDOM        R-DELETE       single      UPDATE   -0.024234     -0.011314
+     Reuters NONPRIVATE ANCHOR-DOWNDATE   batch_5pct      UPDATE    0.876614      0.840858
+     Reuters NONPRIVATE ANCHOR-DOWNDATE       single      UPDATE    0.881136      0.896133
+     Reuters NONPRIVATE   FRESH-RETRAIN   batch_5pct      UPDATE    1.103950      1.093200
+     Reuters NONPRIVATE   FRESH-RETRAIN       single      UPDATE    1.117623      1.112437
+     Reuters NONPRIVATE MATCHED-RETRAIN   batch_5pct      UPDATE    1.289758      1.299639
+     Reuters NONPRIVATE MATCHED-RETRAIN       single      UPDATE    1.221775      1.207899
+     Reuters     PUBLIC       OWN-FRESH   batch_5pct      UPDATE    0.962004      0.964473
+     Reuters     PUBLIC       OWN-FRESH       single      UPDATE    0.934807      0.922247
+     Reuters     PUBLIC     OWN-REBUILD   batch_5pct      UPDATE    0.942501      0.953945
+     Reuters     PUBLIC     OWN-REBUILD       single      UPDATE    0.946243      0.924555
+     Reuters     PUBLIC      ROW-DELETE   batch_5pct      UPDATE    0.133549      0.130294
+     Reuters     PUBLIC      ROW-DELETE       single      UPDATE    0.011352      0.017412
+     Reuters     RANDOM       OWN-FRESH   batch_5pct      UPDATE    0.973457      0.965308
+     Reuters     RANDOM       OWN-FRESH       single      UPDATE    0.941520      0.930408
+     Reuters     RANDOM     OWN-REBUILD   batch_5pct      UPDATE    0.959220      0.981577
+     Reuters     RANDOM     OWN-REBUILD       single      UPDATE    0.947576      0.949112
+     Reuters     RANDOM        R-DELETE   batch_5pct      UPDATE    0.793812      0.844146
+     Reuters     RANDOM        R-DELETE       single      UPDATE    0.098730      0.012340
+
+capacity_law (source: results/v6/capacity_law_correlation.csv; no new fits)
+ spearman_rho      p_value  n_cells
+    -0.708897 5.051047e-08       45

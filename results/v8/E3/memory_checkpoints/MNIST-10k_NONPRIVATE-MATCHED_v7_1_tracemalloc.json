@@ -1,0 +1,9 @@
+{
+  "dataset": "MNIST-10k",
+  "method": "NONPRIVATE-MATCHED",
+  "implementation": "v7",
+  "seed": 1,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 145979088,
+  "elapsed_seconds": 18.070952300011413
+}

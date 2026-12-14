@@ -1,0 +1,17 @@
+{
+  "dtype": "float64",
+  "storage_bits": 64,
+  "uniform_resolution_bits": 53,
+  "tie_break": "descending key, then ascending global record ID; selected IDs are sorted ascending before k-means",
+  "n_v7_persisted_banks": 729,
+  "n_v7_persisted_keys": 6132674,
+  "n_v7_transient_distribution_keys": 4600000,
+  "n_v8_new_keys": 811992,
+  "ties_within_banks": 0,
+  "ties_within_distribution_trials": 0,
+  "global_duplicate_values": 0,
+  "global_exact_tie_pairs": 0,
+  "explicit_eigensolver_start_vector": false,
+  "solver": "scipy.linalg.eigh, standard subset driver evr (LAPACK DSYEVR); no v0 argument",
+  "scope": "Persisted priority banks including DC bucket banks, plus transient v7 reservoir experiment draws. Ginart exponential race draws are not reservoir keys."
+}

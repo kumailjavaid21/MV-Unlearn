@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,multiple,n_anchors,requested_m,n_train,m_cap_reason,acc,nmi,ari,method,update_mean_seconds,update_median_seconds,anchor_hit_fraction,expected_anchor_hit_fraction,n_requests,elapsed_seconds,source
+OutdoorScene,0,RANDOM,PUBLIC,40,320,320,1612,requested,0.6389578163771712,0.5750314181916271,0.46412047009491125,R-DELETE,0.02227594200056046,0.018866200000047684,0.18,0.19851116625310175,50,1.2445463999174535,"v6 build, scope=target"

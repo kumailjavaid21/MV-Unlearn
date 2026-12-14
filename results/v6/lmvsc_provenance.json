@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/sckangz/LMVSC",
+  "commit": "71311ed21c710018e5eb796e5ddcd69f4b51af63",
+  "license_files": [],
+  "license": "No license file or grant supplied by upstream",
+  "files": {
+    "ClusteringMeasure.m": "744f1ea97476e116a2b6d900b7a2d1ba1edd19e291df1d1cd44c246f097c0640",
+    "Handwritten_numerals.mat": "47af61a6a9e22267ade827a4090ca2cd40bd7b21b08c80ab15f03e53e464973b",
+    "litekmeans.m": "ae17462512eb563b010d6d24f6058d5f33be7fadd7ede242ea579da79fc1a842",
+    "lmv.m": "72bae2b74f37b28ddc748d0ba9e7d02169a9868d742f228ea195f4135fbb15f8",
+    "mySVD.m": "2aa06557965ed08a09bd727854cf0e0735de3c5164b6f6955f98c540228171b0",
+    "README.md": "0961918f9fa89505725b4224cc748e93bd5945474e165c306e9dfe10f1e8e23c",
+    "runlmv.m": "ff09b44b2e4eb3cf8086fe423d3c6295998064c4528cd5406802e2b68f23ee7a"
+  }
+}

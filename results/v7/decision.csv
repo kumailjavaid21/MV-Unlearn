@@ -1,0 +1,7 @@
+criterion,status,observed,threshold
+G1,PASS,"952 deterministic audits; max S0 diff 0; chi-square p=0.31256,0.584463",all labels identical and S0 diff <1e-8; both distributional p >0.01
+G2,FAIL,MNIST gap 3.25 ACC points; macro four-dataset gap 3.72179 points,"MNIST <=5 points AND macro gap <=2 points, DI r=5m"
+G3,FAIL,"MNIST-10k: single 5.267x, batch 1.143x; Reuters: single 63.35x, batch 2.895x; NUS-WIDE-OBJ: single 6.461x, batch 1.386x; slopes NUS-WIDE-OBJ=-0.6847, Reuters=-0.7648",all three full-n singles >=5x; all three 5% batches >=1.5x; both fixed-m DI slopes <=0.3
+G4,PASS,"pooled excess AUC -0.00128163; TPR@1% 0.0101107, own FRESH 0.0114598, ratio 0.882279; all 16 cells included",mean selected excess AUC <=0.02; ratio of pooled mean TPR@1% to own FRESH <=1.5
+G5,PASS,PUBLIC lower than both corrected default pipelines for singles and batch on 4/4 datasets,at least 3/4 datasets; five paired seeds; paper defaults
+G6,N/A,No supplied >=100000-record file present; optional run skipped,PUBLIC slope <=0.2 only if large file supplied

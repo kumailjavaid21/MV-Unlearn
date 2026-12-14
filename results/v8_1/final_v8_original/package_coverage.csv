@@ -1,0 +1,18 @@
+package,artifact,observed,expected,unit,complete
+E1,E1/audit_summary.csv,420,420,deletion case,True
+E2a/b/c,E2/E2b_oracle.csv,6120,6120,baseline request,True
+E2c information-matched,E2/E2c_information_matched.csv,5100,5100,request,True
+E2d,E2/E2d_own_refit.csv,3180,3180,proposed-method request,True
+E2e,E2/E2e_nonprivate_di_seeds.csv,80,80,fit,True
+E3b,E3/E3b_latency.csv,6000,6000,request and dispatcher mode,True
+E3c,E3/E3c_stream.csv,72000,72000,stream request,True
+E3d,E3/E3d_batch_size.csv,360,360,batch request,True
+E3e,E3/E3e_amortized.csv,144000,144000,request and reference,True
+E3f,E3/E3f_memory_runs.csv,288,288,subprocess measurement,True
+E4 utility,E4/utility_seeds.csv,35,35,fit,True
+E4 efficiency,E4/efficiency.csv,1300,1300,request,True
+E4 references,E4/retraining.csv,25,25,matched and fresh timing pair,True
+E4 scaling,E4/scaling.csv,2644,3000,request,False
+E3a,E3/E3a_equivalence.csv,24,24,dataset-method-seed cell,True
+E4 exactness,E4/exactness.csv,15,15,deletion case,True
+E4 memory,E4/large_memory_runs.csv,0,16,subprocess measurement,False

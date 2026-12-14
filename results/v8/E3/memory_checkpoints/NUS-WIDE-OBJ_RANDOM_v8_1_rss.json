@@ -1,0 +1,13 @@
+{
+  "dataset": "NUS-WIDE-OBJ",
+  "method": "RANDOM",
+  "implementation": "v8",
+  "seed": 1,
+  "mode": "rss",
+  "rss_after_fit": 359665664,
+  "logical_array_bytes_after_fit": 126091008,
+  "rss_after_50": 343560192,
+  "logical_array_bytes_after_50": 126776256,
+  "peak_rss_bytes": 616382464,
+  "elapsed_seconds": 8.95716329998686
+}

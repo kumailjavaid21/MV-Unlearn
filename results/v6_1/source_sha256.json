@@ -1,0 +1,12 @@
+{
+  "v6_1/__init__.py": "620ba1a4b42622e572aaa09dfd315706c16d649d45d4c4d589067d41773c6ca0",
+  "v6_1/common.py": "37524feb8ff159b7c8db09c25cc9040df74dfb4595530cb4d17234583fa5f43b",
+  "v6_1/fits.py": "9037a2c6b032d2098ecc6fc73d0cb06027ad3253224f5477fcb2a8ea68b1b608",
+  "v6_1/report.py": "aeaebe35bb0d01be66dfd3fa965c2bdc0acfd6da9183e314179d089e9fff4b7e",
+  "v6_1/run.py": "2666d5e6e5ac80582d946cf3976b5d83888321d2643df09d88381afcfebe52a0",
+  "v6_1/statistics.py": "d5a8c0ade9c15ece7e7998e738e03421ede79044fb0a1f4f6e812d62b36ca7bc",
+  "v6_1/verify.py": "ba2665c1ed7508b608831b6019564cd94b532a4c851766b5fb2e3b83313969c7",
+  "tests/test_v6_1_reproduction.py": "49dd9e64fe25c1c6552755ad31db62d42aea6982f75427a4dd54145568f67c3a",
+  "tests/test_v6_1_statistics.py": "92522e92b7c5b8e90b5bc1fa5eb85f401295d80c7385242a480ede0928b40ec4",
+  "experiments/run_pilot_v6_1.py": "f613b7cdbb3f3aaa498a0f3036bf05f92456e46c56ec7ce6ef35100b6bf0a30a"
+}

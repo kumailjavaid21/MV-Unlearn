@@ -1,0 +1,7 @@
+{
+  "day": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "original_total_compute_limit_seconds": 43200,
+  "total_compute_limit_seconds": 86400,
+  "user_authorization": "Authorize up to 24 hours total"
+}

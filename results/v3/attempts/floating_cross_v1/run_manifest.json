@@ -1,0 +1,44 @@
+{
+  "status": "First four datasets complete; forecast recorded",
+  "stage_seconds": {
+    "four": 186.82338990014978
+  },
+  "skipped": [],
+  "started_utc": "2026-12-03T17:03:30.353760+00:00",
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "h5py": "3.15.1",
+    "pytest": "9.1.1"
+  },
+  "command": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe experiments/run_pilot_v3.py --phase four",
+  "master_seed_sha256": "b5907c947b4cab65fdea0f4b7c8946dc61d13e0aef6e7395ec2d09bea97b8fcb",
+  "workers": 4,
+  "planned_remaining": [
+    "MNIST-10k",
+    "scaling",
+    "stream",
+    "NUS-WIDE",
+    "capacity",
+    "ALOI"
+  ],
+  "forecast": {
+    "per_context_median_seconds": 37.595322750043124,
+    "remaining_seconds": {
+      "MNIST-10k": 140.98246031266171,
+      "scaling": 75.19064550008625,
+      "stream": 225.57193650025874,
+      "NUS-WIDE": 70.49123015633086,
+      "capacity": 451.1438730005175,
+      "ALOI": 1832.7719840646023
+    },
+    "total_seconds": 2982.975519434607,
+    "budget_seconds": 28800
+  },
+  "wall_seconds": 189.2631634999998,
+  "protected_files": 306
+}

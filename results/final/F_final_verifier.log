@@ -1,0 +1,13 @@
+{
+  "status": "pass_with_documented_deviation",
+  "scientific_failures": 0,
+  "passed_recomputations": 130,
+  "recomputations": 130,
+  "protected_files": 20351,
+  "deviations": [
+    "Omitted 60 optional large-scale Ginart comparisons as directed in v8.1."
+  ],
+  "extra_e4_seconds": 9172.358999999997,
+  "verifier_seconds": 135.76600000000326,
+  "accounted_seconds": 9308.125
+}

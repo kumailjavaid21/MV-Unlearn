@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,multiple,n_anchors,requested_m,n_train,m_cap_reason,acc,nmi,ari,method,update_mean_seconds,update_median_seconds,anchor_hit_fraction,expected_anchor_hit_fraction,n_requests,elapsed_seconds,source
+Reuters,8,RANDOM,PUBLIC,20,120,120,11254,requested,0.5307446241336413,0.3745861571321272,0.23840760232692132,R-DELETE,0.0054969019955024125,0.004358349950052798,0.02,0.010662875422072152,50,0.31154390005394816,v6.1 Task A target

@@ -1,0 +1,9 @@
+{
+  "dataset": "MNIST-10k",
+  "method": "Q",
+  "implementation": "v8",
+  "seed": 2,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 47272584,
+  "elapsed_seconds": 29.635284399992088
+}

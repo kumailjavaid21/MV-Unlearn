@@ -1,0 +1,265 @@
+Publication-ready MATLAB defaults loaded.
+Handwritten seed=0 anchors=10 lambda=1 ACC=0.7525 time=2.123s
+Handwritten seed=0 anchors=10 lambda=100 ACC=0.7519 time=0.539s
+Handwritten seed=0 anchors=10 lambda=1000 ACC=0.7500 time=0.353s
+Handwritten seed=0 anchors=10 lambda=1e+06 ACC=0.7500 time=0.342s
+Handwritten seed=0 anchors=20 lambda=1 ACC=0.7494 time=1.327s
+Handwritten seed=0 anchors=20 lambda=100 ACC=0.7600 time=0.601s
+Handwritten seed=0 anchors=20 lambda=1000 ACC=0.7600 time=0.607s
+Handwritten seed=0 anchors=20 lambda=1e+06 ACC=0.7600 time=0.455s
+Handwritten seed=0 anchors=30 lambda=1 ACC=0.7694 time=2.921s
+Handwritten seed=0 anchors=30 lambda=100 ACC=0.8119 time=1.275s
+Handwritten seed=0 anchors=30 lambda=1000 ACC=0.8975 time=0.888s
+Handwritten seed=0 anchors=30 lambda=1e+06 ACC=0.9006 time=0.523s
+Handwritten seed=1 anchors=10 lambda=1 ACC=0.8225 time=0.948s
+Handwritten seed=1 anchors=10 lambda=100 ACC=0.8344 time=0.552s
+Handwritten seed=1 anchors=10 lambda=1000 ACC=0.8325 time=0.422s
+Handwritten seed=1 anchors=10 lambda=1e+06 ACC=0.8237 time=0.303s
+Handwritten seed=1 anchors=20 lambda=1 ACC=0.8900 time=1.313s
+Handwritten seed=1 anchors=20 lambda=100 ACC=0.7519 time=0.628s
+Handwritten seed=1 anchors=20 lambda=1000 ACC=0.8187 time=0.595s
+Handwritten seed=1 anchors=20 lambda=1e+06 ACC=0.8175 time=0.438s
+Handwritten seed=1 anchors=30 lambda=1 ACC=0.7913 time=1.972s
+Handwritten seed=1 anchors=30 lambda=100 ACC=0.6950 time=0.992s
+Handwritten seed=1 anchors=30 lambda=1000 ACC=0.7806 time=0.904s
+Handwritten seed=1 anchors=30 lambda=1e+06 ACC=0.6931 time=0.545s
+Handwritten seed=2 anchors=10 lambda=1 ACC=0.8300 time=0.977s
+Handwritten seed=2 anchors=10 lambda=100 ACC=0.8231 time=0.589s
+Handwritten seed=2 anchors=10 lambda=1000 ACC=0.8206 time=0.456s
+Handwritten seed=2 anchors=10 lambda=1e+06 ACC=0.8100 time=0.331s
+Handwritten seed=2 anchors=20 lambda=1 ACC=0.8087 time=1.311s
+Handwritten seed=2 anchors=20 lambda=100 ACC=0.9019 time=0.590s
+Handwritten seed=2 anchors=20 lambda=1000 ACC=0.9081 time=0.615s
+Handwritten seed=2 anchors=20 lambda=1e+06 ACC=0.8256 time=0.466s
+Handwritten seed=2 anchors=30 lambda=1 ACC=0.9069 time=1.981s
+Handwritten seed=2 anchors=30 lambda=100 ACC=0.7356 time=0.973s
+Handwritten seed=2 anchors=30 lambda=1000 ACC=0.8237 time=0.761s
+Handwritten seed=2 anchors=30 lambda=1e+06 ACC=0.8244 time=0.582s
+Handwritten seed=3 anchors=10 lambda=1 ACC=0.8269 time=0.968s
+Handwritten seed=3 anchors=10 lambda=100 ACC=0.8225 time=0.559s
+Handwritten seed=3 anchors=10 lambda=1000 ACC=0.8181 time=0.420s
+Handwritten seed=3 anchors=10 lambda=1e+06 ACC=0.8125 time=0.301s
+Handwritten seed=3 anchors=20 lambda=1 ACC=0.7538 time=1.229s
+Handwritten seed=3 anchors=20 lambda=100 ACC=0.7575 time=0.598s
+Handwritten seed=3 anchors=20 lambda=1000 ACC=0.7575 time=0.591s
+Handwritten seed=3 anchors=20 lambda=1e+06 ACC=0.7588 time=0.445s
+Handwritten seed=3 anchors=30 lambda=1 ACC=0.9025 time=2.207s
+Handwritten seed=3 anchors=30 lambda=100 ACC=0.8075 time=0.710s
+Handwritten seed=3 anchors=30 lambda=1000 ACC=0.8069 time=0.708s
+Handwritten seed=3 anchors=30 lambda=1e+06 ACC=0.8075 time=0.523s
+Handwritten seed=4 anchors=10 lambda=1 ACC=0.8206 time=0.814s
+Handwritten seed=4 anchors=10 lambda=100 ACC=0.8300 time=0.579s
+Handwritten seed=4 anchors=10 lambda=1000 ACC=0.8225 time=0.442s
+Handwritten seed=4 anchors=10 lambda=1e+06 ACC=0.8169 time=0.325s
+Handwritten seed=4 anchors=20 lambda=1 ACC=0.8912 time=1.489s
+Handwritten seed=4 anchors=20 lambda=100 ACC=0.8094 time=0.803s
+Handwritten seed=4 anchors=20 lambda=1000 ACC=0.8969 time=0.648s
+Handwritten seed=4 anchors=20 lambda=1e+06 ACC=0.8950 time=0.476s
+Handwritten seed=4 anchors=30 lambda=1 ACC=0.7963 time=2.133s
+Handwritten seed=4 anchors=30 lambda=100 ACC=0.9081 time=0.683s
+Handwritten seed=4 anchors=30 lambda=1000 ACC=0.9081 time=0.687s
+Handwritten seed=4 anchors=30 lambda=1e+06 ACC=0.9069 time=0.515s
+BBCSport seed=0 anchors=5 lambda=1 ACC=0.7241 time=0.157s
+BBCSport seed=0 anchors=5 lambda=100 ACC=0.7632 time=0.105s
+BBCSport seed=0 anchors=5 lambda=1000 ACC=0.7655 time=0.092s
+BBCSport seed=0 anchors=5 lambda=1e+06 ACC=0.7471 time=0.063s
+BBCSport seed=0 anchors=10 lambda=1 ACC=0.7356 time=0.357s
+BBCSport seed=0 anchors=10 lambda=100 ACC=0.7563 time=0.319s
+BBCSport seed=0 anchors=10 lambda=1000 ACC=0.8161 time=0.150s
+BBCSport seed=0 anchors=10 lambda=1e+06 ACC=0.6920 time=0.078s
+BBCSport seed=0 anchors=15 lambda=1 ACC=0.5724 time=0.483s
+BBCSport seed=0 anchors=15 lambda=100 ACC=0.6483 time=0.360s
+BBCSport seed=0 anchors=15 lambda=1000 ACC=0.6138 time=0.280s
+BBCSport seed=0 anchors=15 lambda=1e+06 ACC=0.5195 time=0.092s
+BBCSport seed=1 anchors=5 lambda=1 ACC=0.5724 time=0.256s
+BBCSport seed=1 anchors=5 lambda=100 ACC=0.6782 time=0.134s
+BBCSport seed=1 anchors=5 lambda=1000 ACC=0.6713 time=0.094s
+BBCSport seed=1 anchors=5 lambda=1e+06 ACC=0.6437 time=0.066s
+BBCSport seed=1 anchors=10 lambda=1 ACC=0.6483 time=0.263s
+BBCSport seed=1 anchors=10 lambda=100 ACC=0.5724 time=0.245s
+BBCSport seed=1 anchors=10 lambda=1000 ACC=0.6322 time=0.178s
+BBCSport seed=1 anchors=10 lambda=1e+06 ACC=0.6575 time=0.071s
+BBCSport seed=1 anchors=15 lambda=1 ACC=0.4391 time=0.589s
+BBCSport seed=1 anchors=15 lambda=100 ACC=0.4920 time=0.449s
+BBCSport seed=1 anchors=15 lambda=1000 ACC=0.4276 time=0.318s
+BBCSport seed=1 anchors=15 lambda=1e+06 ACC=0.7011 time=0.099s
+BBCSport seed=2 anchors=5 lambda=1 ACC=0.4828 time=0.311s
+BBCSport seed=2 anchors=5 lambda=100 ACC=0.5126 time=0.210s
+BBCSport seed=2 anchors=5 lambda=1000 ACC=0.4828 time=0.127s
+BBCSport seed=2 anchors=5 lambda=1e+06 ACC=0.5563 time=0.069s
+BBCSport seed=2 anchors=10 lambda=1 ACC=0.7632 time=0.486s
+BBCSport seed=2 anchors=10 lambda=100 ACC=0.7103 time=0.242s
+BBCSport seed=2 anchors=10 lambda=1000 ACC=0.7057 time=0.210s
+BBCSport seed=2 anchors=10 lambda=1e+06 ACC=0.7793 time=0.086s
+BBCSport seed=2 anchors=15 lambda=1 ACC=0.5701 time=0.415s
+BBCSport seed=2 anchors=15 lambda=100 ACC=0.5517 time=0.283s
+BBCSport seed=2 anchors=15 lambda=1000 ACC=0.6552 time=0.208s
+BBCSport seed=2 anchors=15 lambda=1e+06 ACC=0.6207 time=0.098s
+BBCSport seed=3 anchors=5 lambda=1 ACC=0.5310 time=0.213s
+BBCSport seed=3 anchors=5 lambda=100 ACC=0.5494 time=0.179s
+BBCSport seed=3 anchors=5 lambda=1000 ACC=0.5310 time=0.111s
+BBCSport seed=3 anchors=5 lambda=1e+06 ACC=0.5747 time=0.062s
+BBCSport seed=3 anchors=10 lambda=1 ACC=0.6437 time=0.397s
+BBCSport seed=3 anchors=10 lambda=100 ACC=0.5563 time=0.248s
+BBCSport seed=3 anchors=10 lambda=1000 ACC=0.5563 time=0.123s
+BBCSport seed=3 anchors=10 lambda=1e+06 ACC=0.7149 time=0.079s
+BBCSport seed=3 anchors=15 lambda=1 ACC=0.6644 time=0.380s
+BBCSport seed=3 anchors=15 lambda=100 ACC=0.6644 time=0.221s
+BBCSport seed=3 anchors=15 lambda=1000 ACC=0.6644 time=0.171s
+BBCSport seed=3 anchors=15 lambda=1e+06 ACC=0.6621 time=0.103s
+[Warning: Returned singular values might not be the largest. Increase 'MaxIterations' value.] 
+[> In matlab.internal.math.LanczosBD (line 158)
+In svds (line 195)
+In rcagl (line 20)
+In run_rcagl_v2 (line 24)
+In run (line 112)] 
+BBCSport seed=4 anchors=5 lambda=1 ACC=0.6736 time=0.309s
+[Warning: Returned singular values might not be the largest. Increase 'MaxIterations' value.] 
+[> In matlab.internal.math.LanczosBD (line 158)
+In svds (line 195)
+In rcagl (line 20)
+In run_rcagl_v2 (line 24)
+In run (line 112)] 
+BBCSport seed=4 anchors=5 lambda=100 ACC=0.7425 time=0.158s
+[Warning: Returned singular values might not be the largest. Increase 'MaxIterations' value.] 
+[> In matlab.internal.math.LanczosBD (line 158)
+In svds (line 195)
+In rcagl (line 20)
+In run_rcagl_v2 (line 24)
+In run (line 112)] 
+BBCSport seed=4 anchors=5 lambda=1000 ACC=0.7425 time=0.161s
+[Warning: Returned singular values might not be the largest. Increase 'MaxIterations' value.] 
+[> In matlab.internal.math.LanczosBD (line 158)
+In svds (line 195)
+In rcagl (line 20)
+In run_rcagl_v2 (line 24)
+In run (line 112)] 
+BBCSport seed=4 anchors=5 lambda=1e+06 ACC=0.6989 time=0.074s
+BBCSport seed=4 anchors=10 lambda=1 ACC=0.7218 time=0.411s
+BBCSport seed=4 anchors=10 lambda=100 ACC=0.6989 time=0.233s
+BBCSport seed=4 anchors=10 lambda=1000 ACC=0.6989 time=0.186s
+BBCSport seed=4 anchors=10 lambda=1e+06 ACC=0.9241 time=0.080s
+BBCSport seed=4 anchors=15 lambda=1 ACC=0.5425 time=0.400s
+BBCSport seed=4 anchors=15 lambda=100 ACC=0.5931 time=0.300s
+BBCSport seed=4 anchors=15 lambda=1000 ACC=0.6874 time=0.275s
+BBCSport seed=4 anchors=15 lambda=1e+06 ACC=0.6828 time=0.095s
+Caltech101-7 seed=0 anchors=7 lambda=1 ACC=0.4665 time=0.542s
+Caltech101-7 seed=0 anchors=7 lambda=100 ACC=0.4758 time=0.306s
+Caltech101-7 seed=0 anchors=7 lambda=1000 ACC=0.4767 time=0.224s
+Caltech101-7 seed=0 anchors=7 lambda=1e+06 ACC=0.4767 time=0.226s
+Caltech101-7 seed=0 anchors=14 lambda=1 ACC=0.7269 time=1.269s
+Caltech101-7 seed=0 anchors=14 lambda=100 ACC=0.7269 time=0.532s
+Caltech101-7 seed=0 anchors=14 lambda=1000 ACC=0.7260 time=0.446s
+Caltech101-7 seed=0 anchors=14 lambda=1e+06 ACC=0.9075 time=0.308s
+Caltech101-7 seed=0 anchors=21 lambda=1 ACC=0.7031 time=1.785s
+Caltech101-7 seed=0 anchors=21 lambda=100 ACC=0.9203 time=1.095s
+Caltech101-7 seed=0 anchors=21 lambda=1000 ACC=0.8906 time=0.754s
+Caltech101-7 seed=0 anchors=21 lambda=1e+06 ACC=0.9033 time=0.356s
+Caltech101-7 seed=1 anchors=7 lambda=1 ACC=0.5284 time=1.080s
+Caltech101-7 seed=1 anchors=7 lambda=100 ACC=0.5420 time=0.773s
+Caltech101-7 seed=1 anchors=7 lambda=1000 ACC=0.4767 time=0.229s
+Caltech101-7 seed=1 anchors=7 lambda=1e+06 ACC=0.4767 time=0.228s
+Caltech101-7 seed=1 anchors=14 lambda=1 ACC=0.8372 time=1.137s
+Caltech101-7 seed=1 anchors=14 lambda=100 ACC=0.8329 time=0.533s
+Caltech101-7 seed=1 anchors=14 lambda=1000 ACC=0.8338 time=0.421s
+Caltech101-7 seed=1 anchors=14 lambda=1e+06 ACC=0.8338 time=0.310s
+Caltech101-7 seed=1 anchors=21 lambda=1 ACC=0.8431 time=1.453s
+Caltech101-7 seed=1 anchors=21 lambda=100 ACC=0.9059 time=0.737s
+Caltech101-7 seed=1 anchors=21 lambda=1000 ACC=0.9059 time=0.617s
+Caltech101-7 seed=1 anchors=21 lambda=1e+06 ACC=0.9067 time=0.367s
+Caltech101-7 seed=2 anchors=7 lambda=1 ACC=0.4623 time=0.464s
+Caltech101-7 seed=2 anchors=7 lambda=100 ACC=0.4758 time=0.317s
+Caltech101-7 seed=2 anchors=7 lambda=1000 ACC=0.4758 time=0.227s
+Caltech101-7 seed=2 anchors=7 lambda=1e+06 ACC=0.4758 time=0.222s
+Caltech101-7 seed=2 anchors=14 lambda=1 ACC=0.7108 time=1.581s
+Caltech101-7 seed=2 anchors=14 lambda=100 ACC=0.7829 time=0.657s
+Caltech101-7 seed=2 anchors=14 lambda=1000 ACC=0.8151 time=0.430s
+Caltech101-7 seed=2 anchors=14 lambda=1e+06 ACC=0.8134 time=0.313s
+Caltech101-7 seed=2 anchors=21 lambda=1 ACC=0.9160 time=1.993s
+Caltech101-7 seed=2 anchors=21 lambda=100 ACC=0.9203 time=0.778s
+Caltech101-7 seed=2 anchors=21 lambda=1000 ACC=0.9194 time=0.648s
+Caltech101-7 seed=2 anchors=21 lambda=1e+06 ACC=0.9203 time=0.390s
+Caltech101-7 seed=3 anchors=7 lambda=1 ACC=0.4232 time=0.466s
+Caltech101-7 seed=3 anchors=7 lambda=100 ACC=0.4300 time=0.310s
+Caltech101-7 seed=3 anchors=7 lambda=1000 ACC=0.4241 time=0.229s
+Caltech101-7 seed=3 anchors=7 lambda=1e+06 ACC=0.4241 time=0.226s
+Caltech101-7 seed=3 anchors=14 lambda=1 ACC=0.7260 time=1.330s
+Caltech101-7 seed=3 anchors=14 lambda=100 ACC=0.7303 time=0.668s
+Caltech101-7 seed=3 anchors=14 lambda=1000 ACC=0.7311 time=0.550s
+Caltech101-7 seed=3 anchors=14 lambda=1e+06 ACC=0.7303 time=0.321s
+Caltech101-7 seed=3 anchors=21 lambda=1 ACC=0.8066 time=2.246s
+Caltech101-7 seed=3 anchors=21 lambda=100 ACC=0.9279 time=1.128s
+Caltech101-7 seed=3 anchors=21 lambda=1000 ACC=0.9169 time=0.627s
+Caltech101-7 seed=3 anchors=21 lambda=1e+06 ACC=0.9186 time=0.362s
+Caltech101-7 seed=4 anchors=7 lambda=1 ACC=0.5386 time=0.544s
+Caltech101-7 seed=4 anchors=7 lambda=100 ACC=0.5352 time=0.314s
+Caltech101-7 seed=4 anchors=7 lambda=1000 ACC=0.5352 time=0.231s
+Caltech101-7 seed=4 anchors=7 lambda=1e+06 ACC=0.5352 time=0.231s
+Caltech101-7 seed=4 anchors=14 lambda=1 ACC=0.7176 time=1.473s
+Caltech101-7 seed=4 anchors=14 lambda=100 ACC=0.7235 time=0.571s
+Caltech101-7 seed=4 anchors=14 lambda=1000 ACC=0.7226 time=0.447s
+Caltech101-7 seed=4 anchors=14 lambda=1e+06 ACC=0.7218 time=0.326s
+Caltech101-7 seed=4 anchors=21 lambda=1 ACC=0.8329 time=1.790s
+Caltech101-7 seed=4 anchors=21 lambda=100 ACC=0.8821 time=1.155s
+Caltech101-7 seed=4 anchors=21 lambda=1000 ACC=0.8838 time=0.605s
+Caltech101-7 seed=4 anchors=21 lambda=1e+06 ACC=0.8846 time=0.368s
+OutdoorScene seed=0 anchors=8 lambda=1 ACC=0.5051 time=3.096s
+OutdoorScene seed=0 anchors=8 lambda=100 ACC=0.5712 time=2.007s
+OutdoorScene seed=0 anchors=8 lambda=1000 ACC=0.4851 time=0.820s
+OutdoorScene seed=0 anchors=8 lambda=1e+06 ACC=0.4409 time=0.453s
+OutdoorScene seed=0 anchors=16 lambda=1 ACC=0.4526 time=2.165s
+OutdoorScene seed=0 anchors=16 lambda=100 ACC=0.4893 time=1.041s
+OutdoorScene seed=0 anchors=16 lambda=1000 ACC=0.4884 time=1.120s
+OutdoorScene seed=0 anchors=16 lambda=1e+06 ACC=0.4819 time=0.640s
+OutdoorScene seed=0 anchors=24 lambda=1 ACC=0.2553 time=3.597s
+OutdoorScene seed=0 anchors=24 lambda=100 ACC=0.2498 time=1.684s
+OutdoorScene seed=0 anchors=24 lambda=1000 ACC=0.2507 time=1.448s
+OutdoorScene seed=0 anchors=24 lambda=1e+06 ACC=0.2465 time=0.750s
+OutdoorScene seed=1 anchors=8 lambda=1 ACC=0.4986 time=1.402s
+OutdoorScene seed=1 anchors=8 lambda=100 ACC=0.5042 time=0.761s
+OutdoorScene seed=1 anchors=8 lambda=1000 ACC=0.4977 time=0.601s
+OutdoorScene seed=1 anchors=8 lambda=1e+06 ACC=0.4847 time=0.428s
+OutdoorScene seed=1 anchors=16 lambda=1 ACC=0.4284 time=2.127s
+OutdoorScene seed=1 anchors=16 lambda=100 ACC=0.4707 time=1.268s
+OutdoorScene seed=1 anchors=16 lambda=1000 ACC=0.4702 time=1.082s
+OutdoorScene seed=1 anchors=16 lambda=1e+06 ACC=0.4749 time=0.649s
+OutdoorScene seed=1 anchors=24 lambda=1 ACC=0.4065 time=3.049s
+OutdoorScene seed=1 anchors=24 lambda=100 ACC=0.4084 time=1.989s
+OutdoorScene seed=1 anchors=24 lambda=1000 ACC=0.4056 time=1.219s
+OutdoorScene seed=1 anchors=24 lambda=1e+06 ACC=0.4028 time=0.748s
+OutdoorScene seed=2 anchors=8 lambda=1 ACC=0.4921 time=1.400s
+OutdoorScene seed=2 anchors=8 lambda=100 ACC=0.4986 time=0.935s
+OutdoorScene seed=2 anchors=8 lambda=1000 ACC=0.4842 time=0.618s
+OutdoorScene seed=2 anchors=8 lambda=1e+06 ACC=0.4721 time=0.462s
+OutdoorScene seed=2 anchors=16 lambda=1 ACC=0.4191 time=2.245s
+OutdoorScene seed=2 anchors=16 lambda=100 ACC=0.3767 time=1.088s
+OutdoorScene seed=2 anchors=16 lambda=1000 ACC=0.3767 time=1.084s
+OutdoorScene seed=2 anchors=16 lambda=1e+06 ACC=0.3744 time=0.633s
+OutdoorScene seed=2 anchors=24 lambda=1 ACC=0.3833 time=2.889s
+OutdoorScene seed=2 anchors=24 lambda=100 ACC=0.3930 time=1.499s
+OutdoorScene seed=2 anchors=24 lambda=1000 ACC=0.3953 time=1.512s
+OutdoorScene seed=2 anchors=24 lambda=1e+06 ACC=0.3893 time=0.791s
+OutdoorScene seed=3 anchors=8 lambda=1 ACC=0.5540 time=1.789s
+OutdoorScene seed=3 anchors=8 lambda=100 ACC=0.5935 time=1.262s
+OutdoorScene seed=3 anchors=8 lambda=1000 ACC=0.5735 time=0.772s
+OutdoorScene seed=3 anchors=8 lambda=1e+06 ACC=0.5540 time=0.439s
+OutdoorScene seed=3 anchors=16 lambda=1 ACC=0.4070 time=1.903s
+OutdoorScene seed=3 anchors=16 lambda=100 ACC=0.4674 time=1.021s
+OutdoorScene seed=3 anchors=16 lambda=1000 ACC=0.4674 time=1.011s
+OutdoorScene seed=3 anchors=16 lambda=1e+06 ACC=0.4609 time=0.588s
+OutdoorScene seed=3 anchors=24 lambda=1 ACC=0.3372 time=2.513s
+OutdoorScene seed=3 anchors=24 lambda=100 ACC=0.3484 time=1.502s
+OutdoorScene seed=3 anchors=24 lambda=1000 ACC=0.3744 time=1.235s
+OutdoorScene seed=3 anchors=24 lambda=1e+06 ACC=0.3740 time=0.762s
+OutdoorScene seed=4 anchors=8 lambda=1 ACC=0.5888 time=2.703s
+OutdoorScene seed=4 anchors=8 lambda=100 ACC=0.6228 time=1.609s
+OutdoorScene seed=4 anchors=8 lambda=1000 ACC=0.5335 time=0.785s
+OutdoorScene seed=4 anchors=8 lambda=1e+06 ACC=0.4758 time=0.448s
+OutdoorScene seed=4 anchors=16 lambda=1 ACC=0.4070 time=2.362s
+OutdoorScene seed=4 anchors=16 lambda=100 ACC=0.4116 time=1.280s
+OutdoorScene seed=4 anchors=16 lambda=1000 ACC=0.4102 time=1.062s
+OutdoorScene seed=4 anchors=16 lambda=1e+06 ACC=0.4056 time=0.625s
+OutdoorScene seed=4 anchors=24 lambda=1 ACC=0.2837 time=3.039s
+OutdoorScene seed=4 anchors=24 lambda=100 ACC=0.3372 time=1.423s
+OutdoorScene seed=4 anchors=24 lambda=1000 ACC=0.3353 time=1.189s
+OutdoorScene seed=4 anchors=24 lambda=1e+06 ACC=0.3312 time=0.731s

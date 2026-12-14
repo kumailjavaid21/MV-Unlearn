@@ -1,0 +1,8 @@
+{
+  "coding_seconds": 0.5738393999636173,
+  "operator_eigen_seconds": 0.7984545000363141,
+  "dense_gram_eigen_seconds": 2.3426295001991093,
+  "max_abs_eigen_difference": 8.881784197001252e-15,
+  "operator_gap": 0.095035964324184,
+  "dense_gap": 0.09503596432383657
+}

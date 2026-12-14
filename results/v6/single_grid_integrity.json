@@ -1,0 +1,7 @@
+{
+  "rows": 84000,
+  "measurement_groups": 1680,
+  "requests_per_group": 50,
+  "all_requests_unique": true,
+  "max_timing_sum_error": 1.071365218763276e-14
+}

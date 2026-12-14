@@ -1,0 +1,252 @@
+dataset,seed,method,prep,n_anchors,n_train,request_type,request,update_seconds,retrain_trigger,anchors_changed,path,timing_source,epsilon_by_view,requested_width,nominal_widths_by_view,widths_by_view,width_reductions,minimum_leaf_sizes,leaf_sizes_by_view,leaf_caps,root_padding
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,0,0.0081221999134868,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,1,0.00701649999246,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,2,0.0069559998810291,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,3,0.0070502001326531,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,4,0.0071250998880714,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,5,0.007117300061509,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,6,0.0072031999006867,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,7,0.0069030001759529,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,8,0.0067888000048696,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,9,0.0067182001657783,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,10,0.006715300027281,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,11,0.3679462000727653,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,12,0.0086586000397801,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,13,0.0077810999937355,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,14,0.0076398998498916,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,15,0.0071969998534768,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,16,0.0074260998517274,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,17,0.007735300110653,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,18,0.0077319999691098,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,19,0.0076435999944806,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,20,0.0076369999442249,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,21,0.3659862999338656,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,22,0.0087000001221895,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,23,0.0080069000832736,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,24,0.0070374999195337,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,25,0.0069676998537033,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,26,0.0074282998684793,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,27,0.0077911999542266,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,28,0.007806799840182,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,29,0.3703804002143442,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,30,0.4015077999792993,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,31,0.0076332001481205,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,32,0.3571905998978764,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,33,0.0093297997955232,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,34,0.0080675000790506,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,35,0.0056798998266458,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,36,0.0055863000452518,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,37,0.3446814999915659,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,38,0.0080458999145776,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,39,0.0073331000749021,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,40,0.0072446998674422,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,41,0.0072904999833554,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,42,0.3519657999277115,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,43,0.0078495999332517,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,44,0.0078624000307172,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,45,0.007784100016579,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,46,0.0076462998986244,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,47,0.4003284000791609,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,48,0.0068705000448971,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,single,49,0.0066978000104427,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,batch_5pct,0,0.3309985999949276,True,True,rebuild_reservoir_hit,v7 A identical requests/call protocol,,,,,,,,,
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,1,0.0076061999425292015,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,2,0.00751360016874969,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,3,0.0055864001624286175,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,4,0.005528799956664443,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,5,0.34077879996038973,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,6,0.008210700005292892,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,7,0.0077015000861138105,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,8,0.005874200025573373,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,9,0.0055102999322116375,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,10,0.005451499950140715,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,11,0.009811099851503968,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,12,0.36125379987061024,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,13,0.33018300007097423,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,14,0.009770399890840054,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,15,0.00921089993789792,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,16,0.012259799987077713,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,17,0.007874600123614073,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,18,0.007158900145441294,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,19,0.00671709980815649,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,20,0.3419864000752568,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,21,0.0073865000158548355,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,22,0.35504939989186823,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,23,0.0075777999591082335,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,24,0.007331199944019318,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,25,0.006956700002774596,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,26,0.006195200141519308,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,27,0.00810880004428327,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,28,0.0067755000200122595,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,29,0.006814199965447187,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,30,0.007008199812844396,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,31,0.007510799914598465,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,32,0.008416699944064021,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,33,0.3419774000067264,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,34,0.007043600082397461,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,35,0.006956700002774596,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,36,0.34866500017233193,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,37,0.007390399929136038,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,38,0.008149199886247516,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,39,0.0074130999855697155,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,40,0.006651599891483784,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,41,0.007251800037920475,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,42,0.007337199989706278,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,43,0.0074142999947071075,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,44,0.0060431999154388905,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,45,0.0057649000082165,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,46,0.006732800044119358,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,47,0.35833550011739135,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,48,0.006952299969270825,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,49,0.34382489998824894,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,50,0.008505599806085229,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,51,0.007617200026288629,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,52,0.007516699843108654,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,53,0.007137600099667907,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,54,0.0069639000575989485,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,55,0.007107400102540851,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,56,0.007008600048720837,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,57,0.007014699978753924,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,58,0.36320340004749596,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,59,0.008099399972707033,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,60,0.008253900101408362,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,61,0.007359000155702233,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,62,0.3425002000294626,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,63,0.00796670001000166,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,64,0.00806180015206337,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,65,0.0074980000499635935,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,66,0.00795579981058836,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,67,0.007227600086480379,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,68,0.006924800109118223,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,69,0.006906500086188316,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,70,0.007020399905741215,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,71,0.3695867001079023,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,72,0.008050200063735247,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,73,0.3337075999006629,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,74,0.006964100059121847,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,75,0.006460699951276183,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,76,0.007195800077170134,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,77,0.007121700095012784,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,78,0.3686736999079585,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,79,0.0072345000226050615,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,80,0.3455930999480188,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,81,0.007834600051864982,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,82,0.006979599827900529,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,83,0.006942400010302663,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,84,0.007128400029614568,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,85,0.0072345000226050615,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,86,0.007173100020736456,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,87,0.007010399829596281,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,88,0.006961500039324164,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,89,0.3482653999235481,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,90,0.007624899968504906,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,91,0.007939199917018414,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,92,0.0073732000309973955,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,93,0.007553700124844909,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,94,0.34816160006448627,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,95,0.008099599974229932,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,96,0.00803030002862215,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,97,0.0074395001865923405,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,98,0.34939890005625784,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,99,0.007055700058117509,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,100,0.006996500073000789,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,101,0.0077164999675005674,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,102,0.00694440002553165,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,103,0.35708829993382096,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,104,0.006934700068086386,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,105,0.006796599831432104,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,106,0.0067416001111269,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,107,0.3439087001606822,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,108,0.0070223999209702015,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,109,0.006958400132134557,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,110,0.007116000168025494,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,111,0.007718499982729554,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,112,0.006899700034409761,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,113,0.35022119991481304,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,114,0.006950899958610535,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,115,0.007187200011685491,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,116,0.00755320000462234,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,117,0.007287700194865465,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,118,0.00737529993057251,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,119,0.007365999976173043,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,120,0.3468808999750763,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,121,0.008873299928382039,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,122,0.008107699919492006,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,123,0.008639500010758638,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,124,0.008576099993661046,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,125,0.00796639989130199,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,126,0.008393700001761317,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,127,0.008188699837774038,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,128,0.31217389996163547,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,129,0.008156100055202842,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,130,0.007561399834230542,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,131,0.00848080008290708,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,132,0.008054499980062246,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,133,0.3508431001100689,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,134,0.0071934000588953495,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,135,0.33359319996088743,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,136,0.007904900005087256,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,137,0.007594100199639797,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,138,0.35932589997537434,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,139,0.008497100090608,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,140,0.007774200057610869,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,141,0.007394499843940139,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,142,0.006850800011307001,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,143,0.3430099000688642,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,144,0.0070223999209702015,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,145,0.007073000073432922,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,146,0.0068900000769644976,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,147,0.00692250020802021,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,148,0.007047499995678663,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,149,0.007190600037574768,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,150,0.3451164998114109,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,151,0.01666059996932745,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,152,0.00786300003528595,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,153,0.007498400053009391,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,154,0.007588500156998634,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,155,0.0077661999966949224,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,156,0.008269499987363815,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,157,0.008091799914836884,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,158,0.008684000000357628,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,159,0.3764562997967005,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,160,0.010392399970442057,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,161,0.007369499886408448,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,162,0.0087890001013875,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,163,0.3533735000528395,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,164,0.007685699965804815,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,165,0.008584599941968918,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,166,0.3553581000305712,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,167,0.007783500012010336,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,168,0.35261619999073446,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,169,0.00990429986268282,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,170,0.37251159991137683,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,171,0.008821700001135468,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,172,0.36059030005708337,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,173,0.009058400057256222,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,174,0.008925799978896976,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,175,0.009157999884337187,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,176,0.3773167000617832,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,177,0.008939000079408288,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,178,0.00890869996510446,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,179,0.007466600043699145,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,180,0.008892500074580312,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,181,0.008958999998867512,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,182,0.008105499902740121,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,183,0.007747499970719218,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,184,0.007862700149416924,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,185,0.008429300040006638,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,186,0.008282599970698357,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,187,0.008404500083997846,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,188,0.008603099966421723,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,189,0.008400799939408898,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,190,0.339988199993968,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,191,0.008362799882888794,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,192,0.008212599903345108,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,193,0.00786900008097291,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,194,0.35313250008039176,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,195,0.007783199893310666,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,196,0.008526999969035387,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,197,0.009833599906414747,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,198,0.008105400018393993,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,199,0.007744800066575408,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+MNIST-10k,4,RESERVOIR-DI,DI,200,6000,stream,200,0.35583160002715886,True,True,rebuild_reservoir_hit,v7 B measured,,,,,0.0,,,0.0,0.0

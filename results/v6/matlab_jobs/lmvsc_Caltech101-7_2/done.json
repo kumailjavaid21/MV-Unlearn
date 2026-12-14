@@ -1,0 +1,7 @@
+{
+  "dataset": "Caltech101-7",
+  "seed": 2,
+  "kind": "lmvsc",
+  "status": "complete",
+  "seconds": 30.305302700027823
+}

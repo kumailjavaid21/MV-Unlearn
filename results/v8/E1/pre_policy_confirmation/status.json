@@ -1,0 +1,8 @@
+{
+  "status": "pending_probe_policy",
+  "seconds": 3137.99507970002,
+  "component_comparisons": 29680,
+  "mismatches": 0,
+  "pending_short_cohorts": 315,
+  "short_deleted_probes": false
+}

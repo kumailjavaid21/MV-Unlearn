@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,multiple,n_anchors,requested_m,n_train,m_cap_reason,acc,nmi,ari,method,update_mean_seconds,update_median_seconds,anchor_hit_fraction,expected_anchor_hit_fraction,n_requests,elapsed_seconds,source
+MNIST-10k,4,RANDOM,DI,40,400,400,6000,requested,0.7353333333333333,0.7317971017874574,0.6440365245690861,R-DELETE,0.025097602014429867,0.023707350017502904,0.04,0.06666666666666667,50,1.5303555999416858,"v6 build, scope=target"

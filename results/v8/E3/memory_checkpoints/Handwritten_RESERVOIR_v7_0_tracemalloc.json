@@ -1,0 +1,9 @@
+{
+  "dataset": "Handwritten",
+  "method": "RESERVOIR",
+  "implementation": "v7",
+  "seed": 0,
+  "mode": "tracemalloc",
+  "tracemalloc_peak_bytes": 50021033,
+  "elapsed_seconds": 133.03254549999838
+}

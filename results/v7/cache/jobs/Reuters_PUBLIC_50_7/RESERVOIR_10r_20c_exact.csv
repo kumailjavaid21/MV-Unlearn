@@ -1,0 +1,6 @@
+dataset,seed,prep,r_multiple,study,request_type,n_deleted,path,max_abs_diff,labels_identical,passed
+Reuters,7,PUBLIC,10,deterministic,reservoir_miss,1,incremental,0.0,True,True
+Reuters,7,PUBLIC,10,deterministic,reservoir_hit,1,rebuild_reservoir_hit,0.0,True,True
+Reuters,7,PUBLIC,10,deterministic,batch_5pct,563,rebuild_reservoir_hit,0.0,True,True
+Reuters,7,PUBLIC,10,deterministic,batch_10pct,1125,rebuild_reservoir_hit,0.0,True,True
+Reuters,7,PUBLIC,10,deterministic,three_request_sequence,3,incremental,0.0,True,True

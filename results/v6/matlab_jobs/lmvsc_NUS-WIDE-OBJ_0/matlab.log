@@ -1,0 +1,8 @@
+Publication-ready MATLAB defaults loaded.
+{gcp requires Parallel Computing Toolbox.
+
+Error in run_v6_official (line 6)
+if isempty(gcp('nocreate'))
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

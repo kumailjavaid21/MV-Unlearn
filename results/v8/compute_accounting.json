@@ -1,0 +1,40 @@
+[
+  {
+    "phase": "E1",
+    "elapsed_seconds": 4743.580311900034,
+    "outcome": "pass"
+  },
+  {
+    "phase": "E2",
+    "elapsed_seconds": 23961.484999999986,
+    "outcome": "completed"
+  },
+  {
+    "phase": "E3",
+    "elapsed_seconds": 23283.048168,
+    "outcome": "interrupted",
+    "total_compute_limit_seconds": 86400,
+    "start_evidence": "Observed E3 process creation timestamp",
+    "end_evidence": "Recorded interrupted E3 child exit timestamp",
+    "started": "2026-12-11T20:01:04+08:00",
+    "ended": "2026-12-12T02:29:07.048168+08:00"
+  },
+  {
+    "phase": "E3",
+    "elapsed_seconds": 16639.078,
+    "outcome": "completed",
+    "total_compute_limit_seconds": 86400
+  },
+  {
+    "phase": "E4",
+    "elapsed_seconds": 17655.281000000003,
+    "outcome": "budget_reached",
+    "total_compute_limit_seconds": 86400
+  },
+  {
+    "phase": "F",
+    "elapsed_seconds": 24.485000000000582,
+    "outcome": "error: AssertionError",
+    "total_compute_limit_seconds": 86400
+  }
+]

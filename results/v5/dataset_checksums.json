@@ -1,0 +1,96 @@
+[
+  {
+    "dataset": "Caltech101-7",
+    "n_samples": 1474,
+    "dims": [
+      48,
+      40,
+      254,
+      1984,
+      512,
+      928
+    ],
+    "sha256": "47ad154415474857dcc9ab9a03b507705cd96f821c5c889e7fa576e505cea78e"
+  },
+  {
+    "dataset": "Handwritten",
+    "n_samples": 2000,
+    "dims": [
+      216,
+      76,
+      64,
+      6,
+      240,
+      47
+    ],
+    "sha256": "6092a69891afa22785bffd5a4348f52d49a764aa5d40751ec2c4dc0f6ed48a44"
+  },
+  {
+    "dataset": "OutdoorScene",
+    "n_samples": 2688,
+    "dims": [
+      512,
+      432,
+      256,
+      48
+    ],
+    "sha256": "dbe0406747008da96b88e9c3bfda166369acd883c92d93704ac1c458ab3b0498"
+  },
+  {
+    "dataset": "NUS-WIDE",
+    "n_samples": 2400,
+    "dims": [
+      64,
+      144,
+      73,
+      128,
+      225
+    ],
+    "sha256": "f1171f38374ea3645975de25ebc4b71f077a4365270906d6aadfc76118b7cf84"
+  },
+  {
+    "dataset": "MNIST-10k",
+    "n_samples": 10000,
+    "dims": [
+      30,
+      9,
+      30
+    ],
+    "sha256": "57b9fc39779df618a62ad0d0000c765630a9a655d97bc54ac91624e3108fa177"
+  },
+  {
+    "dataset": "ALOI",
+    "n_samples": 10800,
+    "dims": [
+      77,
+      13,
+      64,
+      125
+    ],
+    "sha256": "881eadc282966c16bb3b6b4cd795f851301fe78d5a8cda16d72e0808703ea105"
+  },
+  {
+    "dataset": "Reuters",
+    "n_samples": 18758,
+    "dims": [
+      21531,
+      24892,
+      34251,
+      15506,
+      11547
+    ],
+    "sha256": "2d162578af29b0506bcc23999cb37e2dfd04fe7fd2815ab4ceaa99f696c63aff"
+  },
+  {
+    "dataset": "NUS-WIDE-OBJ",
+    "n_samples": 30000,
+    "dims": [
+      65,
+      226,
+      145,
+      74,
+      129
+    ],
+    "sha256": "b26af5c76f42df42bc45a8b7f7f4387f73f7ce4a8349ead80427b05a3ee9ac88"
+  }
+]

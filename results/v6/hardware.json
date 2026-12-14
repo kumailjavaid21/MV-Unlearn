@@ -1,0 +1,36 @@
+{
+  "cpu": [
+    {
+      "Name": "AMD Ryzen 7 9700X 8-Core Processor             ",
+      "NumberOfCores": 8,
+      "NumberOfLogicalProcessors": 16,
+      "MaxClockSpeed": 3800
+    }
+  ],
+  "os": {
+    "caption": "Microsoft Windows 11 Pro",
+    "version": "10.0.26300",
+    "build": "26300"
+  },
+  "visible_ram_gib": 31.165,
+  "python_architecture": "64bit",
+  "numerical_libraries": [
+    {
+      "internal_api": "openblas",
+      "prefix": "libopenblas",
+      "version": "0.3.23.dev",
+      "num_threads": 1,
+      "architecture": "Cooperlake",
+      "threading_layer": "pthreads"
+    },
+    {
+      "internal_api": "openblas",
+      "prefix": "libscipy_openblas",
+      "version": "0.3.29.dev",
+      "num_threads": 1,
+      "architecture": "SkylakeX",
+      "threading_layer": "pthreads"
+    }
+  ],
+  "library_inspection": "Separate metadata process with the entrypoint thread limits, not live worker instrumentation."
+}

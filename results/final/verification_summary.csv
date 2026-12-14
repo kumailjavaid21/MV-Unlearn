@@ -1,0 +1,312 @@
+check,passed,total,criterion,source_file
+E1 released-state cases,420,420,All components bitwise equal in each group. 420 groups observed.,results/v8/E1/audit_cases.csv
+E1 released-state cases component comparisons,29680,29680,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | S0,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v0_v0,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v0_v1,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v0_v2,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v0_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v0_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v0_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v1_v0,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v1_v1,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v1_v2,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v1_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v1_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v1_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v2_v0,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v2_v1,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v2_v2,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v2_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v2_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v2_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v3_v0,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v3_v1,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v3_v2,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v3_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v3_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v3_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v4_v0,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v4_v1,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v4_v2,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v4_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v4_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v4_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v5_v0,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v5_v1,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v5_v2,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v5_v3,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v5_v4,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_high_v5_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v0_v0,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v0_v1,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v0_v2,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v0_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v0_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v0_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v1_v0,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v1_v1,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v1_v2,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v1_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v1_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v1_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v2_v0,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v2_v1,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v2_v2,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v2_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v2_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v2_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v3_v0,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v3_v1,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v3_v2,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v3_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v3_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v3_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v4_v0,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v4_v1,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v4_v2,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v4_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v4_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v4_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v5_v0,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v5_v1,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v5_v2,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v5_v3,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v5_v4,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | T_low_v5_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | anchor_coordinates_v0,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | anchor_coordinates_v1,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | anchor_coordinates_v2,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | anchor_coordinates_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | anchor_coordinates_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | anchor_coordinates_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | anchor_record_ids,140,140,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | degree,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | eigenvalues,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | eigenvectors_raw,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | fusion_weights,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | lira_anchor_features,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | lira_full_features,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | never_labels,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | permutation_v0,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | permutation_v1,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | permutation_v2,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | permutation_v3,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | permutation_v4,315,315,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | permutation_v5,105,105,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | released_constants,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | reservoir_membership,140,140,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | retained_train_labels,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | spectral_anchor_labels,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | spectral_kmeans_centres,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E1 released-state cases | top_c_embedding,420,420,"Value, dtype, shape and SHA-256 equality",results/v8/E1/audit_cases.csv
+E2a correction C1,1,1,Selected initial point recorded. Strict upstream xfail and corresponding adapter pass in recorded suite.,results/v8/E2/E2a_corrections.log
+E2a correction C2,1,1,Removed point updates normalised mean. Strict upstream xfail and corresponding adapter pass in recorded suite.,results/v8/E2/E2a_corrections.log
+E2a correction C3,1,1,Initial metadata remains immutable. Strict upstream xfail and corresponding adapter pass in recorded suite.,results/v8/E2/E2a_corrections.log
+E2a correction C4,1,1,Only live logical rows remain. Strict upstream xfail and corresponding adapter pass in recorded suite.,results/v8/E2/E2a_corrections.log
+E2a correction C5,1,1,First quantisation obeys initial loss bound. Strict upstream xfail and corresponding adapter pass in recorded suite.,results/v8/E2/E2a_corrections.log
+E2a correction C6,1,1,Leaf changes propagate to DC parent. Strict upstream xfail and corresponding adapter pass in recorded suite.,results/v8/E2/E2a_corrections.log
+E2a correction C7,1,1,Final valid index deletes correctly. Strict upstream xfail and corresponding adapter pass in recorded suite.,results/v8/E2/E2a_corrections.log
+E2a correction C8,1,1,Small leaves and zero mass handled. Strict upstream xfail and corresponding adapter pass in recorded suite.,results/v8/E2/E2a_corrections.log
+E2a correction C9,1,1,Removed row uses partition-defining centres. Strict upstream xfail and corresponding adapter pass in recorded suite.,results/v8/E2/E2a_corrections.log
+E2a nine corrections,9,9,Recorded suite contains 11 passing tests and nine strict expected upstream failures,results/v8/E2/E2a_corrections.log
+E2a A2 forward validation,2,2,Recorded Q and DC toy checks passed under matched initial choices,results/v8/E2/E2a_toy.csv
+E2a A2 Q,1,1,Maximum absolute centre difference 0,results/v8/E2/E2a_toy.csv
+E2a A2 DC,1,1,Maximum absolute centre difference 0,results/v8/E2/E2a_toy.csv
+E2a chi-square v7,1,1,"p > 0.01 with at least 100,000 draws. Recorded p = 0.23516255179.",results/v8/E2/E2a_sampling_validation.csv
+E2a removal invariance v7,500,500,Same two selected IDs after removing a nonwinner. 500 trials.,results/v8/E2/E2a_sampling_validation.csv
+E2a chi-square v8_fast,1,1,"p > 0.01 with at least 100,000 draws. Recorded p = 0.248748668854.",results/v8/E2/E2a_sampling_validation.csv
+E2a removal invariance v8_fast,500,500,Same two selected IDs after removing a nonwinner. 500 trials.,results/v8/E2/E2a_sampling_validation.csv
+E2b unique requests | Handwritten,20,20,Both S0 and labels equal across every tested variant. 20 distinct requests and 60 variant checks.,results/v8/E2/E2b_oracle.csv
+E2b variant checks | Handwritten,60,60,Bitwise equality of S0 and labels,results/v8/E2/E2b_oracle.csv
+E2b unique requests | MNIST-10k,20,20,Both S0 and labels equal across every tested variant. 20 distinct requests and 60 variant checks.,results/v8/E2/E2b_oracle.csv
+E2b variant checks | MNIST-10k,60,60,Bitwise equality of S0 and labels,results/v8/E2/E2b_oracle.csv
+E2b unique requests | NUS-WIDE-OBJ,20,20,Both S0 and labels equal across every tested variant. 20 distinct requests and 60 variant checks.,results/v8/E2/E2b_oracle.csv
+E2b variant checks | NUS-WIDE-OBJ,60,60,Bitwise equality of S0 and labels,results/v8/E2/E2b_oracle.csv
+E2b unique requests | Reuters,20,20,Both S0 and labels equal across every tested variant. 20 distinct requests and 60 variant checks.,results/v8/E2/E2b_oracle.csv
+E2b variant checks | Reuters,60,60,Bitwise equality of S0 and labels,results/v8/E2/E2b_oracle.csv
+E2b variant checks overall,240,240,Both S0 and labels are bitwise equal,results/v8/E2/E2b_oracle.csv
+E2b failure ledger,1,1,Zero failed rows expected. Recorded rows: 0.,results/v8/E2/E2b_oracle_failures.csv
+E3a equivalence cells,24,24,All components bitwise equal in each group. 24 groups observed.,results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells component comparisons,11872,11872,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | S0,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v0_v0,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v0_v1,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v0_v2,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v0_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v0_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v0_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v1_v0,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v1_v1,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v1_v2,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v1_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v1_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v1_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v2_v0,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v2_v1,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v2_v2,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v2_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v2_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v2_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v3_v0,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v3_v1,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v3_v2,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v3_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v3_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v3_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v4_v0,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v4_v1,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v4_v2,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v4_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v4_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v4_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v5_v0,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v5_v1,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v5_v2,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v5_v3,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v5_v4,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_high_v5_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v0_v0,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v0_v1,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v0_v2,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v0_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v0_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v0_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v1_v0,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v1_v1,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v1_v2,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v1_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v1_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v1_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v2_v0,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v2_v1,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v2_v2,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v2_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v2_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v2_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v3_v0,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v3_v1,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v3_v2,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v3_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v3_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v3_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v4_v0,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v4_v1,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v4_v2,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v4_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v4_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v4_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v5_v0,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v5_v1,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v5_v2,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v5_v3,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v5_v4,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | T_low_v5_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | anchor_coordinates_v0,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | anchor_coordinates_v1,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | anchor_coordinates_v2,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | anchor_coordinates_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | anchor_coordinates_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | anchor_coordinates_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | anchor_record_ids,56,56,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | degree,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | eigenvalues,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | eigenvectors_raw,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | fusion_weights,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | lira_anchor_features,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | lira_full_features,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | never_labels,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | permutation_v0,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | permutation_v1,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | permutation_v2,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | permutation_v3,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | permutation_v4,126,126,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | permutation_v5,42,42,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | released_constants,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | reservoir_membership,56,56,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | retained_train_labels,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | spectral_anchor_labels,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | spectral_kmeans_centres,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E3a equivalence cells | top_c_embedding,168,168,"Value, dtype, shape and SHA-256 equality",results/v8/E3/E3a_equivalence.csv
+E4 exactness cases,15,15,All components bitwise equal in each group. 15 groups observed.,results/v8/E4/exactness.csv
+E4 exactness cases component comparisons,1105,1105,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | S0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v0_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v0_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v0_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v0_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v0_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v1_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v1_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v1_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v1_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v1_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v2_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v2_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v2_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v2_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v2_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v3_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v3_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v3_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v3_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v3_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v4_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v4_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v4_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v4_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_high_v4_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v0_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v0_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v0_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v0_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v0_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v1_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v1_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v1_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v1_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v1_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v2_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v2_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v2_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v2_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v2_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v3_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v3_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v3_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v3_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v3_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v4_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v4_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v4_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v4_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | T_low_v4_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | anchor_coordinates_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | anchor_coordinates_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | anchor_coordinates_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | anchor_coordinates_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | anchor_coordinates_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | anchor_record_ids,5,5,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | degree,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | eigenvalues,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | eigenvectors_raw,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | fusion_weights,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | lira_anchor_features,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | lira_full_features,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | never_labels,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | permutation_v0,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | permutation_v1,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | permutation_v2,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | permutation_v3,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | permutation_v4,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | released_constants,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | reservoir_membership,5,5,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | retained_train_labels,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | spectral_anchor_labels,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | spectral_kmeans_centres,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+E4 exactness cases | top_c_embedding,15,15,"Value, dtype, shape and SHA-256 equality",results/v8/E4/exactness.csv
+Protected SHA-256 hashes,20351,20351,Original hashes and path set preserved. Added 0.,results/v8_1/protected_check.json
+Protected path set,1,1,No missing or added protected paths,results/v8_1/protected_check.json
+Completed v8 input and package hashes,338,338,SHA-256 agrees with the v8 final manifest,results/v8_1/completed_v8_hash_check.json
+Key-tie scan,11544666,11544666,All scanned keys are distinct. Recorded exact tie pairs: 0.,results/v8/key_diagnostics_final.json
+Raw-input recomputations,130,130,Five values for each of the original 26 table and figure CSVs agree to four significant figures,results/final/recomputed_values.csv

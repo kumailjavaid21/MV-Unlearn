@@ -1,0 +1,13 @@
+criterion,passed,observed,threshold,notes
+C1,False,108/112 calibration cells pass,"Every dataset/strategy/attack fresh AUC in [0.45,0.55]",Missing datasets or uncalibrated cells prevent a pass.
+C2,False,"3/7 datasets; ALOI:5.13x, BBCSport:1.91x, Caltech101-7:7.82x, Handwritten:2.88x, MNIST-10k:1.94x, NUS-WIDE:4.46x, OutdoorScene:7.26x",>=5x fresh TPR on >=4 of 7 datasets,Only calibrated FULL-attack cells count; both-zero TPR is not evidence of leakage.
+C3-PUBLIC,True,excess AUC=0.000000; TPR ratio=1.000000; eligible cells=62,excess AUC<=0.02 AND TPR<=1.5x own fresh,Pooled calibrated headline cells only.
+C3-DP-rho1,True,excess AUC=0.015867; TPR ratio=0.780277; eligible cells=62,excess AUC<=0.02 AND TPR<=1.5x own fresh,Pooled calibrated headline cells only.
+C3-Q-g0.1,False,excess AUC=-0.000432; TPR ratio=1.536507; eligible cells=52,excess AUC<=0.02 AND TPR<=1.5x own fresh,Pooled calibrated headline cells only.
+C3-Q-g0.3,False,excess AUC=0.006678; TPR ratio=1.817762; eligible cells=62,excess AUC<=0.02 AND TPR<=1.5x own fresh,Pooled calibrated headline cells only.
+C3,False,2/4 strategy/grid checks pass,All four C3 checks pass,
+C4-PUBLIC,True,"macro mean ACC loss=0.021619; ALOI:+0.0082, BBCSport:+0.0448, Caltech101-7:+0.0208, Handwritten:-0.0205, MNIST-10k:-0.0107, NUS-WIDE:+0.0126, OutdoorScene:+0.0960",Macro mean NONPRIVATE ACC minus PUBLIC <=0.03 across all 7 datasets,The brief does not specify PUBLIC pooling. C4 uses the macro mean and also reports the stricter per-dataset diagnostic separately. Utility alone is not privacy evidence.
+D-PUBLIC-per-dataset,False,5/7 datasets individually within 0.03,All 7 individually within 0.03,Diagnostic only; not an additional C4 gate.
+C4-DP-rho1,False,"2/7 datasets; ALOI:+0.5723, BBCSport:+0.0620, Caltech101-7:-0.1722, Handwritten:+0.3965, MNIST-10k:+0.0464, NUS-WIDE:+0.0989, OutdoorScene:+0.2207",<0.05 ACC loss on >=4 of 7 datasets,
+C4,False,PUBLIC=True; DP qualifying datasets=2/7,Both C4 utility checks pass,
+C5,False,"scaling per-strategy/n medians={""('DP', 4000)"": 4.8217, ""('DP', 6000)"": 9.5566, ""('PUBLIC', 4000)"": 4.9606, ""('PUBLIC', 6000)"": 9.3746}; stream median ratios=[('PUBLIC', 7.445303342877894), ('DP', 7.625595016073404)]",ROW >=10x at n=4000 and 6000; pooled median stream latency >=20x lower,PUBLIC and DP rho=1 both required. Timing evidence remains descriptive when attack calibration fails.

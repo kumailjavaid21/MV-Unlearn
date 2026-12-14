@@ -1,0 +1,8 @@
+dataset,seed,model,pipeline,strategy,prep,anchor_type,multiple,rho,g_scale,epsilon,T,alpha,dim,public_fraction,shift,study,status,n_anchors,m_cap_reason,chosen_m,n_train,n_never,n_shadows,relative_eigengap,selected
+NUS-WIDE-OBJ,1,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,0.001,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.028353759660600688,False
+NUS-WIDE-OBJ,1,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,0.01,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.006700791391113172,False
+NUS-WIDE-OBJ,1,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,0.1,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.010281017382059806,False
+NUS-WIDE-OBJ,1,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,1.0,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.028575788434286313,False
+NUS-WIDE-OBJ,1,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,10.0,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.044628487973007516,False
+NUS-WIDE-OBJ,1,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,100.0,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.039539129446001055,False
+NUS-WIDE-OBJ,1,LSC,LSC,RANDOM,DI,random,20,0.0,0.0,,0,1000.0,50,0.2,False,lsc_alpha,complete,620,requested,,18000,6000,8,0.0884118598214263,True

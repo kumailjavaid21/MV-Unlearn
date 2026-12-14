@@ -1,0 +1,2 @@
+dataset,seed,method,prep,n_anchors,n_train,acc,nmi,ari,epsilon_by_view,gamma,requested_width,widths_by_view,nominal_widths_by_view,width_reductions,minimum_leaf_sizes,leaf_sizes_by_view,leaf_caps,root_padding,fit_update_seconds,fit_label_seconds,converged,occupied_clusters
+Reuters,0,Q-default,PUBLIC,120,11254,0.32957170783721346,0.2164453432835907,0.03800514246055699,"[0.25, 0.25, 0.25, 0.25, 0.25]",0.2,,,,0,,,0,0,1.5728998000267893,0.02256920002400875,True,6

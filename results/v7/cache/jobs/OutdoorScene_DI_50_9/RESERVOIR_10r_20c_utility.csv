@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,r_multiple,n_anchors,r,n_train,acc,nmi,ari,fit_update_seconds,fit_label_seconds,converged,iterations,occupied_clusters,effective_clusters
+OutdoorScene,9,RESERVOIR,DI,10,160,1600,1612,0.5874689826302729,0.49658573810900397,0.4008951279923847,1.4043441999237984,0.0032971000764518976,True,39,8,8

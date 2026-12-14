@@ -1,0 +1,7 @@
+{
+  "raw_rows": 35775,
+  "comparison_groups": 675,
+  "requests_per_group": 53,
+  "constant_capacity_within_dataset": true,
+  "all_times_finite": true
+}

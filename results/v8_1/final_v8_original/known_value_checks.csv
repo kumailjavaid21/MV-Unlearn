@@ -1,0 +1,12 @@
+metric,observed,expected,decimals,passed
+G1_passed,952.0,952.0,0,True
+G1_total,952.0,952.0,0,True
+capacity_law_cell_count,45.0,45.0,0,True
+cost_model_cell_count,32.0,32.0,0,True
+pooled_excess_auc,-0.0012816278354171049,-0.00128,5,True
+single_speedup_min,10.781131073152073,10.8,1,True
+single_speedup_max,133.72754370253995,133.7,1,True
+batch_speedup_min,26.882218948010813,26.9,1,True
+batch_speedup_max,359.36816331363707,359.4,1,True
+cost_error_median_pct,44.56153218742198,1.7,1,False
+cost_error_max_pct,258.17215122734024,6.6,1,False

@@ -1,0 +1,252 @@
+dataset,seed,method,prep,n_anchors,n_train,request_type,request,update_seconds,retrain_trigger,anchors_changed,path,timing_source,epsilon_by_view,requested_width,nominal_widths_by_view,widths_by_view,width_reductions,minimum_leaf_sizes,leaf_sizes_by_view,leaf_caps,root_padding
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,0,0.0070629999972879,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,1,0.0058682998642325,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,2,0.0055900998413562,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,3,0.0044046000111848,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,4,0.0050309998914599,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,5,0.0040007999632507,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,6,0.0038622000720351,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,7,0.0040875000413507,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,8,0.0038946999702602,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,9,0.0038372001145035,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,10,0.0038144998252391,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,11,0.0040945999789983,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,12,0.0042091000359505,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,13,0.0039442998822778,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,14,0.0038458998315036,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,15,0.0040050998795777,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,16,0.0039017999079078,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,17,0.0039107000920921,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,18,0.0038593998178839,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,19,0.0041366000659763,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,20,0.0040440000593662,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,21,0.0039338998030871,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,22,0.0039067999459803,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,23,0.0041169000323861,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,24,0.0039878000970929,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,25,0.0039160000160336,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,26,0.0039230999536812,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,27,0.0041620000265538,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,28,0.0041390999685972,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,29,0.0043516000732779,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,30,0.006507100071758,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,31,0.0067823000717908,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,32,0.0064940000884234,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,33,0.0064343998674303,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,34,0.0063592998776584,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,35,0.0063946000300347,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,36,0.0064113000407814,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,37,0.0062979001086205,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,38,0.0064397000242024,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,39,0.0063755000010132,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,40,0.0064028999768197,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,41,0.0066692000254988,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,42,0.0066460999660193,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,43,0.0065534999594092,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,44,0.0064114001579582,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,45,0.0064054001122713,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,46,0.0063112000934779,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,47,0.006250699982047,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,48,0.0063225999474525,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,single,49,0.0062146000564098,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,batch_5pct,0,0.0099291999358683,False,False,incremental,v7 A identical requests/call protocol,,,,,,,,,
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,1,0.005874800030142069,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,2,0.006003399845212698,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,3,0.005499399965628982,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,4,0.004844699986279011,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,5,0.004537199856713414,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,6,0.005165299866348505,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,7,0.00539449998177588,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,8,0.005537099903449416,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,9,0.005560200195759535,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,10,0.005389200057834387,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,11,0.006105899810791016,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,12,0.00560929998755455,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,13,0.0060037001967430115,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,14,0.00548329995945096,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,15,0.00568510009907186,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,16,0.005724000046029687,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,17,0.005655099870637059,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,18,0.005541299935430288,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,19,0.005600099917501211,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,20,0.005507599795237184,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,21,0.005628699902445078,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,22,0.00555770006030798,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,23,0.005570800043642521,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,24,0.005546800093725324,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,25,0.005552599905058742,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,26,0.005583900026977062,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,27,0.005525799933820963,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,28,0.0054593998938798904,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,29,0.005501900101080537,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,30,0.005406399955973029,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,31,0.005509300157427788,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,32,0.00633969996124506,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,33,0.006685599917545915,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,34,0.0056467000395059586,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,35,0.0055559000466018915,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,36,0.005589299835264683,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,37,0.005498799961060286,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,38,0.006859499961137772,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,39,0.006583800073713064,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,40,0.006370699964463711,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,41,0.012870800215750933,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,42,0.006272000027820468,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,43,0.006086000008508563,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,44,0.0052288000006228685,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,45,0.0054877998773008585,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,46,0.007383099989965558,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,47,0.0070130000822246075,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,48,0.006988600129261613,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,49,0.005583900026977062,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,50,0.0054178000427782536,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,51,0.006743800127878785,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,52,0.006821800023317337,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,53,0.006766199832782149,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,54,0.006960800150409341,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,55,0.006919599836692214,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,56,0.004918700084090233,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,57,0.005519000114873052,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,58,0.005728299962356687,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,59,0.00540810008533299,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,60,0.005593100097030401,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,61,0.00548329995945096,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,62,0.005596200004220009,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,63,0.005491900024935603,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,64,0.005433599930256605,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,65,0.005451499950140715,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,66,0.005596500122919679,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,67,0.005427199881523848,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,68,0.005377700086683035,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,69,0.005491999909281731,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,70,0.005637400085106492,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,71,0.004698100034147501,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,72,0.006928200135007501,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,73,0.006108900066465139,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,74,0.006766199832782149,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,75,0.005727200070396066,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,76,0.007316500181332231,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,77,0.004910800140351057,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,78,0.005482200067490339,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,79,0.005868100095540285,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,80,0.0062506000977009535,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,81,0.007093500113114715,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,82,0.0071536998730152845,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,83,0.006947200046852231,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,84,0.008673599921166897,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,85,0.007019300013780594,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,86,0.0066021999809890985,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,87,0.0057038001250475645,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,88,0.0056177000515162945,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,89,0.006179500138387084,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,90,0.0062206999864429235,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,91,0.006066599860787392,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,92,0.006643499946221709,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,93,0.01084659993648529,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,94,0.006660599960014224,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,95,0.007047899998724461,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,96,0.0067402999848127365,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,97,0.006811799947172403,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,98,0.006837600143626332,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,99,0.012337499996647239,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,100,0.0064974999986588955,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,101,0.00617980002425611,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,102,0.005596200004220009,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,103,0.006096799857914448,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,104,0.005790899973362684,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,105,0.006001199828460813,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,106,0.006471900036558509,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,107,0.006297999992966652,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,108,0.005955500062555075,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,109,0.004804700147360563,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,110,0.004437999799847603,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,111,0.005300800083205104,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,112,0.005278100026771426,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,113,0.005082200048491359,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,114,0.00635899999178946,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,115,0.0063722999766469,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,116,0.006155099952593446,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,117,0.006411500042304397,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,118,0.006328599993139505,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,119,0.005509800044819713,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,120,0.005225100088864565,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,121,0.005242899991571903,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,122,0.005196899874135852,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,123,0.007084100041538477,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,124,0.006850099889561534,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,125,0.006725899875164032,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,126,0.006768800085410476,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,127,0.0068836999125778675,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,128,0.006845300085842609,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,129,0.006908699870109558,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,130,0.005332199856638908,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,131,0.005692000035196543,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,132,0.005840400001034141,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,133,0.005927399965003133,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,134,0.005470900097861886,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,135,0.005762600107118487,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,136,0.005761700216680765,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,137,0.0055299000814557076,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,138,0.005134100094437599,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,139,0.005254500079900026,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,140,0.006383300060406327,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,141,0.006274000043049455,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,142,0.006198599934577942,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,143,0.006930399918928742,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,144,0.0064576000440865755,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,145,0.00633240002207458,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,146,0.006113899871706963,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,147,0.005727200070396066,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,148,0.00581840006634593,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,149,0.005710999947041273,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,150,0.0058991999831050634,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,151,0.005706800147891045,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,152,0.006495100213214755,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,153,0.005318500101566315,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,154,0.0052674999460577965,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,155,0.005254099844023585,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,156,0.005652799969539046,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,157,0.006494499975815415,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,158,0.0064125999342650175,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,159,0.006875899853184819,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,160,0.006817500106990337,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,161,0.006763000041246414,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,162,0.006663699867203832,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,163,0.006966200191527605,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,164,0.007204900030046701,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,165,0.0069998998660594225,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,166,0.007030099863186479,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,167,0.007023100042715669,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,168,0.005061800125986338,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,169,0.005060900002717972,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,170,0.005505899898707867,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,171,0.005337700014933944,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,172,0.005554999923333526,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,173,0.005710199940949678,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,174,0.005590399960055947,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,175,0.0057483999989926815,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,176,0.005523799918591976,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,177,0.006350400159135461,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,178,0.006382699823006988,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,179,0.007200699998065829,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,180,0.006953499978408217,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,181,0.006324999965727329,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,182,0.005673599895089865,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,183,0.005454499972984195,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,184,0.005499399965628982,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,185,0.0054194999393075705,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,186,0.005490300012752414,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,187,0.005483899964019656,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,188,0.005503900116309524,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,189,0.005446600029245019,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,190,0.004679299890995026,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,191,0.005006300052627921,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,192,0.004931900184601545,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,193,0.005512499948963523,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,194,0.005674500018358231,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,195,0.005363600095734,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,196,0.005485200090333819,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,197,0.005347000202164054,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,198,0.005435699829831719,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,199,0.005422100191935897,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0
+Reuters,1,PUBLIC,PUBLIC,120,11254,stream,200,0.00572660006582737,False,False,incremental,v7 B measured,,,,,0.0,,,0.0,0.0

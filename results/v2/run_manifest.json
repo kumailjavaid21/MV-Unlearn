@@ -1,0 +1,52 @@
+{
+  "status": "Complete: pilot, scaling, and MATLAB RCAGL comparison",
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "command": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe experiments/run_pilot_v2.py --workers 4",
+  "workers": 4,
+  "started_utc": "2026-12-03T15:55:01.028110+00:00",
+  "datasets": [
+    "Handwritten",
+    "BBCSport",
+    "Caltech101-7",
+    "OutdoorScene"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_shadows": 16,
+  "wall_seconds": 916.2651837999001,
+  "skipped": [
+    "Scene15.mat absent."
+  ],
+  "phases": {
+    "pilot_seconds": 649.8344616999384,
+    "scaling_seconds": 39.098745699971914,
+    "stage_b_seconds": 222.38430240005255
+  },
+  "health_wall_seconds": 44.173739900114015,
+  "checksums": {
+    "Handwritten.mat": "6092a69891afa22785bffd5a4348f52d49a764aa5d40751ec2c4dc0f6ed48a44",
+    "BBCSport.mat": "98dbf2c405c132cc7e6558fd5da904626e7069915c510392e71baeaf4925d708",
+    "Caltech101-7.mat": "47ad154415474857dcc9ab9a03b507705cd96f821c5c889e7fa576e505cea78e",
+    "OutdoorScene.mat": "dbe0406747008da96b88e9c3bfda166369acd883c92d93704ac1c458ab3b0498"
+  },
+  "runtime_forecast_seconds": 916.5838812395001,
+  "shadow_decision": "16 shadows; conservative 4-worker runtime forecast 916.6s, compared with 3\u00d7v1=1745.4s.",
+  "rcagl_commit": "1a1fa1c866e901ee13f8906cb74fb7c8567fd3c5",
+  "v1_preserved": true,
+  "validation": "46 pytest tests passed; 2980 pilot rows, 120 scaling rows, 240 RCAGL trials and 20 selected baselines audited; all 54 pre-existing v1 file hashes unchanged",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "h5py": "3.15.1",
+    "pytest": "9.1.1"
+  },
+  "prior_preflight_job_seconds": 10.650457199895754
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "YouTubeFace_sel_fea",
+  "method": "RANDOM",
+  "implementation": "v7",
+  "seed": 0,
+  "mode": "rss",
+  "rss_after_fit": 2033987584,
+  "logical_array_bytes_after_fit": 232652124,
+  "rss_after_50": 2034135040,
+  "logical_array_bytes_after_50": 232652124,
+  "peak_rss_bytes": 4154068992,
+  "elapsed_seconds": 19.910230599998613
+}

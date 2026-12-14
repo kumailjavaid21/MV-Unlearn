@@ -1,0 +1,11 @@
+{
+  "pilot_rows": 22050,
+  "health_cells": 585,
+  "selected_rows": 7350,
+  "exactness_audits": 954,
+  "all_audits_passed": true,
+  "maximum_matrix_error": 0.0,
+  "score_files": 2130,
+  "all_never_random_cells": 1650,
+  "seconds": 30.60273370007053
+}

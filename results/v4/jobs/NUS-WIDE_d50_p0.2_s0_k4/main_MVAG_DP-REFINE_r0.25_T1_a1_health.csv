@@ -1,0 +1,2 @@
+dataset,seed,model,strategy,rho,g_scale,n_anchors,epsilon,chosen_m,n_train,n_never,n_shadows,pipeline,dim,public_fraction,shift,T,alpha,m_cap_reason,study,status,acc,nmi,ari,occupied_clusters,effective_clusters,max_membership,converged,iterations,final_objective,seconds
+NUS-WIDE,4,MVAG,DP-REFINE,0.25,0.0,60,3.643070212207556,,1440,480,16,MVAG,50,0.2,False,1,1.0,5c,main,complete,0.16597222222222222,0.09491833417385631,0.022278160731053077,11,6,0.4460413980902889,True,24,70.22698679067204,0.03682649997062981

@@ -1,0 +1,554 @@
+[
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\alpha_target_LSC_RANDOM_DI_20c_k5_a0.csv",
+    "sha256": "58d83984b1d8e8bc4d3c602909fe293c4b32ec783ee580a6b249a275346f7432"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\case_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.05.csv",
+    "sha256": "38febf43133f58b83af8ec5f8fd7e28556e4271e776d6276557c6f918b910cf6"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\case_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.1.csv",
+    "sha256": "eb52ffab3b9715476f39d3eaefeff2c747b1ed7cfba780b0f5a7475cfc571b43"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\exact_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.05.csv",
+    "sha256": "e70c64eca8f629922355cc375f30d9ba9c45f2bf7bbc6e8e3010b06bb60ec027"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\exact_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.1.csv",
+    "sha256": "770c1bd7134631f3da45be29ba5ff48a28bf5acc06ea6f65f0f72429d847edad"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\lsc_LSC_RANDOM_DI_20c_k5_a0_exact.csv",
+    "sha256": "8a6a9bce373f55867409de7e8e82630282e44d94720b6f1da58e641fd55c868b"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\lsc_LSC_RANDOM_DI_20c_k5_a0_health.csv",
+    "sha256": "22aaf7f1b65a8b68d38b18c9ad5e399ac70de9db8be2d8c478da75a241d384d8"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\lsc_LSC_RANDOM_DI_20c_k5_a0_pilot.csv",
+    "sha256": "aceb4ee4f0ba19d9c44de6dde070cd5bbb251f001c2625c0f9e0ca039e705be4"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\oracle_lsc_LSC_RANDOM_DI_20c_k5_a0.csv",
+    "sha256": "c8b2688c07fdf1663a9ce6b5a7d8a0cfcae76679a50360ecbf3cc49250f7822f"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\scores_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.05.npz",
+    "sha256": "3c31c14d91b2ae923fe2ce74f2e8f7db38bf4b3b793b081e363b3dd4fda2c0d3"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\scores_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.1.npz",
+    "sha256": "b201e085dadb2ac9254a06dda4f3158d5c6547489d7c2a36aae391f1402f39d2"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\shadows_LSC_RANDOM_DI_20c_k5_a0.npz",
+    "sha256": "8f4ee01a4959220ec4031c7d88768e48607a12c33653c2c976b5395fb6630d4b"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_0\\target_LSC_RANDOM_DI_20c_k5_a0.pkl",
+    "sha256": "82ba51efe42c4a03e37d1db7115c033d4ad8500ed6046d932926baff91778b8a"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\alpha_target_LSC_RANDOM_DI_20c_k5_a0.csv",
+    "sha256": "9ce49f95b255314240b2a9124069a48b672610406fbeb3b2d52156186a70ac06"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\case_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.05.csv",
+    "sha256": "71793274956dec766175d0edf263016a6bbbb37f194a7651bb671116693f39c5"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\case_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.1.csv",
+    "sha256": "a7e5eab13f9cc96f3a16b070da67af3025541200b386273f52d96db43a6ccbb0"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\exact_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.05.csv",
+    "sha256": "64439ff9ed8bb3fa665868f2f29101efefe183c191ab0960c5297e38dacbce16"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\exact_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.1.csv",
+    "sha256": "c82a24ac910e0a6227107ebbcabaa658eacaeebdf6c8d251d8fddd7e2a750674"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\lsc_LSC_RANDOM_DI_20c_k5_a0_exact.csv",
+    "sha256": "f5c2081c2ceeb8f5ada816387e246edb069a037ceb5dc223ff5040cb7f97ef78"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\lsc_LSC_RANDOM_DI_20c_k5_a0_health.csv",
+    "sha256": "4c4e4edb95291cf2b341ecd3ffa87ea047a45f59b4b93d5a6b6ef40a72b793d9"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\lsc_LSC_RANDOM_DI_20c_k5_a0_pilot.csv",
+    "sha256": "dda8887d3560f7e50d8be87a9592a221c14af6a73808abfa3060a3b886ae745a"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\oracle_lsc_LSC_RANDOM_DI_20c_k5_a0.csv",
+    "sha256": "12088c38e241afc340ec29ae77ddff48d88a875819afde7dd505021609b5b31f"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\scores_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.05.npz",
+    "sha256": "a60ea63a518f9f031da45cc88b835d54108a16cbff19d6f481a6b1e0eec7f0c1"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\scores_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.1.npz",
+    "sha256": "6443d0a428588acf4e4c9d7e933bf9a8239af4e40b87f2b3f4c6f5a457a2e456"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\shadows_LSC_RANDOM_DI_20c_k5_a0.npz",
+    "sha256": "746823ec24aa8add047c43c834be0aebce0d1f86f8360891bd48c42ebc264cff"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_1\\target_LSC_RANDOM_DI_20c_k5_a0.pkl",
+    "sha256": "7938e08299b2b93842fc07109c56a4fe2dd3da63a5ab6a3b456afa0c06d11818"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\alpha_target_LSC_RANDOM_DI_20c_k5_a0.csv",
+    "sha256": "34ab7e989b9b1067ae2e59270078b5208fa5d40e7cb2882cb7ce19f8e7c6652a"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\case_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.05.csv",
+    "sha256": "03e710839db9eb5e320ea8c3972a257b4b75cce81096a8462f93393ff91a15fc"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\case_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.1.csv",
+    "sha256": "7790567b5a8f296f1d6bb8c948fbba96e718d23a72f97fb062d7721c2ac33637"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\exact_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.05.csv",
+    "sha256": "f590e137346541e60c35e6e88a6d3aaae88168baa5602118df2c13a23dda7742"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\exact_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.1.csv",
+    "sha256": "ffa66f22d319083882a9ad76525990f03ddd7e3aa7892b55b30d3773c95dc406"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\lsc_LSC_RANDOM_DI_20c_k5_a0_exact.csv",
+    "sha256": "cdf332d0aa91eae0b029f3d4132fd5f8660a8db43f63cd404347807f60665836"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\lsc_LSC_RANDOM_DI_20c_k5_a0_health.csv",
+    "sha256": "e53c373ddf10c445dee925287bbcd358ded0fc3a2e712bd56d7986509fa89c0f"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\lsc_LSC_RANDOM_DI_20c_k5_a0_pilot.csv",
+    "sha256": "68c807a4045ff254a3bf4d3fbb384b9df796fdd0e9137da6a7f32fec0872536f"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\oracle_lsc_LSC_RANDOM_DI_20c_k5_a0.csv",
+    "sha256": "395dc1936e9fbf17b37b310af373d649de44def9069f4b977f07219c9a09354c"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\scores_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.05.npz",
+    "sha256": "47f31cb0746cfa99688bb5547d84404088efd50f762da72826f39b0c859c38da"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\scores_lsc_LSC_RANDOM_DI_20c_k5_a0_random_0.1.npz",
+    "sha256": "bb223b8e77ea382260f8e9f04d8baab1894e423e473ad2623a7819bfae2de473"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\shadows_LSC_RANDOM_DI_20c_k5_a0.npz",
+    "sha256": "37985b9bdf2f74ebd5e0913d274c189165efd2c956ffcaad6f5fa99e2aeb5a1c"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_2\\target_LSC_RANDOM_DI_20c_k5_a0.pkl",
+    "sha256": "24a985a626ebfbd5a6b7105b98c3de26562466aa01641ea6feb0a49ffc38488a"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_3\\alpha_target_LSC_RANDOM_DI_20c_k5_a0.csv",
+    "sha256": "ad235e63e4f64bc76832d966494ec56c4f0fa438d257589c8050b78159850b0d"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_3\\lsc_LSC_RANDOM_DI_20c_k5_a0_health.csv",
+    "sha256": "9ae209bb0adef24bead323f00bfc3ffc33d95a5a5a5a0c2d8c52dab08e689fa5"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_3\\oracle_lsc_LSC_RANDOM_DI_20c_k5_a0.csv",
+    "sha256": "9b4c24471bf04499644c02cd3877032aa47fcae16e3ede11911847406f8fdf5e"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_3\\shadows_LSC_RANDOM_DI_20c_k5_a0.npz",
+    "sha256": "ecf3a358d433d286bd179f1bad18fc75efb815649f618db24f40dc53fc672cd9"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_DI_50_3\\target_LSC_RANDOM_DI_20c_k5_a0.pkl",
+    "sha256": "7b9730cc707e974948edc36d44e72a77bf946c6b0cc30ae9ac26b745cc30cdf0"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\alpha_target_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.csv",
+    "sha256": "df797393955bafe985eefb8bc933ab727af903b2a0a472483a24390128eb7624"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\alpha_target_LSC_PUBLIC_PUBLIC_20c_k5_a0.csv",
+    "sha256": "5f9a7b7f2b60b5711392247750eb2594af8ad8080daa279f78e06e38eee0e388"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\case_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "5df6598f4e0f7ea4fcff83ea714f458879586792ae00d0d01abec690bc1360fe"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\case_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "fc182fa3d5901365a964b2a4599a2726e7e64313c21a8d1b8bc251afe0bf0c4a"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\case_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "5420b12302691ee394e3f49f5884431f030da98162b247c53bc2de5f48db7152"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\case_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "48a92fc80a6b75a0d45cb860dbcdc09ac60c1a30e5a0257a7da60be32bd731a4"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\exact_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "418f6c89cda3b5414d4de6a710bf1c62dcf26f6328fb617a25cd248733343459"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\exact_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "e1c3cb3862293b0d1e38e00f9c4e1da6d178291fef9a99cdc1592308d675e820"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\exact_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "aaef832c18ab756d42029e6c92877a28996276af525b23115697ecfeec24dfa3"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\exact_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "811f25a00cf0c9332312413392ade4f44fc77366f7f3cbd7689e1522c72fc021"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_exact.csv",
+    "sha256": "410955a8e0e6214f8b830432af67dab6945ca8725bb81753aa2287e807a25dab"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_health.csv",
+    "sha256": "95a3ff3d482b5c92a2b195890090f6c8a59a1778e5166677b197459e9919c91e"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_pilot.csv",
+    "sha256": "affdcdbc0f564a343d6a9d80ee120b057a7e7ce5bc4d69bcd0822ee156b59e4e"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_exact.csv",
+    "sha256": "2c295be215f3a9770bf86072c935f4c6853f8594d575258b18f4ae6aae8521c2"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_health.csv",
+    "sha256": "139633fb9ea064bf363a5dd6588243feb6c116db5fb95e837627d581c8ca69e4"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_pilot.csv",
+    "sha256": "3789b5cb209a080c38c69aadd5039c3462150e19659b7b5c2aa703f9c780024d"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\oracle_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.csv",
+    "sha256": "543225e05d6108a534398cea6e2f7e1fba32abb9ffd31f580c866b35d8cd2adb"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\oracle_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0.csv",
+    "sha256": "a01713b15aaccaf5b769db42b42824873ce4a9fc96ba2f79126abd952c8a6442"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\scores_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.npz",
+    "sha256": "1e54ac1f1863e3fde506fc7fb685519335a655e07dd62a9bb0160ba2c886660e"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\scores_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.1.npz",
+    "sha256": "180708252381320dba355575ae5f068dbfd05431a5c9355b2d8c56c263e3bd0b"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\scores_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.05.npz",
+    "sha256": "c636428c74f62394daf6173a557aca1d1b8fef8cc52e4152126a45a8a8345993"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\scores_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.1.npz",
+    "sha256": "bf7307beae3efdc0136cc7a4017e27986c73918a2245f3bf5f1abc2a075f8672"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\shadows_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.npz",
+    "sha256": "3b03849cd50ac90f49d2854a1c5329f77201141853120a72ec370be863c5bbe0"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\shadows_LSC_PUBLIC_PUBLIC_20c_k5_a0.npz",
+    "sha256": "50f076dd50daf218244e6ce69d84d60c3982ee8df67d81a50c2aebd57ae571e0"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\target_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.pkl",
+    "sha256": "f416296e8f90c99e13d392a6e8d4de6e35406f2c1924390ab02f340985083a8f"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_0\\target_LSC_PUBLIC_PUBLIC_20c_k5_a0.pkl",
+    "sha256": "a531fadb2bb6de898aa8996757636cc92b058fa9742eed7ebbeb851d49a525f2"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\alpha_target_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.csv",
+    "sha256": "80091578de56fd3bf42824e4897162454235472aa2bada09f201453475b8645a"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\alpha_target_LSC_PUBLIC_PUBLIC_20c_k5_a0.csv",
+    "sha256": "9b502eaa4f556dde4d082ed68ffb8d36be929b6eac3459e00ca042f8db564e70"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\case_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "cba700760c2dc828f30d68129b105b9e2a27285ad36ab364adb52e9d720e183c"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\case_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "5baf25463f8842d5df75bd2268c90a7874dca227aa8cbdfbdb75adfa6db41d95"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\case_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "298891fb43f5851eefc0fdc92355d0f972ddce6fdfa8fa9676ea2a6e1990f61b"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\case_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "7645185dbf309072a9cce9a953cb810ea600fdb1737623492f987166d51eb2bd"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\exact_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "7fc8b4535b6670ee6c3c50ef68a047c7179690d3a41d397479eccb7ea67e2cdb"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\exact_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "7be80d6a153ae6fc7ead8342256f5922142a5385fc7f76bbf14779e9b4d9a281"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\exact_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "a0e1292eedc5622b0377766b8bb8b45ae3a9ccd8723d80f940847855401672e0"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\exact_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "121f40d0911b92b7524fe120488f35e4f973159b6da2eaa2567e51e85bccedce"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_exact.csv",
+    "sha256": "3ee3449f014bc8c9597f55ac3c30b9b84576c87e4a3bc31908b6c5b064e3c032"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_health.csv",
+    "sha256": "90eb6000de8aa05995ce06a2453c6820fb514eb76f4cfca42e2dbf4e53d77aac"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_pilot.csv",
+    "sha256": "2ccfe6672e029e276b0a14f498e1440475ec84f6d2cb37934f81ede926df3aff"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_exact.csv",
+    "sha256": "0e66ae9ddc7388902dfd5b1233fe3c7660568f82f1947936991d591a291aa253"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_health.csv",
+    "sha256": "2099cdcc7677025bb567b1bdfe1b6c895537375a42ad30fed924fe4224635c68"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_pilot.csv",
+    "sha256": "17da5f9984eb3f5693a506c7c3c5d6ebed08d01debb8d31b5d041be01e4718ed"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\oracle_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.csv",
+    "sha256": "53666637035981bb8ced477fd22bd42a91cdbe23255227e996090bfab522bd8a"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\oracle_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0.csv",
+    "sha256": "2105bcddc914c099bc0d978a621dd2c4a0bf9435a6fe5dcf1ae539cc7375d73f"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\scores_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.npz",
+    "sha256": "54b3fb21ae9b64542f3be0421b83c8e8aaad1c00570ee25124cffa967ea24a7a"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\scores_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.1.npz",
+    "sha256": "29f0bb32e5c28c3c89dc2f03e09d1d30d13c19e5437a5df40f6ee593d9bd95ba"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\scores_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.05.npz",
+    "sha256": "d934a159dfe5276948241ae63cee2d3e9c07d805d321bc96350a969109cd9499"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\scores_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.1.npz",
+    "sha256": "f48c24c76d474d40c48f6720ff519c8d64eeb5817032a7dd096f7ac842c5e8c8"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\shadows_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.npz",
+    "sha256": "452fa6d5d04598640ef810bec874102550441d6acbe5912d259e9fb794a4a697"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\shadows_LSC_PUBLIC_PUBLIC_20c_k5_a0.npz",
+    "sha256": "9648935dd24cf19b6df06d8f3be5a07fc1cfa26de3ea7d56ef7c4e231964c690"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\target_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.pkl",
+    "sha256": "ee14da2a2d89908d28f6e27914584e0679eb67de98a3dfa44f4a4ec5f735aaa6"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_1\\target_LSC_PUBLIC_PUBLIC_20c_k5_a0.pkl",
+    "sha256": "4d947268e8c148b1ce7342e086935eb057fa21c58cc28e9038b73fdd32a87425"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\alpha_target_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.csv",
+    "sha256": "fec4808a824a21df4eecf449f7b9f78d3ef591b4c6e8453e1c24c9c5a518d779"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\alpha_target_LSC_PUBLIC_PUBLIC_20c_k5_a0.csv",
+    "sha256": "76adc7e127e5e00b7165279c0022d2dae985c53030cdddea6347a61baa0cf607"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\case_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "527e98a4ece5bafd4cba887f04f041f5c6995d1ee7d648a54778353b33a082df"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\case_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "36b08c912b1da5fd7d261279ad185526b73eb10f00dfdeb9e5728cdf886928ac"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\case_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "3671333bdccf4bbc2ae4864129fcc53c73e02b96cf8f2e3a35bbcaf5a78bc864"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\case_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "76b263f4b902f1b4d59c8b64aec954681478d0e2ecd690d108f5d5a33d96b770"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\exact_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "2fc195102e76d0c9bead813bc3d00a200e2d9dcc900347a7127393363404e299"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\exact_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "66789c0bdabce117bc3f963cc74f0454dfe283932598b6272a56ca8ad01c672c"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\exact_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "0bd1679af525ebd50179f9021729680cf82be6a83c051f310e2abb3938cb67c3"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\exact_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.1.csv",
+    "sha256": "94c0fc7b5997c3f14a9055d651336d01aa6ae64627f0b6eadbd13c9ac4ebbbdd"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_exact.csv",
+    "sha256": "71aa621d77f38b436fb59e974f0fbd1b0ad76f0a5bd01606b6232f7829319a21"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_health.csv",
+    "sha256": "283404b51662f531a84c2b6b4a206c5a591d2d9b46ff8ac13ab8818f913ea8da"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_pilot.csv",
+    "sha256": "d5c6c2d4f6894a363d0105d6e66a71aaf162b948857288bdbdec92214e488ddc"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_exact.csv",
+    "sha256": "1aeb78eb607490c21adcac6964c2011e4fefb529e529d262941b445bc23e4a58"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_health.csv",
+    "sha256": "70f314e5545a2e4208d6872ac889e6addbf9632c0da396382b12996a8c89d7b6"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_pilot.csv",
+    "sha256": "e1215c5a4a7fb0c4bb87c8e72283cd763f885030279ba38376a6e2883fbca477"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\oracle_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.csv",
+    "sha256": "8b12d1724370e3ac6745ac47317151635f0fd4921461002ba9c75ebdd8fbb60a"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\oracle_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0.csv",
+    "sha256": "4be0d8e4f2348e872d1d6efff126d63cd32638a8acdeec529950f31e03e9b10e"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\scores_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.npz",
+    "sha256": "36d3fdfaa5c247cb1b72e242b1d6576f57fb909aed089b5a006c70df591c65ed"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\scores_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.1.npz",
+    "sha256": "4259da162e4b075589815ed6e640f4ae0923eb24e197086ffe33b6ca3ae2624e"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\scores_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.05.npz",
+    "sha256": "214b0e78b8c77f301d7a3838ab4586ea652845f1842148d5573f5c959acdf470"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\scores_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_random_0.1.npz",
+    "sha256": "30210ebbb7933f3c0b64fbdf1e45c5bdfeb2f2fcc270cc8ccc660bc7872c16bc"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\shadows_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.npz",
+    "sha256": "347e523d2a6e05eb0a65f609581f585fdf054590281d0278b4efda85c0c2a69f"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\shadows_LSC_PUBLIC_PUBLIC_20c_k5_a0.npz",
+    "sha256": "713529ab5a68e4acdc3d279cf41d944b1163fe6b0638ef5e57e77ea9048f015d"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\target_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.pkl",
+    "sha256": "329272eb658508c219d9b0525b52be2f3f0d2809b78309f2b85f917f19467a56"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_2\\target_LSC_PUBLIC_PUBLIC_20c_k5_a0.pkl",
+    "sha256": "7af34a80082b213d74853ddffa949440f68fb497a33d36e6c8937d2f47ca77c2"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\alpha_target_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.csv",
+    "sha256": "f105ee0ef0304a25b942276c1253bb748dac46cfb59e6d627c2055ec2e866a07"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\alpha_target_LSC_PUBLIC_PUBLIC_20c_k5_a0.csv",
+    "sha256": "f5f14deeda1e919031487cdbe12877fefcb03889994b463b2d191c6e5772f27c"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\case_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "8c143bda6125585013068c953b1f783e96d48e6ac0cec61762f6d251500d06d0"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\exact_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.csv",
+    "sha256": "48b84ec3e7619a5ebfc81a3fc22daf0a226e083cb8632dc58aa1be65a651e5b1"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_health.csv",
+    "sha256": "27975344178be5d3c4aae878aeffa19f25c2f30d527c5bbad632bec5d2e984c1"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0_health.csv",
+    "sha256": "d7391e36b0e85bbb19078a1c9036f1411c1504c1049b8f142f5b625e54df1a1b"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\oracle_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.csv",
+    "sha256": "bbcb710ef080d777481cc745aa8311e4c2546cc21d8463a8b3a14e31deae930e"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\oracle_lsc_LSC_PUBLIC_PUBLIC_20c_k5_a0.csv",
+    "sha256": "f901ba19fbf7be6a8eca34686e51fbcd354e5c8aa4cc75d776646c725c1dddce"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\scores_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_random_0.05.npz",
+    "sha256": "45276b69fe65801c4ec40548105e81fc71849b04692eb323ae2875f94f5e74af"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\shadows_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.npz",
+    "sha256": "61b5c921cef4db366f642e01d88d49582e5d44a0f44c629de1271d4cbab1bd8b"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\target_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.pkl",
+    "sha256": "fd1c77cb92447df8254fa536b9ff43d677c260d652888027ae73c96aff717c2a"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_3\\target_LSC_PUBLIC_PUBLIC_20c_k5_a0.pkl",
+    "sha256": "d898bf607cab47d73f9236f1a89444fc3c06ed5218017b866a63052e2b56b122"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_4\\alpha_target_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.csv",
+    "sha256": "897dc15d24ac82f8367c4c524dd00125e76ad135c37d69c41d9b25be0589b543"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_4\\lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0_health.csv",
+    "sha256": "23c4a8ca7177e84d4d8b20b7940dfc3383a82fc05789bcf6264e210267ec4eb9"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_4\\oracle_lsc_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.csv",
+    "sha256": "366d1e5e7cf944bb93a9f8e57f9a38d6dd7b6db295f0dd919c576e0dcb2778e8"
+  },
+  {
+    "path": "lsc_vertex_attempt\\jobs\\Handwritten_PUBLIC_50_4\\target_LSC_NONPRIVATE_PUBLIC_20c_k5_a0.pkl",
+    "sha256": "a360c7ec7f4884845fefe859780c9529d7974e9e15716d289c7872829e56a76e"
+  }
+]

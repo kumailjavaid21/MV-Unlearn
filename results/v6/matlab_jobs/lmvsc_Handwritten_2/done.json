@@ -1,0 +1,7 @@
+{
+  "dataset": "Handwritten",
+  "seed": 2,
+  "kind": "lmvsc",
+  "status": "complete",
+  "seconds": 30.824648499954492
+}

@@ -1,0 +1,2 @@
+dataset,seed,model,strategy,rho,g_scale,n_anchors,epsilon,chosen_m,n_train,n_never,n_shadows,pipeline,dim,public_fraction,shift,T,alpha,m_cap_reason,study,status,acc,nmi,ari,occupied_clusters,effective_clusters,max_membership,converged,iterations,final_objective,seconds
+Reuters,1,MVAG,DP-REFINE,1.0,0.0,30,7.786140424415112,,11254,3753,8,MVAG,50,0.2,True,1,1.0,5c,shift,complete,0.3975475386529234,0.12816547799670422,0.02473081343861933,6,3,0.949074496593967,True,26,109.76602384417642,0.5140492001082748

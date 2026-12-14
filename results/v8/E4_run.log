@@ -1,0 +1,246 @@
+E4 preparing seed 0
+E4 seed 0 NONPRIVATE+PUBLIC: utility recorded
+E4 seed 0 NONPRIVATE+DI: utility recorded
+E4 seed 0 PUBLIC+PUBLIC: utility recorded
+E4 seed 0 RANDOM+DI: utility recorded
+E4 seed 0 RANDOM+PUBLIC: utility recorded
+E4 seed 0 RESERVOIR+DI: utility recorded
+E4 seed 0 RESERVOIR+PUBLIC: utility recorded
+E4 preparing seed 1
+E4 seed 1 NONPRIVATE+PUBLIC: utility recorded
+E4 seed 1 NONPRIVATE+DI: utility recorded
+E4 seed 1 PUBLIC+PUBLIC: utility recorded
+E4 seed 1 RANDOM+DI: utility recorded
+E4 seed 1 RANDOM+PUBLIC: utility recorded
+E4 seed 1 RESERVOIR+DI: utility recorded
+E4 seed 1 RESERVOIR+PUBLIC: utility recorded
+E4 preparing seed 2
+E4 seed 2 NONPRIVATE+PUBLIC: utility recorded
+E4 seed 2 NONPRIVATE+DI: utility recorded
+E4 seed 2 PUBLIC+PUBLIC: utility recorded
+E4 seed 2 RANDOM+DI: utility recorded
+E4 seed 2 RANDOM+PUBLIC: utility recorded
+E4 seed 2 RESERVOIR+DI: utility recorded
+E4 seed 2 RESERVOIR+PUBLIC: utility recorded
+E4 preparing seed 3
+E4 seed 3 NONPRIVATE+PUBLIC: utility recorded
+E4 seed 3 NONPRIVATE+DI: utility recorded
+E4 seed 3 PUBLIC+PUBLIC: utility recorded
+E4 seed 3 RANDOM+DI: utility recorded
+E4 seed 3 RANDOM+PUBLIC: utility recorded
+E4 seed 3 RESERVOIR+DI: utility recorded
+E4 seed 3 RESERVOIR+PUBLIC: utility recorded
+E4 preparing seed 4
+E4 seed 4 NONPRIVATE+PUBLIC: utility recorded
+E4 seed 4 NONPRIVATE+DI: utility recorded
+E4 seed 4 PUBLIC+PUBLIC: utility recorded
+E4 seed 4 RANDOM+DI: utility recorded
+E4 seed 4 RANDOM+PUBLIC: utility recorded
+E4 seed 4 RESERVOIR+DI: utility recorded
+E4 seed 4 RESERVOIR+PUBLIC: utility recorded
+E4 PUBLIC+PUBLIC: five audit cases recorded
+E4 RANDOM+DI: five audit cases recorded
+E4 RESERVOIR+DI: five audit cases recorded
+E4 seed 0 NONPRIVATE reference request 10: both refits recorded
+E4 seed 0 NONPRIVATE reference request 20: both refits recorded
+E4 seed 0 NONPRIVATE reference request 30: both refits recorded
+E4 seed 0 NONPRIVATE reference request 40: both refits recorded
+E4 seed 0 NONPRIVATE reference request 50: both refits recorded
+E4 seed 0 PUBLIC+PUBLIC: 10/50 single-request timings
+E4 seed 0 PUBLIC+PUBLIC: 20/50 single-request timings
+E4 seed 0 PUBLIC+PUBLIC: 30/50 single-request timings
+E4 seed 0 PUBLIC+PUBLIC: 40/50 single-request timings
+E4 seed 0 PUBLIC+PUBLIC: 50/50 single-request timings
+E4 seed 0 RANDOM+DI: 10/50 single-request timings
+E4 seed 0 RANDOM+DI: 20/50 single-request timings
+E4 seed 0 RANDOM+DI: 30/50 single-request timings
+E4 seed 0 RANDOM+DI: 40/50 single-request timings
+E4 seed 0 RANDOM+DI: 50/50 single-request timings
+E4 seed 0 RANDOM+PUBLIC: 10/50 single-request timings
+E4 seed 0 RANDOM+PUBLIC: 20/50 single-request timings
+E4 seed 0 RANDOM+PUBLIC: 30/50 single-request timings
+E4 seed 0 RANDOM+PUBLIC: 40/50 single-request timings
+E4 seed 0 RANDOM+PUBLIC: 50/50 single-request timings
+E4 seed 0 RESERVOIR+DI: 10/50 single-request timings
+E4 seed 0 RESERVOIR+DI: 20/50 single-request timings
+E4 seed 0 RESERVOIR+DI: 30/50 single-request timings
+E4 seed 0 RESERVOIR+DI: 40/50 single-request timings
+E4 seed 0 RESERVOIR+DI: 50/50 single-request timings
+E4 seed 0 RESERVOIR+PUBLIC: 10/50 single-request timings
+E4 seed 0 RESERVOIR+PUBLIC: 20/50 single-request timings
+E4 seed 0 RESERVOIR+PUBLIC: 30/50 single-request timings
+E4 seed 0 RESERVOIR+PUBLIC: 40/50 single-request timings
+E4 seed 0 RESERVOIR+PUBLIC: 50/50 single-request timings
+E4 seed 1 NONPRIVATE reference request 10: both refits recorded
+E4 seed 1 NONPRIVATE reference request 20: both refits recorded
+E4 seed 1 NONPRIVATE reference request 30: both refits recorded
+E4 seed 1 NONPRIVATE reference request 40: both refits recorded
+E4 seed 1 NONPRIVATE reference request 50: both refits recorded
+E4 seed 1 PUBLIC+PUBLIC: 10/50 single-request timings
+E4 seed 1 PUBLIC+PUBLIC: 20/50 single-request timings
+E4 seed 1 PUBLIC+PUBLIC: 30/50 single-request timings
+E4 seed 1 PUBLIC+PUBLIC: 40/50 single-request timings
+E4 seed 1 PUBLIC+PUBLIC: 50/50 single-request timings
+E4 seed 1 RANDOM+DI: 10/50 single-request timings
+E4 seed 1 RANDOM+DI: 20/50 single-request timings
+E4 seed 1 RANDOM+DI: 30/50 single-request timings
+E4 seed 1 RANDOM+DI: 40/50 single-request timings
+E4 seed 1 RANDOM+DI: 50/50 single-request timings
+E4 seed 1 RANDOM+PUBLIC: 10/50 single-request timings
+E4 seed 1 RANDOM+PUBLIC: 20/50 single-request timings
+E4 seed 1 RANDOM+PUBLIC: 30/50 single-request timings
+E4 seed 1 RANDOM+PUBLIC: 40/50 single-request timings
+E4 seed 1 RANDOM+PUBLIC: 50/50 single-request timings
+E4 seed 1 RESERVOIR+DI: 10/50 single-request timings
+E4 seed 1 RESERVOIR+DI: 20/50 single-request timings
+E4 seed 1 RESERVOIR+DI: 30/50 single-request timings
+E4 seed 1 RESERVOIR+DI: 40/50 single-request timings
+E4 seed 1 RESERVOIR+DI: 50/50 single-request timings
+E4 seed 1 RESERVOIR+PUBLIC: 10/50 single-request timings
+E4 seed 1 RESERVOIR+PUBLIC: 20/50 single-request timings
+E4 seed 1 RESERVOIR+PUBLIC: 30/50 single-request timings
+E4 seed 1 RESERVOIR+PUBLIC: 40/50 single-request timings
+E4 seed 1 RESERVOIR+PUBLIC: 50/50 single-request timings
+E4 seed 2 NONPRIVATE reference request 10: both refits recorded
+E4 seed 2 NONPRIVATE reference request 20: both refits recorded
+E4 seed 2 NONPRIVATE reference request 30: both refits recorded
+E4 seed 2 NONPRIVATE reference request 40: both refits recorded
+E4 seed 2 NONPRIVATE reference request 50: both refits recorded
+E4 seed 2 PUBLIC+PUBLIC: 10/50 single-request timings
+E4 seed 2 PUBLIC+PUBLIC: 20/50 single-request timings
+E4 seed 2 PUBLIC+PUBLIC: 30/50 single-request timings
+E4 seed 2 PUBLIC+PUBLIC: 40/50 single-request timings
+E4 seed 2 PUBLIC+PUBLIC: 50/50 single-request timings
+E4 seed 2 RANDOM+DI: 10/50 single-request timings
+E4 seed 2 RANDOM+DI: 20/50 single-request timings
+E4 seed 2 RANDOM+DI: 30/50 single-request timings
+E4 seed 2 RANDOM+DI: 40/50 single-request timings
+E4 seed 2 RANDOM+DI: 50/50 single-request timings
+E4 seed 2 RANDOM+PUBLIC: 10/50 single-request timings
+E4 seed 2 RANDOM+PUBLIC: 20/50 single-request timings
+E4 seed 2 RANDOM+PUBLIC: 30/50 single-request timings
+E4 seed 2 RANDOM+PUBLIC: 40/50 single-request timings
+E4 seed 2 RANDOM+PUBLIC: 50/50 single-request timings
+E4 seed 2 RESERVOIR+DI: 10/50 single-request timings
+E4 seed 2 RESERVOIR+DI: 20/50 single-request timings
+E4 seed 2 RESERVOIR+DI: 30/50 single-request timings
+E4 seed 2 RESERVOIR+DI: 40/50 single-request timings
+E4 seed 2 RESERVOIR+DI: 50/50 single-request timings
+E4 seed 2 RESERVOIR+PUBLIC: 10/50 single-request timings
+E4 seed 2 RESERVOIR+PUBLIC: 20/50 single-request timings
+E4 seed 2 RESERVOIR+PUBLIC: 30/50 single-request timings
+E4 seed 2 RESERVOIR+PUBLIC: 40/50 single-request timings
+E4 seed 2 RESERVOIR+PUBLIC: 50/50 single-request timings
+E4 seed 3 NONPRIVATE reference request 10: both refits recorded
+E4 seed 3 NONPRIVATE reference request 20: both refits recorded
+E4 seed 3 NONPRIVATE reference request 30: both refits recorded
+E4 seed 3 NONPRIVATE reference request 40: both refits recorded
+E4 seed 3 NONPRIVATE reference request 50: both refits recorded
+E4 seed 3 PUBLIC+PUBLIC: 10/50 single-request timings
+E4 seed 3 PUBLIC+PUBLIC: 20/50 single-request timings
+E4 seed 3 PUBLIC+PUBLIC: 30/50 single-request timings
+E4 seed 3 PUBLIC+PUBLIC: 40/50 single-request timings
+E4 seed 3 PUBLIC+PUBLIC: 50/50 single-request timings
+E4 seed 3 RANDOM+DI: 10/50 single-request timings
+E4 seed 3 RANDOM+DI: 20/50 single-request timings
+E4 seed 3 RANDOM+DI: 30/50 single-request timings
+E4 seed 3 RANDOM+DI: 40/50 single-request timings
+E4 seed 3 RANDOM+DI: 50/50 single-request timings
+E4 seed 3 RANDOM+PUBLIC: 10/50 single-request timings
+E4 seed 3 RANDOM+PUBLIC: 20/50 single-request timings
+E4 seed 3 RANDOM+PUBLIC: 30/50 single-request timings
+E4 seed 3 RANDOM+PUBLIC: 40/50 single-request timings
+E4 seed 3 RANDOM+PUBLIC: 50/50 single-request timings
+E4 seed 3 RESERVOIR+DI: 10/50 single-request timings
+E4 seed 3 RESERVOIR+DI: 20/50 single-request timings
+E4 seed 3 RESERVOIR+DI: 30/50 single-request timings
+E4 seed 3 RESERVOIR+DI: 40/50 single-request timings
+E4 seed 3 RESERVOIR+DI: 50/50 single-request timings
+E4 seed 3 RESERVOIR+PUBLIC: 10/50 single-request timings
+E4 seed 3 RESERVOIR+PUBLIC: 20/50 single-request timings
+E4 seed 3 RESERVOIR+PUBLIC: 30/50 single-request timings
+E4 seed 3 RESERVOIR+PUBLIC: 40/50 single-request timings
+E4 seed 3 RESERVOIR+PUBLIC: 50/50 single-request timings
+E4 seed 4 NONPRIVATE reference request 10: both refits recorded
+E4 seed 4 NONPRIVATE reference request 20: both refits recorded
+E4 seed 4 NONPRIVATE reference request 30: both refits recorded
+E4 seed 4 NONPRIVATE reference request 40: both refits recorded
+E4 seed 4 NONPRIVATE reference request 50: both refits recorded
+E4 seed 4 PUBLIC+PUBLIC: 10/50 single-request timings
+E4 seed 4 PUBLIC+PUBLIC: 20/50 single-request timings
+E4 seed 4 PUBLIC+PUBLIC: 30/50 single-request timings
+E4 seed 4 PUBLIC+PUBLIC: 40/50 single-request timings
+E4 seed 4 PUBLIC+PUBLIC: 50/50 single-request timings
+E4 seed 4 RANDOM+DI: 10/50 single-request timings
+E4 seed 4 RANDOM+DI: 20/50 single-request timings
+E4 seed 4 RANDOM+DI: 30/50 single-request timings
+E4 seed 4 RANDOM+DI: 40/50 single-request timings
+E4 seed 4 RANDOM+DI: 50/50 single-request timings
+E4 seed 4 RANDOM+PUBLIC: 10/50 single-request timings
+E4 seed 4 RANDOM+PUBLIC: 20/50 single-request timings
+E4 seed 4 RANDOM+PUBLIC: 30/50 single-request timings
+E4 seed 4 RANDOM+PUBLIC: 40/50 single-request timings
+E4 seed 4 RANDOM+PUBLIC: 50/50 single-request timings
+E4 seed 4 RESERVOIR+DI: 10/50 single-request timings
+E4 seed 4 RESERVOIR+DI: 20/50 single-request timings
+E4 seed 4 RESERVOIR+DI: 30/50 single-request timings
+E4 seed 4 RESERVOIR+DI: 40/50 single-request timings
+E4 seed 4 RESERVOIR+DI: 50/50 single-request timings
+E4 seed 4 RESERVOIR+PUBLIC: 10/50 single-request timings
+E4 seed 4 RESERVOIR+PUBLIC: 20/50 single-request timings
+E4 seed 4 RESERVOIR+PUBLIC: 30/50 single-request timings
+E4 seed 4 RESERVOIR+PUBLIC: 40/50 single-request timings
+E4 seed 4 RESERVOIR+PUBLIC: 50/50 single-request timings
+E4 seed 0 PUBLIC+PUBLIC: 50 scaling requests at 7,500
+E4 seed 0 PUBLIC+PUBLIC: 50 scaling requests at 15,000
+E4 seed 0 PUBLIC+PUBLIC: 50 scaling requests at 30,000
+E4 seed 0 PUBLIC+PUBLIC: 50 scaling requests at 60,899
+E4 seed 0 RANDOM+DI: 50 scaling requests at 7,500
+E4 seed 0 RANDOM+DI: 50 scaling requests at 15,000
+E4 seed 0 RANDOM+DI: 50 scaling requests at 30,000
+E4 seed 0 RANDOM+DI: 50 scaling requests at 60,899
+E4 seed 0 RANDOM+PUBLIC: 50 scaling requests at 7,500
+E4 seed 0 RANDOM+PUBLIC: 50 scaling requests at 15,000
+E4 seed 0 RANDOM+PUBLIC: 50 scaling requests at 30,000
+E4 seed 0 RANDOM+PUBLIC: 50 scaling requests at 60,899
+E4 seed 0 RESERVOIR+DI: 50 scaling requests at 7,500
+E4 seed 0 RESERVOIR+DI: 50 scaling requests at 15,000
+E4 seed 0 RESERVOIR+DI: 50 scaling requests at 30,000
+E4 seed 0 RESERVOIR+DI: 50 scaling requests at 60,899
+E4 seed 0 RESERVOIR+PUBLIC: 50 scaling requests at 7,500
+E4 seed 0 RESERVOIR+PUBLIC: 50 scaling requests at 15,000
+E4 seed 0 RESERVOIR+PUBLIC: 50 scaling requests at 30,000
+E4 seed 0 RESERVOIR+PUBLIC: 50 scaling requests at 60,899
+E4 seed 1 PUBLIC+PUBLIC: 50 scaling requests at 7,500
+E4 seed 1 PUBLIC+PUBLIC: 50 scaling requests at 15,000
+E4 seed 1 PUBLIC+PUBLIC: 50 scaling requests at 30,000
+E4 seed 1 PUBLIC+PUBLIC: 50 scaling requests at 60,899
+E4 seed 1 RANDOM+DI: 50 scaling requests at 7,500
+E4 seed 1 RANDOM+DI: 50 scaling requests at 15,000
+E4 seed 1 RANDOM+DI: 50 scaling requests at 30,000
+E4 seed 1 RANDOM+DI: 50 scaling requests at 60,899
+E4 seed 1 RANDOM+PUBLIC: 50 scaling requests at 7,500
+E4 seed 1 RANDOM+PUBLIC: 50 scaling requests at 15,000
+E4 seed 1 RANDOM+PUBLIC: 50 scaling requests at 30,000
+E4 seed 1 RANDOM+PUBLIC: 50 scaling requests at 60,899
+E4 seed 1 RESERVOIR+DI: 50 scaling requests at 7,500
+E4 seed 1 RESERVOIR+DI: 50 scaling requests at 15,000
+E4 seed 1 RESERVOIR+DI: 50 scaling requests at 30,000
+E4 seed 1 RESERVOIR+DI: 50 scaling requests at 60,899
+E4 seed 1 RESERVOIR+PUBLIC: 50 scaling requests at 7,500
+E4 seed 1 RESERVOIR+PUBLIC: 50 scaling requests at 15,000
+E4 seed 1 RESERVOIR+PUBLIC: 50 scaling requests at 30,000
+E4 seed 1 RESERVOIR+PUBLIC: 50 scaling requests at 60,899
+E4 seed 2 PUBLIC+PUBLIC: 50 scaling requests at 7,500
+E4 seed 2 PUBLIC+PUBLIC: 50 scaling requests at 15,000
+E4 seed 2 PUBLIC+PUBLIC: 50 scaling requests at 30,000
+E4 seed 2 PUBLIC+PUBLIC: 50 scaling requests at 60,899
+E4 seed 2 RANDOM+DI: 50 scaling requests at 7,500
+E4 seed 2 RANDOM+DI: 50 scaling requests at 15,000
+E4 seed 2 RANDOM+DI: 50 scaling requests at 30,000
+E4 seed 2 RANDOM+DI: 50 scaling requests at 60,899
+E4 seed 2 RANDOM+PUBLIC: 50 scaling requests at 7,500
+E4 seed 2 RANDOM+PUBLIC: 50 scaling requests at 15,000
+E4 seed 2 RANDOM+PUBLIC: 50 scaling requests at 30,000
+E4 seed 2 RANDOM+PUBLIC: 50 scaling requests at 60,899
+The 24-hour compute limit leaves insufficient time for the next measured call

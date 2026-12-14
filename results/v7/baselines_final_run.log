@@ -1,0 +1,1535 @@
+D:\MAS_genAI\mvunlearn\third_party\deletion-efficient-kmeans\del_eff_kmeans.py:133: RuntimeWarning: invalid value encountered in divide
+  self.centroids[j,:] = self.centroids[j,:] / c[j]
+D:\MAS_genAI\mvunlearn\third_party\deletion-efficient-kmeans\del_eff_kmeans.py:118: RuntimeWarning: invalid value encountered in divide
+  P = P / sum(P)
+v7 Ginart utility Handwritten seed=1 Q-default complete
+v7 Ginart utility Handwritten seed=0 Q-default complete
+v7 Ginart utility Handwritten seed=0 DC-default complete
+v7 Ginart utility Handwritten seed=1 DC-default complete
+v7 Ginart utility Handwritten seed=2 Q-default complete
+v7 Ginart utility Handwritten seed=3 Q-default complete
+v7 Ginart utility Handwritten seed=2 DC-default complete
+v7 Ginart utility Handwritten seed=3 DC-default complete
+v7 Ginart utility Handwritten seed=4 Q-default complete
+v7 Ginart utility Handwritten seed=4 DC-default complete
+v7 Ginart utility MNIST-10k seed=0 Q-default complete
+v7 Ginart utility MNIST-10k seed=1 Q-default complete
+v7 Ginart utility MNIST-10k seed=0 DC-default complete
+v7 Ginart utility MNIST-10k seed=2 Q-default complete
+v7 Ginart utility MNIST-10k seed=1 DC-default complete
+v7 Ginart utility MNIST-10k seed=3 Q-default complete
+v7 Ginart utility MNIST-10k seed=2 DC-default complete
+v7 Ginart utility MNIST-10k seed=4 Q-default complete
+v7 Ginart utility MNIST-10k seed=3 DC-default complete
+v7 Ginart utility MNIST-10k seed=4 DC-default complete
+v7 Ginart utility Reuters seed=0 Q-default complete
+v7 Ginart utility Reuters seed=1 Q-default complete
+v7 Ginart utility Reuters seed=2 Q-default complete
+v7 Ginart utility Reuters seed=0 DC-default complete
+v7 Ginart utility Reuters seed=1 DC-default complete
+v7 Ginart utility Reuters seed=3 Q-default complete
+v7 Ginart utility Reuters seed=2 DC-default complete
+v7 Ginart utility Reuters seed=4 Q-default complete
+v7 Ginart utility Reuters seed=3 DC-default complete
+v7 Ginart utility Reuters seed=4 DC-default complete
+v7 Ginart utility NUS-WIDE-OBJ seed=0 Q-default complete
+v7 Ginart utility NUS-WIDE-OBJ seed=1 Q-default complete
+v7 Ginart utility NUS-WIDE-OBJ seed=0 DC-default complete
+v7 Ginart utility NUS-WIDE-OBJ seed=1 DC-default complete
+v7 Ginart utility NUS-WIDE-OBJ seed=2 Q-default complete
+v7 Ginart utility NUS-WIDE-OBJ seed=3 Q-default complete
+v7 Ginart utility NUS-WIDE-OBJ seed=2 DC-default complete
+v7 Ginart utility NUS-WIDE-OBJ seed=4 Q-default complete
+v7 Ginart utility NUS-WIDE-OBJ seed=3 DC-default complete
+v7 Ginart utility NUS-WIDE-OBJ seed=4 DC-default complete
+v7 B stream NUS-WIDE-OBJ seed=0 DC-default request=25
+v7 B stream NUS-WIDE-OBJ seed=1 DC-default request=25
+v7 B stream NUS-WIDE-OBJ seed=0 DC-default request=50
+v7 B stream NUS-WIDE-OBJ seed=1 DC-default request=50
+v7 B stream NUS-WIDE-OBJ seed=0 Q-default request=25
+v7 B stream NUS-WIDE-OBJ seed=1 Q-default request=25
+v7 B stream NUS-WIDE-OBJ seed=0 DC-default request=75
+v7 B stream NUS-WIDE-OBJ seed=1 DC-default request=75
+v7 B stream NUS-WIDE-OBJ seed=0 DC-default request=100
+v7 B stream NUS-WIDE-OBJ seed=1 DC-default request=100
+v7 B stream NUS-WIDE-OBJ seed=0 Q-default request=50
+v7 B stream NUS-WIDE-OBJ seed=1 Q-default request=50
+v7 B stream NUS-WIDE-OBJ seed=0 DC-default request=125
+v7 B stream NUS-WIDE-OBJ seed=1 DC-default request=125
+v7 B stream NUS-WIDE-OBJ seed=0 Q-default request=75
+v7 B stream NUS-WIDE-OBJ seed=0 DC-default request=150
+v7 B stream NUS-WIDE-OBJ seed=1 DC-default request=150
+v7 B stream NUS-WIDE-OBJ seed=1 Q-default request=75
+v7 B stream NUS-WIDE-OBJ seed=0 DC-default request=175
+v7 B stream NUS-WIDE-OBJ seed=1 DC-default request=175
+v7 B stream NUS-WIDE-OBJ seed=0 Q-default request=100
+v7 B stream NUS-WIDE-OBJ seed=1 Q-default request=100
+v7 B stream NUS-WIDE-OBJ seed=0 DC-default request=200
+v7 B complete NUS-WIDE-OBJ seed=0 DC-default
+v7 B stream NUS-WIDE-OBJ seed=1 DC-default request=200
+v7 B complete NUS-WIDE-OBJ seed=1 DC-default
+v7 B stream NUS-WIDE-OBJ seed=0 Q-default request=125
+v7 B stream NUS-WIDE-OBJ seed=1 Q-default request=125
+v7 B stream NUS-WIDE-OBJ seed=0 Q-default request=150
+v7 B stream NUS-WIDE-OBJ seed=1 Q-default request=150
+v7 B stream NUS-WIDE-OBJ seed=2 DC-default request=25
+v7 B stream NUS-WIDE-OBJ seed=2 DC-default request=50
+v7 B stream NUS-WIDE-OBJ seed=0 Q-default request=175
+v7 B stream NUS-WIDE-OBJ seed=1 Q-default request=175
+v7 B stream NUS-WIDE-OBJ seed=2 Q-default request=25
+v7 B stream NUS-WIDE-OBJ seed=2 DC-default request=75
+v7 B stream NUS-WIDE-OBJ seed=0 Q-default request=200
+v7 B complete NUS-WIDE-OBJ seed=0 Q-default
+v7 B stream NUS-WIDE-OBJ seed=1 Q-default request=200
+v7 B complete NUS-WIDE-OBJ seed=1 Q-default
+v7 B stream NUS-WIDE-OBJ seed=2 DC-default request=100
+v7 B stream NUS-WIDE-OBJ seed=2 Q-default request=50
+v7 B stream NUS-WIDE-OBJ seed=2 DC-default request=125
+v7 B stream NUS-WIDE-OBJ seed=2 Q-default request=75
+v7 B stream NUS-WIDE-OBJ seed=2 DC-default request=150
+v7 B stream NUS-WIDE-OBJ seed=2 DC-default request=175
+v7 B stream NUS-WIDE-OBJ seed=3 DC-default request=25
+v7 B stream NUS-WIDE-OBJ seed=2 Q-default request=100
+v7 B stream NUS-WIDE-OBJ seed=3 DC-default request=50
+v7 B stream NUS-WIDE-OBJ seed=2 DC-default request=200
+v7 B complete NUS-WIDE-OBJ seed=2 DC-default
+v7 B stream NUS-WIDE-OBJ seed=3 Q-default request=25
+v7 B stream NUS-WIDE-OBJ seed=3 DC-default request=75
+v7 B stream NUS-WIDE-OBJ seed=2 Q-default request=125
+v7 B stream NUS-WIDE-OBJ seed=3 DC-default request=100
+v7 B stream NUS-WIDE-OBJ seed=3 Q-default request=50
+v7 B stream NUS-WIDE-OBJ seed=2 Q-default request=150
+v7 B stream NUS-WIDE-OBJ seed=3 DC-default request=125
+v7 B stream NUS-WIDE-OBJ seed=3 Q-default request=75
+v7 B stream NUS-WIDE-OBJ seed=3 DC-default request=150
+v7 B stream NUS-WIDE-OBJ seed=2 Q-default request=175
+v7 B stream NUS-WIDE-OBJ seed=4 Q-default request=25
+v7 B stream NUS-WIDE-OBJ seed=3 DC-default request=175
+v7 B stream NUS-WIDE-OBJ seed=3 Q-default request=100
+v7 B stream NUS-WIDE-OBJ seed=2 Q-default request=200
+v7 B complete NUS-WIDE-OBJ seed=2 Q-default
+v7 B stream NUS-WIDE-OBJ seed=3 DC-default request=200
+v7 B complete NUS-WIDE-OBJ seed=3 DC-default
+v7 B stream NUS-WIDE-OBJ seed=4 Q-default request=50
+v7 B stream NUS-WIDE-OBJ seed=3 Q-default request=125
+v7 B stream NUS-WIDE-OBJ seed=4 Q-default request=75
+v7 B stream NUS-WIDE-OBJ seed=3 Q-default request=150
+v7 B stream NUS-WIDE-OBJ seed=4 DC-default request=25
+v7 B stream NUS-WIDE-OBJ seed=4 Q-default request=100
+v7 B stream NUS-WIDE-OBJ seed=4 DC-default request=50
+v7 B stream NUS-WIDE-OBJ seed=3 Q-default request=175
+v7 B stream NUS-WIDE-OBJ seed=4 DC-default request=75
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-FRESH block=0 complete
+v7 B stream NUS-WIDE-OBJ seed=4 Q-default request=125
+v7 B stream NUS-WIDE-OBJ seed=3 Q-default request=200
+v7 B complete NUS-WIDE-OBJ seed=3 Q-default
+v7 B stream NUS-WIDE-OBJ seed=4 DC-default request=100
+v7 B stream NUS-WIDE-OBJ seed=4 Q-default request=150
+v7 B stream NUS-WIDE-OBJ seed=4 DC-default request=125
+v7 B stream NUS-WIDE-OBJ seed=4 DC-default request=150
+v7 B stream NUS-WIDE-OBJ seed=4 Q-default request=175
+v7 B stream NUS-WIDE-OBJ seed=4 DC-default request=175
+v7 B stream NUS-WIDE-OBJ seed=4 DC-default request=200
+v7 B complete NUS-WIDE-OBJ seed=4 DC-default
+v7 B stream NUS-WIDE-OBJ seed=4 Q-default request=200
+v7 B complete NUS-WIDE-OBJ seed=4 Q-default
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-FRESH block=2 complete
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-FRESH block=3 complete
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-FRESH block=5 complete
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-FRESH block=4 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-FRESH block=0 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-FRESH block=2 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-FRESH block=3 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-FRESH block=4 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-FRESH block=5 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-FRESH block=0 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-FRESH block=2 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-FRESH block=3 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-FRESH block=4 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-FRESH block=5 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-FRESH block=0 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-FRESH block=2 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-FRESH block=3 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-FRESH block=4 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-FRESH block=5 complete
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-FRESH block=0 complete
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-FRESH block=2 complete
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-DI request=25
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-DI request=50
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-DI request=75
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-DI request=100
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-FRESH block=3 complete
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-DI request=125
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-DI request=150
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-DI request=175
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-DI request=200
+v7 B complete NUS-WIDE-OBJ seed=0 RESERVOIR-DI
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-DI request=25
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-DI request=50
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-DI request=75
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-DI request=100
+v7 B stream NUS-WIDE-OBJ seed=0 RESERVOIR-PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=0 RESERVOIR-PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-DI request=125
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-DI request=150
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-DI request=175
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-DI request=200
+v7 B complete NUS-WIDE-OBJ seed=1 RESERVOIR-DI
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-DI request=25
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-DI request=50
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-DI request=75
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-DI request=100
+v7 B stream NUS-WIDE-OBJ seed=1 RESERVOIR-PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=1 RESERVOIR-PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-DI request=125
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-DI request=150
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-DI request=175
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-DI request=200
+v7 B complete NUS-WIDE-OBJ seed=2 RESERVOIR-DI
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-DI request=25
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-DI request=50
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-DI request=75
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-DI request=100
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-DI request=125
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-DI request=150
+v7 B stream NUS-WIDE-OBJ seed=2 RESERVOIR-PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=2 RESERVOIR-PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-DI request=175
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-FRESH block=4 complete
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-FRESH block=5 complete
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-DI request=200
+v7 B complete NUS-WIDE-OBJ seed=3 RESERVOIR-DI
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-DI request=25
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-DI request=50
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-DI request=75
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-DI request=100
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=3 RESERVOIR-PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=3 RESERVOIR-PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-DI request=125
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-DI request=150
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-DI request=175
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-DI request=200
+v7 B complete NUS-WIDE-OBJ seed=4 RESERVOIR-DI
+v7 B stream NUS-WIDE-OBJ seed=4 RESERVOIR-PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=4 RESERVOIR-PUBLIC
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-MATCHED block=0 complete
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-MATCHED block=0 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-MATCHED block=0 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-MATCHED block=0 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-MATCHED block=0 complete
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-MATCHED block=2 complete
+v7 B stream Reuters seed=0 Q-default request=25
+v7 B stream Reuters seed=0 Q-default request=50
+v7 B stream Reuters seed=0 Q-default request=75
+v7 B stream Reuters seed=0 Q-default request=100
+v7 B stream Reuters seed=0 Q-default request=125
+v7 B stream Reuters seed=0 Q-default request=150
+v7 B stream Reuters seed=0 Q-default request=175
+v7 B stream Reuters seed=0 Q-default request=200
+v7 B complete Reuters seed=0 Q-default
+v7 B stream Reuters seed=0 DC-default request=25
+v7 B stream Reuters seed=0 DC-default request=50
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-MATCHED block=3 complete
+v7 B stream Reuters seed=1 Q-default request=25
+v7 B stream Reuters seed=1 Q-default request=50
+v7 B stream Reuters seed=1 Q-default request=75
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-MATCHED block=4 complete
+v7 B stream Reuters seed=1 Q-default request=100
+v7 B stream Reuters seed=1 Q-default request=125
+v7 B stream Reuters seed=0 DC-default request=75
+v7 B stream Reuters seed=1 Q-default request=150
+v7 B stream Reuters seed=1 Q-default request=175
+v7 B stream Reuters seed=1 Q-default request=200
+v7 B complete Reuters seed=1 Q-default
+v7 B stream Reuters seed=2 Q-default request=25
+v7 B stream Reuters seed=2 Q-default request=50
+v7 B stream Reuters seed=2 Q-default request=75
+v7 B stream Reuters seed=2 Q-default request=100
+v7 B stream Reuters seed=0 DC-default request=100
+v7 B stream Reuters seed=2 Q-default request=125
+v7 B stream Reuters seed=2 Q-default request=150
+v7 B stream Reuters seed=2 Q-default request=175
+v7 B stream Reuters seed=2 Q-default request=200
+v7 B complete Reuters seed=2 Q-default
+v7 B stream Reuters seed=0 DC-default request=125
+v7 B stream Reuters seed=1 DC-default request=25
+v7 B stream Reuters seed=0 DC-default request=150
+v7 B stream Reuters seed=1 DC-default request=50
+v7 B stream Reuters seed=0 DC-default request=175
+v7 B stream Reuters seed=1 DC-default request=75
+v7 B stream Reuters seed=2 DC-default request=25
+v7 B stream Reuters seed=0 DC-default request=200
+v7 B complete Reuters seed=0 DC-default
+v7 B stream Reuters seed=3 Q-default request=25
+v7 B stream Reuters seed=3 Q-default request=50
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-MATCHED block=5 complete
+v7 B stream Reuters seed=2 DC-default request=50
+v7 B stream Reuters seed=3 Q-default request=75
+v7 B stream Reuters seed=1 DC-default request=100
+v7 B stream Reuters seed=3 Q-default request=100
+v7 B stream Reuters seed=3 Q-default request=125
+v7 B stream Reuters seed=3 Q-default request=150
+v7 B stream Reuters seed=3 Q-default request=175
+v7 B stream Reuters seed=3 Q-default request=200
+v7 B complete Reuters seed=3 Q-default
+v7 B stream Reuters seed=2 DC-default request=75
+v7 B stream Reuters seed=4 Q-default request=25
+v7 B stream Reuters seed=4 Q-default request=50
+v7 B stream Reuters seed=1 DC-default request=125
+v7 B stream Reuters seed=4 Q-default request=75
+v7 B stream Reuters seed=4 Q-default request=100
+v7 B stream Reuters seed=4 Q-default request=125
+v7 B stream Reuters seed=4 Q-default request=150
+v7 B stream Reuters seed=4 Q-default request=175
+v7 B stream Reuters seed=4 Q-default request=200
+v7 B complete Reuters seed=4 Q-default
+v7 B stream Reuters seed=1 DC-default request=150
+v7 B stream Reuters seed=2 DC-default request=100
+v7 B stream Reuters seed=3 DC-default request=25
+v7 B stream Reuters seed=1 DC-default request=175
+v7 B stream Reuters seed=2 DC-default request=125
+v7 B stream Reuters seed=3 DC-default request=50
+v7 B stream Reuters seed=2 DC-default request=150
+v7 B stream Reuters seed=1 DC-default request=200
+v7 B complete Reuters seed=1 DC-default
+v7 B stream Reuters seed=3 DC-default request=75
+v7 B stream Reuters seed=4 DC-default request=25
+v7 B stream Reuters seed=2 DC-default request=175
+v7 B stream Reuters seed=4 DC-default request=50
+v7 B stream Reuters seed=3 DC-default request=100
+v7 B stream Reuters seed=2 DC-default request=200
+v7 B complete Reuters seed=2 DC-default
+v7 B stream Reuters seed=4 DC-default request=75
+v7 B stream Reuters seed=3 DC-default request=125
+v7 B stream Reuters seed=3 DC-default request=150
+v7 B stream Reuters seed=4 DC-default request=100
+v7 B stream Reuters seed=3 DC-default request=175
+v7 B stream Reuters seed=4 DC-default request=125
+v7 B stream Reuters seed=4 DC-default request=150
+v7 B stream Reuters seed=3 DC-default request=200
+v7 B complete Reuters seed=3 DC-default
+v7 B stream Reuters seed=4 DC-default request=175
+v7 B stream Reuters seed=4 DC-default request=200
+v7 B complete Reuters seed=4 DC-default
+v7 B refit block Reuters seed=0 NONPRIVATE-FRESH block=2 complete
+v7 B refit block Reuters seed=0 NONPRIVATE-FRESH block=3 complete
+v7 B refit block Reuters seed=0 NONPRIVATE-FRESH block=4 complete
+v7 B refit block Reuters seed=0 NONPRIVATE-FRESH block=5 complete
+v7 B refit block Reuters seed=1 NONPRIVATE-FRESH block=2 complete
+v7 B refit block Reuters seed=1 NONPRIVATE-FRESH block=3 complete
+v7 B refit block Reuters seed=1 NONPRIVATE-FRESH block=4 complete
+v7 B refit block Reuters seed=1 NONPRIVATE-FRESH block=5 complete
+v7 B refit block Reuters seed=2 NONPRIVATE-FRESH block=2 complete
+v7 B refit block Reuters seed=2 NONPRIVATE-FRESH block=3 complete
+v7 B refit block Reuters seed=2 NONPRIVATE-FRESH block=4 complete
+v7 B refit block Reuters seed=2 NONPRIVATE-FRESH block=5 complete
+v7 B refit block Reuters seed=3 NONPRIVATE-FRESH block=2 complete
+v7 B refit block Reuters seed=3 NONPRIVATE-FRESH block=3 complete
+v7 B refit block Reuters seed=3 NONPRIVATE-FRESH block=4 complete
+v7 B refit block Reuters seed=3 NONPRIVATE-FRESH block=5 complete
+v7 B refit block Reuters seed=4 NONPRIVATE-FRESH block=2 complete
+v7 B stream Reuters seed=0 RESERVOIR-DI request=25
+v7 B stream Reuters seed=0 RESERVOIR-DI request=50
+v7 B stream Reuters seed=0 RESERVOIR-DI request=75
+v7 B stream Reuters seed=0 RESERVOIR-DI request=100
+v7 B stream Reuters seed=0 RESERVOIR-DI request=125
+v7 B stream Reuters seed=0 RESERVOIR-DI request=150
+v7 B stream Reuters seed=0 RESERVOIR-DI request=175
+v7 B stream Reuters seed=0 RESERVOIR-DI request=200
+v7 B complete Reuters seed=0 RESERVOIR-DI
+v7 B stream Reuters seed=0 RESERVOIR-PUBLIC request=25
+v7 B stream Reuters seed=0 RESERVOIR-PUBLIC request=50
+v7 B stream Reuters seed=0 RESERVOIR-PUBLIC request=75
+v7 B stream Reuters seed=0 RESERVOIR-PUBLIC request=100
+v7 B stream Reuters seed=0 RESERVOIR-PUBLIC request=125
+v7 B stream Reuters seed=0 RESERVOIR-PUBLIC request=150
+v7 B stream Reuters seed=0 RESERVOIR-PUBLIC request=175
+v7 B stream Reuters seed=0 RESERVOIR-PUBLIC request=200
+v7 B complete Reuters seed=0 RESERVOIR-PUBLIC
+v7 B stream Reuters seed=1 RESERVOIR-DI request=25
+v7 B stream Reuters seed=1 RESERVOIR-DI request=50
+v7 B stream Reuters seed=1 RESERVOIR-DI request=75
+v7 B stream Reuters seed=1 RESERVOIR-DI request=100
+v7 B stream Reuters seed=1 RESERVOIR-DI request=125
+v7 B stream Reuters seed=1 RESERVOIR-DI request=150
+v7 B stream Reuters seed=1 RESERVOIR-DI request=175
+v7 B stream Reuters seed=1 RESERVOIR-DI request=200
+v7 B complete Reuters seed=1 RESERVOIR-DI
+v7 B stream Reuters seed=1 RESERVOIR-PUBLIC request=25
+v7 B stream Reuters seed=1 RESERVOIR-PUBLIC request=50
+v7 B stream Reuters seed=1 RESERVOIR-PUBLIC request=75
+v7 B stream Reuters seed=1 RESERVOIR-PUBLIC request=100
+v7 B stream Reuters seed=1 RESERVOIR-PUBLIC request=125
+v7 B refit block Reuters seed=4 NONPRIVATE-FRESH block=3 complete
+v7 B stream Reuters seed=1 RESERVOIR-PUBLIC request=150
+v7 B stream Reuters seed=2 RESERVOIR-DI request=25
+v7 B stream Reuters seed=1 RESERVOIR-PUBLIC request=175
+v7 B stream Reuters seed=2 RESERVOIR-DI request=50
+v7 B stream Reuters seed=1 RESERVOIR-PUBLIC request=200
+v7 B complete Reuters seed=1 RESERVOIR-PUBLIC
+v7 B stream Reuters seed=2 RESERVOIR-DI request=75
+v7 B stream Reuters seed=2 RESERVOIR-DI request=100
+v7 B stream Reuters seed=2 RESERVOIR-PUBLIC request=25
+v7 B stream Reuters seed=2 RESERVOIR-PUBLIC request=50
+v7 B stream Reuters seed=2 RESERVOIR-DI request=125
+v7 B stream Reuters seed=2 RESERVOIR-PUBLIC request=75
+v7 B stream Reuters seed=2 RESERVOIR-DI request=150
+v7 B stream Reuters seed=2 RESERVOIR-PUBLIC request=100
+v7 B stream Reuters seed=2 RESERVOIR-DI request=175
+v7 B stream Reuters seed=2 RESERVOIR-PUBLIC request=125
+v7 B stream Reuters seed=2 RESERVOIR-DI request=200
+v7 B complete Reuters seed=2 RESERVOIR-DI
+v7 B stream Reuters seed=2 RESERVOIR-PUBLIC request=150
+v7 B stream Reuters seed=3 RESERVOIR-DI request=25
+v7 B stream Reuters seed=3 RESERVOIR-DI request=50
+v7 B stream Reuters seed=2 RESERVOIR-PUBLIC request=175
+v7 B stream Reuters seed=3 RESERVOIR-DI request=75
+v7 B stream Reuters seed=2 RESERVOIR-PUBLIC request=200
+v7 B complete Reuters seed=2 RESERVOIR-PUBLIC
+v7 B stream Reuters seed=3 RESERVOIR-DI request=100
+v7 B stream Reuters seed=3 RESERVOIR-PUBLIC request=25
+v7 B stream Reuters seed=3 RESERVOIR-PUBLIC request=50
+v7 B stream Reuters seed=3 RESERVOIR-DI request=125
+v7 B stream Reuters seed=3 RESERVOIR-PUBLIC request=75
+v7 B stream Reuters seed=3 RESERVOIR-DI request=150
+v7 B stream Reuters seed=3 RESERVOIR-PUBLIC request=100
+v7 B stream Reuters seed=3 RESERVOIR-DI request=175
+v7 B stream Reuters seed=3 RESERVOIR-PUBLIC request=125
+v7 B stream Reuters seed=3 RESERVOIR-DI request=200
+v7 B complete Reuters seed=3 RESERVOIR-DI
+v7 B stream Reuters seed=3 RESERVOIR-PUBLIC request=150
+v7 B stream Reuters seed=4 RESERVOIR-DI request=25
+v7 B stream Reuters seed=4 RESERVOIR-DI request=50
+v7 B stream Reuters seed=3 RESERVOIR-PUBLIC request=175
+v7 B stream Reuters seed=4 RESERVOIR-DI request=75
+v7 B stream Reuters seed=3 RESERVOIR-PUBLIC request=200
+v7 B complete Reuters seed=3 RESERVOIR-PUBLIC
+v7 B stream Reuters seed=4 RESERVOIR-DI request=100
+v7 B stream Reuters seed=4 RESERVOIR-PUBLIC request=25
+v7 B stream Reuters seed=4 RESERVOIR-DI request=125
+v7 B stream Reuters seed=4 RESERVOIR-PUBLIC request=50
+v7 B stream Reuters seed=4 RESERVOIR-DI request=150
+v7 B stream Reuters seed=4 RESERVOIR-DI request=175
+v7 B stream Reuters seed=4 RESERVOIR-PUBLIC request=75
+v7 B stream Reuters seed=4 RESERVOIR-DI request=200
+v7 B complete Reuters seed=4 RESERVOIR-DI
+v7 B stream Reuters seed=4 RESERVOIR-PUBLIC request=100
+v7 B stream Reuters seed=4 RESERVOIR-PUBLIC request=125
+v7 B stream Reuters seed=4 RESERVOIR-PUBLIC request=150
+v7 B stream Reuters seed=4 RESERVOIR-PUBLIC request=175
+v7 B stream Reuters seed=4 RESERVOIR-PUBLIC request=200
+v7 B complete Reuters seed=4 RESERVOIR-PUBLIC
+v7 B stream Handwritten seed=0 DC-default request=25
+v7 B stream Handwritten seed=0 Q-default request=25
+v7 B refit block Reuters seed=4 NONPRIVATE-FRESH block=4 complete
+v7 B stream Handwritten seed=0 DC-default request=50
+v7 B stream Handwritten seed=0 Q-default request=50
+v7 B stream Handwritten seed=0 DC-default request=75
+v7 B stream Handwritten seed=0 Q-default request=75
+v7 B stream Handwritten seed=0 DC-default request=100
+v7 B stream Handwritten seed=0 Q-default request=100
+v7 B stream Handwritten seed=0 DC-default request=125
+v7 B stream Handwritten seed=1 Q-default request=25
+v7 B refit block Reuters seed=4 NONPRIVATE-FRESH block=5 complete
+v7 B stream Handwritten seed=0 DC-default request=150
+v7 B stream Handwritten seed=0 Q-default request=125
+v7 B stream Handwritten seed=1 Q-default request=50
+v7 B stream Handwritten seed=0 DC-default request=175
+v7 B stream Handwritten seed=0 Q-default request=150
+v7 B stream Handwritten seed=1 Q-default request=75
+v7 B stream Handwritten seed=0 DC-default request=200
+v7 B complete Handwritten seed=0 DC-default
+v7 B stream Handwritten seed=1 DC-default request=25
+v7 B stream Handwritten seed=0 Q-default request=175
+v7 B stream Handwritten seed=1 Q-default request=100
+v7 B stream Handwritten seed=1 DC-default request=50
+v7 B stream Handwritten seed=0 Q-default request=200
+v7 B complete Handwritten seed=0 Q-default
+v7 B stream Handwritten seed=1 Q-default request=125
+v7 B stream Handwritten seed=1 DC-default request=75
+v7 B stream Handwritten seed=1 Q-default request=150
+v7 B stream Handwritten seed=1 DC-default request=100
+v7 B stream Handwritten seed=2 Q-default request=25
+v7 B stream Handwritten seed=1 Q-default request=175
+v7 B stream Handwritten seed=1 DC-default request=125
+v7 B stream Handwritten seed=2 DC-default request=25
+v7 B stream Handwritten seed=2 Q-default request=50
+v7 B stream Handwritten seed=1 Q-default request=200
+v7 B complete Handwritten seed=1 Q-default
+v7 B stream Handwritten seed=1 DC-default request=150
+v7 B stream Handwritten seed=2 DC-default request=50
+v7 B stream Handwritten seed=2 Q-default request=75
+v7 B stream Handwritten seed=1 DC-default request=175
+v7 B stream Handwritten seed=2 DC-default request=75
+v7 B stream Handwritten seed=2 Q-default request=100
+v7 B stream Handwritten seed=1 DC-default request=200
+v7 B complete Handwritten seed=1 DC-default
+v7 B stream Handwritten seed=2 DC-default request=100
+v7 B stream Handwritten seed=2 Q-default request=125
+v7 B stream Handwritten seed=2 DC-default request=125
+v7 B stream Handwritten seed=3 Q-default request=25
+v7 B stream Handwritten seed=2 DC-default request=150
+v7 B stream Handwritten seed=2 Q-default request=150
+v7 B stream Handwritten seed=3 Q-default request=50
+v7 B stream Handwritten seed=3 DC-default request=25
+v7 B stream Handwritten seed=2 DC-default request=175
+v7 B stream Handwritten seed=2 Q-default request=175
+v7 B stream Handwritten seed=3 Q-default request=75
+v7 B stream Handwritten seed=3 DC-default request=50
+v7 B stream Handwritten seed=2 DC-default request=200
+v7 B complete Handwritten seed=2 DC-default
+v7 B stream Handwritten seed=2 Q-default request=200
+v7 B complete Handwritten seed=2 Q-default
+v7 B stream Handwritten seed=3 Q-default request=100
+v7 B stream Handwritten seed=3 DC-default request=75
+v7 B stream Handwritten seed=3 Q-default request=125
+v7 B stream Handwritten seed=3 DC-default request=100
+v7 B stream Handwritten seed=3 DC-default request=125
+v7 B stream Handwritten seed=3 Q-default request=150
+v7 B stream Handwritten seed=4 DC-default request=25
+v7 B stream Handwritten seed=4 Q-default request=25
+v7 B stream Handwritten seed=3 DC-default request=150
+v7 B stream Handwritten seed=3 Q-default request=175
+v7 B stream Handwritten seed=4 DC-default request=50
+v7 B stream Handwritten seed=3 DC-default request=175
+v7 B stream Handwritten seed=4 Q-default request=50
+v7 B stream Handwritten seed=3 Q-default request=200
+v7 B complete Handwritten seed=3 Q-default
+v7 B stream Handwritten seed=4 DC-default request=75
+v7 B stream Handwritten seed=3 DC-default request=200
+v7 B complete Handwritten seed=3 DC-default
+v7 B stream Handwritten seed=4 Q-default request=75
+v7 B stream Handwritten seed=4 DC-default request=100
+v7 B stream Handwritten seed=4 Q-default request=100
+v7 B stream Handwritten seed=4 DC-default request=125
+v7 B stream Handwritten seed=4 DC-default request=150
+v7 B stream Handwritten seed=4 Q-default request=125
+v7 B stream Handwritten seed=4 DC-default request=175
+v7 B stream MNIST-10k seed=0 DC-default request=25
+v7 B stream Handwritten seed=4 Q-default request=150
+v7 B stream Handwritten seed=4 DC-default request=200
+v7 B complete Handwritten seed=4 DC-default
+v7 B stream MNIST-10k seed=0 DC-default request=50
+v7 B stream Handwritten seed=4 Q-default request=175
+v7 B stream MNIST-10k seed=0 Q-default request=25
+v7 B stream MNIST-10k seed=0 DC-default request=75
+v7 B stream Handwritten seed=4 Q-default request=200
+v7 B complete Handwritten seed=4 Q-default
+v7 B stream MNIST-10k seed=0 DC-default request=100
+v7 B stream MNIST-10k seed=0 Q-default request=50
+v7 B stream MNIST-10k seed=0 DC-default request=125
+v7 B stream MNIST-10k seed=0 Q-default request=75
+v7 B stream MNIST-10k seed=0 DC-default request=150
+v7 B stream MNIST-10k seed=1 DC-default request=25
+v7 B stream MNIST-10k seed=1 Q-default request=25
+v7 B stream MNIST-10k seed=0 DC-default request=175
+v7 B stream MNIST-10k seed=1 DC-default request=50
+v7 B stream MNIST-10k seed=0 Q-default request=100
+v7 B stream MNIST-10k seed=1 DC-default request=75
+v7 B stream MNIST-10k seed=0 DC-default request=200
+v7 B complete MNIST-10k seed=0 DC-default
+v7 B stream MNIST-10k seed=1 Q-default request=50
+v7 B stream MNIST-10k seed=1 DC-default request=100
+v7 B stream MNIST-10k seed=0 Q-default request=125
+v7 B stream MNIST-10k seed=1 DC-default request=125
+v7 B stream MNIST-10k seed=1 Q-default request=75
+v7 B stream MNIST-10k seed=0 Q-default request=150
+v7 B stream MNIST-10k seed=1 DC-default request=150
+v7 B stream MNIST-10k seed=1 Q-default request=100
+v7 B stream MNIST-10k seed=1 DC-default request=175
+v7 B stream MNIST-10k seed=0 Q-default request=175
+v7 B stream MNIST-10k seed=1 DC-default request=200
+v7 B complete MNIST-10k seed=1 DC-default
+v7 B stream MNIST-10k seed=2 Q-default request=25
+v7 B stream MNIST-10k seed=1 Q-default request=125
+v7 B stream MNIST-10k seed=0 Q-default request=200
+v7 B complete MNIST-10k seed=0 Q-default
+v7 B stream MNIST-10k seed=2 Q-default request=50
+v7 B stream MNIST-10k seed=1 Q-default request=150
+v7 B stream MNIST-10k seed=2 DC-default request=25
+v7 B stream MNIST-10k seed=2 Q-default request=75
+v7 B stream MNIST-10k seed=1 Q-default request=175
+v7 B stream MNIST-10k seed=2 DC-default request=50
+v7 B stream MNIST-10k seed=2 DC-default request=75
+v7 B stream MNIST-10k seed=2 Q-default request=100
+v7 B stream MNIST-10k seed=1 Q-default request=200
+v7 B complete MNIST-10k seed=1 Q-default
+v7 B stream MNIST-10k seed=2 DC-default request=100
+v7 B stream MNIST-10k seed=3 Q-default request=25
+v7 B stream MNIST-10k seed=2 Q-default request=125
+v7 B stream MNIST-10k seed=2 DC-default request=125
+v7 B stream MNIST-10k seed=3 Q-default request=50
+v7 B stream MNIST-10k seed=2 DC-default request=150
+v7 B stream MNIST-10k seed=3 DC-default request=25
+v7 B stream MNIST-10k seed=2 Q-default request=150
+v7 B stream MNIST-10k seed=2 DC-default request=175
+v7 B stream MNIST-10k seed=3 DC-default request=50
+v7 B stream MNIST-10k seed=3 Q-default request=75
+v7 B stream MNIST-10k seed=2 DC-default request=200
+v7 B complete MNIST-10k seed=2 DC-default
+v7 B stream MNIST-10k seed=2 Q-default request=175
+v7 B stream MNIST-10k seed=3 DC-default request=75
+v7 B stream MNIST-10k seed=3 DC-default request=100
+v7 B stream MNIST-10k seed=3 Q-default request=100
+v7 B stream MNIST-10k seed=2 Q-default request=200
+v7 B complete MNIST-10k seed=2 Q-default
+v7 B stream MNIST-10k seed=3 DC-default request=125
+v7 B stream MNIST-10k seed=3 Q-default request=125
+v7 B stream MNIST-10k seed=3 DC-default request=150
+v7 B stream MNIST-10k seed=3 DC-default request=175
+v7 B stream MNIST-10k seed=3 Q-default request=150
+v7 B stream MNIST-10k seed=4 DC-default request=25
+v7 B stream MNIST-10k seed=4 Q-default request=25
+v7 B stream MNIST-10k seed=3 DC-default request=200
+v7 B complete MNIST-10k seed=3 DC-default
+v7 B stream MNIST-10k seed=4 DC-default request=50
+v7 B stream MNIST-10k seed=3 Q-default request=175
+v7 B stream MNIST-10k seed=4 DC-default request=75
+v7 B stream MNIST-10k seed=4 Q-default request=50
+v7 B stream MNIST-10k seed=4 DC-default request=100
+v7 B stream MNIST-10k seed=3 Q-default request=200
+v7 B complete MNIST-10k seed=3 Q-default
+v7 B stream MNIST-10k seed=4 Q-default request=75
+v7 B stream MNIST-10k seed=4 DC-default request=125
+v7 B stream MNIST-10k seed=4 DC-default request=150
+v7 B stream MNIST-10k seed=4 Q-default request=100
+v7 B stream MNIST-10k seed=4 DC-default request=175
+v7 B stream MNIST-10k seed=4 Q-default request=125
+v7 B stream MNIST-10k seed=4 DC-default request=200
+v7 B complete MNIST-10k seed=4 DC-default
+v7 B refit block Handwritten seed=0 NONPRIVATE-FRESH block=2 complete
+v7 B stream MNIST-10k seed=4 Q-default request=150
+v7 B refit block Handwritten seed=0 NONPRIVATE-FRESH block=3 complete
+v7 B stream MNIST-10k seed=4 Q-default request=175
+v7 B stream MNIST-10k seed=4 Q-default request=200
+v7 B complete MNIST-10k seed=4 Q-default
+v7 B refit block Handwritten seed=0 NONPRIVATE-FRESH block=5 complete
+v7 B refit block Handwritten seed=0 NONPRIVATE-FRESH block=4 complete
+v7 B refit block Handwritten seed=1 NONPRIVATE-FRESH block=2 complete
+v7 B refit block Handwritten seed=1 NONPRIVATE-FRESH block=3 complete
+v7 B refit block Handwritten seed=1 NONPRIVATE-FRESH block=5 complete
+v7 B refit block Handwritten seed=1 NONPRIVATE-FRESH block=4 complete
+v7 B refit block Handwritten seed=2 NONPRIVATE-FRESH block=2 complete
+v7 B refit block Handwritten seed=2 NONPRIVATE-FRESH block=3 complete
+v7 B refit block Handwritten seed=2 NONPRIVATE-FRESH block=5 complete
+v7 B refit block Handwritten seed=2 NONPRIVATE-FRESH block=4 complete
+v7 B refit block Handwritten seed=3 NONPRIVATE-FRESH block=2 complete
+v7 B refit block Handwritten seed=3 NONPRIVATE-FRESH block=3 complete
+v7 B refit block Handwritten seed=3 NONPRIVATE-FRESH block=5 complete
+v7 B refit block Handwritten seed=3 NONPRIVATE-FRESH block=4 complete
+v7 B refit block Handwritten seed=4 NONPRIVATE-FRESH block=2 complete
+v7 B refit block Handwritten seed=4 NONPRIVATE-FRESH block=3 complete
+v7 B refit block Handwritten seed=4 NONPRIVATE-FRESH block=5 complete
+v7 B refit block Handwritten seed=4 NONPRIVATE-FRESH block=4 complete
+v7 B stream Handwritten seed=0 RESERVOIR-DI request=25
+v7 B stream Handwritten seed=0 RESERVOIR-PUBLIC request=25
+v7 B stream Handwritten seed=1 RESERVOIR-PUBLIC request=25
+v7 B stream Handwritten seed=1 RESERVOIR-DI request=25
+v7 B stream Handwritten seed=0 RESERVOIR-DI request=50
+v7 B stream Handwritten seed=0 RESERVOIR-PUBLIC request=50
+v7 B stream Handwritten seed=1 RESERVOIR-PUBLIC request=50
+v7 B stream Handwritten seed=1 RESERVOIR-DI request=50
+v7 B stream Handwritten seed=0 RESERVOIR-DI request=75
+v7 B stream Handwritten seed=0 RESERVOIR-PUBLIC request=75
+v7 B stream Handwritten seed=1 RESERVOIR-PUBLIC request=75
+v7 B stream Handwritten seed=1 RESERVOIR-DI request=75
+v7 B stream Handwritten seed=0 RESERVOIR-DI request=100
+v7 B stream Handwritten seed=0 RESERVOIR-PUBLIC request=100
+v7 B stream Handwritten seed=1 RESERVOIR-PUBLIC request=100
+v7 B stream Handwritten seed=1 RESERVOIR-DI request=100
+v7 B stream Handwritten seed=0 RESERVOIR-DI request=125
+v7 B stream Handwritten seed=0 RESERVOIR-PUBLIC request=125
+v7 B stream Handwritten seed=1 RESERVOIR-PUBLIC request=125
+v7 B stream Handwritten seed=1 RESERVOIR-DI request=125
+v7 B stream Handwritten seed=0 RESERVOIR-DI request=150
+v7 B stream Handwritten seed=0 RESERVOIR-PUBLIC request=150
+v7 B stream Handwritten seed=1 RESERVOIR-PUBLIC request=150
+v7 B stream Handwritten seed=1 RESERVOIR-DI request=150
+v7 B stream Handwritten seed=0 RESERVOIR-DI request=175
+v7 B stream Handwritten seed=0 RESERVOIR-PUBLIC request=175
+v7 B stream Handwritten seed=1 RESERVOIR-PUBLIC request=175
+v7 B stream Handwritten seed=1 RESERVOIR-DI request=175
+v7 B stream Handwritten seed=0 RESERVOIR-DI request=200
+v7 B complete Handwritten seed=0 RESERVOIR-DI
+v7 B stream Handwritten seed=0 RESERVOIR-PUBLIC request=200
+v7 B complete Handwritten seed=0 RESERVOIR-PUBLIC
+v7 B stream Handwritten seed=1 RESERVOIR-PUBLIC request=200
+v7 B complete Handwritten seed=1 RESERVOIR-PUBLIC
+v7 B stream Handwritten seed=1 RESERVOIR-DI request=200
+v7 B complete Handwritten seed=1 RESERVOIR-DI
+v7 B stream Handwritten seed=2 RESERVOIR-DI request=25
+v7 B stream Handwritten seed=2 RESERVOIR-PUBLIC request=25
+v7 B stream Handwritten seed=3 RESERVOIR-DI request=25
+v7 B stream Handwritten seed=3 RESERVOIR-PUBLIC request=25
+v7 B stream Handwritten seed=2 RESERVOIR-DI request=50
+v7 B stream Handwritten seed=2 RESERVOIR-PUBLIC request=50
+v7 B stream Handwritten seed=3 RESERVOIR-DI request=50
+v7 B stream Handwritten seed=3 RESERVOIR-PUBLIC request=50
+v7 B stream Handwritten seed=2 RESERVOIR-DI request=75
+v7 B stream Handwritten seed=2 RESERVOIR-PUBLIC request=75
+v7 B stream Handwritten seed=3 RESERVOIR-DI request=75
+v7 B stream Handwritten seed=3 RESERVOIR-PUBLIC request=75
+v7 B stream Handwritten seed=2 RESERVOIR-DI request=100
+v7 B stream Handwritten seed=2 RESERVOIR-PUBLIC request=100
+v7 B stream Handwritten seed=3 RESERVOIR-DI request=100
+v7 B stream Handwritten seed=3 RESERVOIR-PUBLIC request=100
+v7 B stream Handwritten seed=2 RESERVOIR-DI request=125
+v7 B stream Handwritten seed=2 RESERVOIR-PUBLIC request=125
+v7 B stream Handwritten seed=3 RESERVOIR-DI request=125
+v7 B stream Handwritten seed=3 RESERVOIR-PUBLIC request=125
+v7 B stream Handwritten seed=2 RESERVOIR-DI request=150
+v7 B stream Handwritten seed=2 RESERVOIR-PUBLIC request=150
+v7 B stream Handwritten seed=3 RESERVOIR-DI request=150
+v7 B stream Handwritten seed=3 RESERVOIR-PUBLIC request=150
+v7 B stream Handwritten seed=2 RESERVOIR-DI request=175
+v7 B stream Handwritten seed=2 RESERVOIR-PUBLIC request=175
+v7 B stream Handwritten seed=3 RESERVOIR-DI request=175
+v7 B stream Handwritten seed=3 RESERVOIR-PUBLIC request=175
+v7 B stream Handwritten seed=2 RESERVOIR-DI request=200
+v7 B complete Handwritten seed=2 RESERVOIR-DI
+v7 B stream Handwritten seed=2 RESERVOIR-PUBLIC request=200
+v7 B complete Handwritten seed=2 RESERVOIR-PUBLIC
+v7 B stream Handwritten seed=3 RESERVOIR-DI request=200
+v7 B complete Handwritten seed=3 RESERVOIR-DI
+v7 B stream Handwritten seed=3 RESERVOIR-PUBLIC request=200
+v7 B complete Handwritten seed=3 RESERVOIR-PUBLIC
+v7 B stream Handwritten seed=4 RESERVOIR-DI request=25
+v7 B stream Handwritten seed=4 RESERVOIR-PUBLIC request=25
+v7 B stream Handwritten seed=4 RESERVOIR-DI request=50
+v7 B refit block MNIST-10k seed=0 NONPRIVATE-FRESH block=2 complete
+v7 B stream Handwritten seed=4 RESERVOIR-PUBLIC request=50
+v7 B refit block MNIST-10k seed=0 NONPRIVATE-FRESH block=3 complete
+v7 B stream Handwritten seed=4 RESERVOIR-DI request=75
+v7 B stream Handwritten seed=4 RESERVOIR-PUBLIC request=75
+v7 B refit block MNIST-10k seed=0 NONPRIVATE-FRESH block=4 complete
+v7 B refit block MNIST-10k seed=0 NONPRIVATE-FRESH block=5 complete
+v7 B stream Handwritten seed=4 RESERVOIR-DI request=100
+v7 B stream Handwritten seed=4 RESERVOIR-PUBLIC request=100
+v7 B stream Handwritten seed=4 RESERVOIR-DI request=125
+v7 B stream Handwritten seed=4 RESERVOIR-PUBLIC request=125
+v7 B refit block MNIST-10k seed=1 NONPRIVATE-FRESH block=2 complete
+v7 B refit block MNIST-10k seed=1 NONPRIVATE-FRESH block=3 complete
+v7 B stream Handwritten seed=4 RESERVOIR-DI request=150
+v7 B stream Handwritten seed=4 RESERVOIR-PUBLIC request=150
+v7 B refit block MNIST-10k seed=1 NONPRIVATE-FRESH block=5 complete
+v7 B refit block MNIST-10k seed=1 NONPRIVATE-FRESH block=4 complete
+v7 B stream Handwritten seed=4 RESERVOIR-DI request=175
+v7 B stream Handwritten seed=4 RESERVOIR-PUBLIC request=175
+v7 B stream Handwritten seed=4 RESERVOIR-DI request=200
+v7 B complete Handwritten seed=4 RESERVOIR-DI
+v7 B refit block MNIST-10k seed=2 NONPRIVATE-FRESH block=2 complete
+v7 B refit block MNIST-10k seed=2 NONPRIVATE-FRESH block=3 complete
+v7 B stream Handwritten seed=4 RESERVOIR-PUBLIC request=200
+v7 B complete Handwritten seed=4 RESERVOIR-PUBLIC
+v7 B refit block MNIST-10k seed=2 NONPRIVATE-FRESH block=4 complete
+v7 B refit block MNIST-10k seed=2 NONPRIVATE-FRESH block=5 complete
+v7 B refit block MNIST-10k seed=3 NONPRIVATE-FRESH block=2 complete
+v7 B refit block MNIST-10k seed=3 NONPRIVATE-FRESH block=3 complete
+v7 B refit block MNIST-10k seed=3 NONPRIVATE-FRESH block=4 complete
+v7 B refit block MNIST-10k seed=3 NONPRIVATE-FRESH block=5 complete
+v7 B refit block MNIST-10k seed=4 NONPRIVATE-FRESH block=2 complete
+v7 B refit block MNIST-10k seed=4 NONPRIVATE-FRESH block=3 complete
+v7 B refit block MNIST-10k seed=4 NONPRIVATE-FRESH block=4 complete
+v7 B refit block MNIST-10k seed=4 NONPRIVATE-FRESH block=5 complete
+v7 B refit block Reuters seed=0 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block Reuters seed=0 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block Reuters seed=0 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block Reuters seed=0 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block Reuters seed=1 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block Reuters seed=1 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block Reuters seed=1 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block Reuters seed=1 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block Reuters seed=2 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block Reuters seed=2 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block Reuters seed=2 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block Reuters seed=2 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block Reuters seed=3 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block Reuters seed=3 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block Reuters seed=3 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block Reuters seed=3 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block Reuters seed=4 NONPRIVATE-MATCHED block=2 complete
+v7 B stream MNIST-10k seed=0 RESERVOIR-DI request=25
+v7 B stream MNIST-10k seed=0 RESERVOIR-DI request=50
+v7 B stream MNIST-10k seed=0 RESERVOIR-DI request=75
+v7 B stream MNIST-10k seed=0 RESERVOIR-DI request=100
+v7 B stream MNIST-10k seed=0 RESERVOIR-DI request=125
+v7 B refit block Reuters seed=4 NONPRIVATE-MATCHED block=3 complete
+v7 B stream MNIST-10k seed=0 RESERVOIR-DI request=150
+v7 B stream MNIST-10k seed=0 RESERVOIR-DI request=175
+v7 B stream MNIST-10k seed=0 RESERVOIR-PUBLIC request=25
+v7 B stream MNIST-10k seed=0 RESERVOIR-DI request=200
+v7 B complete MNIST-10k seed=0 RESERVOIR-DI
+v7 B stream MNIST-10k seed=0 RESERVOIR-PUBLIC request=50
+v7 B stream MNIST-10k seed=1 RESERVOIR-DI request=25
+v7 B stream MNIST-10k seed=1 RESERVOIR-DI request=50
+v7 B stream MNIST-10k seed=0 RESERVOIR-PUBLIC request=75
+v7 B stream MNIST-10k seed=1 RESERVOIR-DI request=75
+v7 B stream MNIST-10k seed=0 RESERVOIR-PUBLIC request=100
+v7 B stream MNIST-10k seed=0 RESERVOIR-PUBLIC request=125
+v7 B stream MNIST-10k seed=1 RESERVOIR-DI request=100
+v7 B stream MNIST-10k seed=0 RESERVOIR-PUBLIC request=150
+v7 B stream MNIST-10k seed=0 RESERVOIR-PUBLIC request=175
+v7 B stream MNIST-10k seed=1 RESERVOIR-DI request=125
+v7 B stream MNIST-10k seed=0 RESERVOIR-PUBLIC request=200
+v7 B complete MNIST-10k seed=0 RESERVOIR-PUBLIC
+v7 B stream MNIST-10k seed=1 RESERVOIR-PUBLIC request=25
+v7 B stream MNIST-10k seed=1 RESERVOIR-DI request=150
+v7 B stream MNIST-10k seed=1 RESERVOIR-DI request=175
+v7 B stream MNIST-10k seed=1 RESERVOIR-PUBLIC request=50
+v7 B stream MNIST-10k seed=1 RESERVOIR-DI request=200
+v7 B complete MNIST-10k seed=1 RESERVOIR-DI
+v7 B stream MNIST-10k seed=1 RESERVOIR-PUBLIC request=75
+v7 B stream MNIST-10k seed=2 RESERVOIR-DI request=25
+v7 B stream MNIST-10k seed=1 RESERVOIR-PUBLIC request=100
+v7 B stream MNIST-10k seed=1 RESERVOIR-PUBLIC request=125
+v7 B stream MNIST-10k seed=2 RESERVOIR-DI request=50
+v7 B stream MNIST-10k seed=2 RESERVOIR-DI request=75
+v7 B stream MNIST-10k seed=1 RESERVOIR-PUBLIC request=150
+v7 B stream MNIST-10k seed=1 RESERVOIR-PUBLIC request=175
+v7 B stream MNIST-10k seed=2 RESERVOIR-DI request=100
+v7 B stream MNIST-10k seed=1 RESERVOIR-PUBLIC request=200
+v7 B complete MNIST-10k seed=1 RESERVOIR-PUBLIC
+v7 B stream MNIST-10k seed=2 RESERVOIR-DI request=125
+v7 B stream MNIST-10k seed=2 RESERVOIR-DI request=150
+v7 B stream MNIST-10k seed=2 RESERVOIR-PUBLIC request=25
+v7 B stream MNIST-10k seed=2 RESERVOIR-DI request=175
+v7 B refit block Reuters seed=4 NONPRIVATE-MATCHED block=4 complete
+v7 B stream MNIST-10k seed=2 RESERVOIR-DI request=200
+v7 B complete MNIST-10k seed=2 RESERVOIR-DI
+v7 B refit block Reuters seed=4 NONPRIVATE-MATCHED block=5 complete
+v7 B stream MNIST-10k seed=3 RESERVOIR-DI request=25
+v7 B stream MNIST-10k seed=2 RESERVOIR-PUBLIC request=50
+v7 B stream MNIST-10k seed=3 RESERVOIR-PUBLIC request=25
+v7 B stream MNIST-10k seed=3 RESERVOIR-DI request=50
+v7 B stream MNIST-10k seed=4 RESERVOIR-DI request=25
+v7 B stream MNIST-10k seed=2 RESERVOIR-PUBLIC request=75
+v7 B stream MNIST-10k seed=3 RESERVOIR-PUBLIC request=50
+v7 B stream MNIST-10k seed=3 RESERVOIR-DI request=75
+v7 B stream MNIST-10k seed=4 RESERVOIR-DI request=50
+v7 B stream MNIST-10k seed=3 RESERVOIR-PUBLIC request=75
+v7 B stream MNIST-10k seed=2 RESERVOIR-PUBLIC request=100
+v7 B stream MNIST-10k seed=3 RESERVOIR-DI request=100
+v7 B stream MNIST-10k seed=4 RESERVOIR-DI request=75
+v7 B stream MNIST-10k seed=2 RESERVOIR-PUBLIC request=125
+v7 B stream MNIST-10k seed=3 RESERVOIR-PUBLIC request=100
+v7 B stream MNIST-10k seed=3 RESERVOIR-DI request=125
+v7 B stream MNIST-10k seed=2 RESERVOIR-PUBLIC request=150
+v7 B stream MNIST-10k seed=4 RESERVOIR-DI request=100
+v7 B stream MNIST-10k seed=3 RESERVOIR-PUBLIC request=125
+v7 B stream MNIST-10k seed=2 RESERVOIR-PUBLIC request=175
+v7 B stream MNIST-10k seed=3 RESERVOIR-DI request=150
+v7 B stream MNIST-10k seed=4 RESERVOIR-DI request=125
+v7 B stream MNIST-10k seed=3 RESERVOIR-DI request=175
+v7 B stream MNIST-10k seed=3 RESERVOIR-PUBLIC request=150
+v7 B stream MNIST-10k seed=2 RESERVOIR-PUBLIC request=200
+v7 B complete MNIST-10k seed=2 RESERVOIR-PUBLIC
+v7 B stream MNIST-10k seed=3 RESERVOIR-PUBLIC request=175
+v7 B stream MNIST-10k seed=4 RESERVOIR-DI request=150
+v7 B stream MNIST-10k seed=3 RESERVOIR-DI request=200
+v7 B complete MNIST-10k seed=3 RESERVOIR-DI
+v7 B stream MNIST-10k seed=4 RESERVOIR-PUBLIC request=25
+v7 B stream MNIST-10k seed=3 RESERVOIR-PUBLIC request=200
+v7 B complete MNIST-10k seed=3 RESERVOIR-PUBLIC
+v7 B stream MNIST-10k seed=4 RESERVOIR-DI request=175
+v7 B stream MNIST-10k seed=4 RESERVOIR-PUBLIC request=50
+v7 B stream MNIST-10k seed=4 RESERVOIR-PUBLIC request=75
+v7 B stream MNIST-10k seed=4 RESERVOIR-DI request=200
+v7 B complete MNIST-10k seed=4 RESERVOIR-DI
+v7 B stream MNIST-10k seed=4 RESERVOIR-PUBLIC request=100
+v7 B stream MNIST-10k seed=4 RESERVOIR-PUBLIC request=125
+v7 B stream MNIST-10k seed=4 RESERVOIR-PUBLIC request=150
+v7 B stream MNIST-10k seed=4 RESERVOIR-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=0 PUBLIC request=25
+v7 B stream MNIST-10k seed=4 RESERVOIR-PUBLIC request=200
+v7 B complete MNIST-10k seed=4 RESERVOIR-PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-DI request=25
+v7 B stream NUS-WIDE-OBJ seed=0 PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-DI request=50
+v7 B stream NUS-WIDE-OBJ seed=0 PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-DI request=75
+v7 B stream NUS-WIDE-OBJ seed=0 PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=1 PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-DI request=100
+v7 B stream NUS-WIDE-OBJ seed=0 PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=1 PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-DI request=125
+v7 B stream NUS-WIDE-OBJ seed=0 PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-DI request=150
+v7 B stream NUS-WIDE-OBJ seed=1 PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=0 PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-DI request=175
+v7 B stream NUS-WIDE-OBJ seed=1 PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=0 PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=0 PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-DI request=200
+v7 B complete NUS-WIDE-OBJ seed=0 RANDOM-DI
+v7 B stream NUS-WIDE-OBJ seed=1 PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=0 RANDOM-PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=0 RANDOM-PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=1 PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=1 PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-DI request=25
+v7 B stream NUS-WIDE-OBJ seed=1 PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=1 PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-DI request=50
+v7 B stream NUS-WIDE-OBJ seed=2 PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=2 PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-DI request=75
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-DI request=100
+v7 B stream NUS-WIDE-OBJ seed=2 PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-DI request=25
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-DI request=125
+v7 B stream NUS-WIDE-OBJ seed=2 PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-DI request=50
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-DI request=150
+v7 B stream NUS-WIDE-OBJ seed=2 PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-DI request=75
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-DI request=175
+v7 B stream NUS-WIDE-OBJ seed=2 PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-DI request=100
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-DI request=200
+v7 B complete NUS-WIDE-OBJ seed=1 RANDOM-DI
+v7 B stream NUS-WIDE-OBJ seed=2 PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=1 RANDOM-PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=1 RANDOM-PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-DI request=125
+v7 B stream NUS-WIDE-OBJ seed=2 PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=2 PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-DI request=150
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-DI request=175
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-DI request=200
+v7 B complete NUS-WIDE-OBJ seed=2 RANDOM-DI
+v7 B stream NUS-WIDE-OBJ seed=3 PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-DI request=25
+v7 B stream NUS-WIDE-OBJ seed=3 PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-DI request=50
+v7 B stream NUS-WIDE-OBJ seed=3 PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-DI request=75
+v7 B stream NUS-WIDE-OBJ seed=3 PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=3 PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-DI request=100
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-DI request=125
+v7 B stream NUS-WIDE-OBJ seed=3 PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=3 PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-DI request=150
+v7 B stream NUS-WIDE-OBJ seed=2 RANDOM-PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=2 RANDOM-PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-DI request=175
+v7 B stream NUS-WIDE-OBJ seed=3 PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=3 PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-DI request=200
+v7 B complete NUS-WIDE-OBJ seed=3 RANDOM-DI
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=4 PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=3 RANDOM-PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=3 RANDOM-PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-DI request=25
+v7 B stream NUS-WIDE-OBJ seed=4 PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-PUBLIC request=25
+v7 B stream NUS-WIDE-OBJ seed=4 PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-DI request=50
+v7 B stream NUS-WIDE-OBJ seed=4 PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-PUBLIC request=50
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-DI request=75
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-PUBLIC request=75
+v7 B stream NUS-WIDE-OBJ seed=4 PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-DI request=100
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-PUBLIC request=100
+v7 B stream NUS-WIDE-OBJ seed=4 PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-DI request=125
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-PUBLIC request=125
+v7 B stream NUS-WIDE-OBJ seed=4 PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-DI request=150
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-FRESH block=1 complete
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-PUBLIC request=150
+v7 B stream NUS-WIDE-OBJ seed=4 PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=4 PUBLIC
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-DI request=175
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-PUBLIC request=175
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-DI request=200
+v7 B complete NUS-WIDE-OBJ seed=4 RANDOM-DI
+v7 B stream NUS-WIDE-OBJ seed=4 RANDOM-PUBLIC request=200
+v7 B complete NUS-WIDE-OBJ seed=4 RANDOM-PUBLIC
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-FRESH block=1 complete
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-FRESH block=1 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-FRESH block=1 complete
+v7 B refit block Handwritten seed=0 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-FRESH block=1 complete
+v7 B refit block Handwritten seed=0 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block Handwritten seed=0 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block Handwritten seed=0 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block Handwritten seed=1 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block Handwritten seed=1 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block Handwritten seed=1 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block Handwritten seed=1 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block Handwritten seed=2 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block Handwritten seed=2 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block Handwritten seed=2 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block Handwritten seed=2 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block Handwritten seed=3 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block Handwritten seed=3 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block Handwritten seed=3 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block Handwritten seed=3 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block Handwritten seed=4 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block Handwritten seed=4 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block Handwritten seed=4 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block Handwritten seed=4 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block MNIST-10k seed=0 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block MNIST-10k seed=0 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block MNIST-10k seed=0 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block MNIST-10k seed=0 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block MNIST-10k seed=1 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block MNIST-10k seed=1 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block MNIST-10k seed=1 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block MNIST-10k seed=1 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block MNIST-10k seed=2 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block MNIST-10k seed=2 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block MNIST-10k seed=2 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block MNIST-10k seed=2 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block MNIST-10k seed=3 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block MNIST-10k seed=3 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block MNIST-10k seed=3 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block MNIST-10k seed=3 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block MNIST-10k seed=4 NONPRIVATE-MATCHED block=2 complete
+v7 B refit block MNIST-10k seed=4 NONPRIVATE-MATCHED block=5 complete
+v7 B refit block MNIST-10k seed=4 NONPRIVATE-MATCHED block=3 complete
+v7 B refit block MNIST-10k seed=4 NONPRIVATE-MATCHED block=4 complete
+v7 B refit block NUS-WIDE-OBJ seed=1 NONPRIVATE-MATCHED block=1 complete
+v7 B refit block NUS-WIDE-OBJ seed=3 NONPRIVATE-MATCHED block=1 complete
+v7 B refit block NUS-WIDE-OBJ seed=0 NONPRIVATE-MATCHED block=1 complete
+v7 B stream Reuters seed=0 PUBLIC request=25
+v7 B stream Reuters seed=0 RANDOM-DI request=25
+v7 B refit block NUS-WIDE-OBJ seed=2 NONPRIVATE-MATCHED block=1 complete
+v7 B stream Reuters seed=0 PUBLIC request=50
+v7 B stream Reuters seed=0 PUBLIC request=75
+v7 B stream Reuters seed=0 RANDOM-PUBLIC request=25
+v7 B stream Reuters seed=0 RANDOM-DI request=50
+v7 B stream Reuters seed=0 PUBLIC request=100
+v7 B stream Reuters seed=0 RANDOM-DI request=75
+v7 B stream Reuters seed=0 RANDOM-PUBLIC request=50
+v7 B stream Reuters seed=0 PUBLIC request=125
+v7 B stream Reuters seed=0 RANDOM-PUBLIC request=75
+v7 B stream Reuters seed=0 RANDOM-DI request=100
+v7 B stream Reuters seed=0 PUBLIC request=150
+v7 B stream Reuters seed=0 RANDOM-PUBLIC request=100
+v7 B stream Reuters seed=0 RANDOM-DI request=125
+v7 B stream Reuters seed=0 PUBLIC request=175
+v7 B stream Reuters seed=0 RANDOM-PUBLIC request=125
+v7 B stream Reuters seed=0 RANDOM-DI request=150
+v7 B stream Reuters seed=0 PUBLIC request=200
+v7 B complete Reuters seed=0 PUBLIC
+v7 B stream Reuters seed=0 RANDOM-DI request=175
+v7 B stream Reuters seed=0 RANDOM-PUBLIC request=150
+v7 B stream Reuters seed=1 PUBLIC request=25
+v7 B stream Reuters seed=0 RANDOM-DI request=200
+v7 B complete Reuters seed=0 RANDOM-DI
+v7 B stream Reuters seed=0 RANDOM-PUBLIC request=175
+v7 B stream Reuters seed=1 PUBLIC request=50
+v7 B stream Reuters seed=0 RANDOM-PUBLIC request=200
+v7 B complete Reuters seed=0 RANDOM-PUBLIC
+v7 B stream Reuters seed=1 PUBLIC request=75
+v7 B stream Reuters seed=1 RANDOM-DI request=25
+v7 B stream Reuters seed=1 PUBLIC request=100
+v7 B stream Reuters seed=1 RANDOM-DI request=50
+v7 B stream Reuters seed=1 RANDOM-PUBLIC request=25
+v7 B stream Reuters seed=1 PUBLIC request=125
+v7 B stream Reuters seed=1 RANDOM-PUBLIC request=50
+v7 B stream Reuters seed=1 RANDOM-DI request=75
+v7 B stream Reuters seed=1 PUBLIC request=150
+v7 B stream Reuters seed=1 RANDOM-PUBLIC request=75
+v7 B stream Reuters seed=1 PUBLIC request=175
+v7 B stream Reuters seed=1 RANDOM-DI request=100
+v7 B stream Reuters seed=1 RANDOM-PUBLIC request=100
+v7 B stream Reuters seed=1 PUBLIC request=200
+v7 B complete Reuters seed=1 PUBLIC
+v7 B stream Reuters seed=1 RANDOM-DI request=125
+v7 B stream Reuters seed=1 RANDOM-PUBLIC request=125
+v7 B stream Reuters seed=2 PUBLIC request=25
+v7 B stream Reuters seed=1 RANDOM-DI request=150
+v7 B stream Reuters seed=1 RANDOM-PUBLIC request=150
+v7 B stream Reuters seed=2 PUBLIC request=50
+v7 B stream Reuters seed=1 RANDOM-DI request=175
+v7 B stream Reuters seed=1 RANDOM-PUBLIC request=175
+v7 B stream Reuters seed=2 PUBLIC request=75
+v7 B stream Reuters seed=1 RANDOM-PUBLIC request=200
+v7 B complete Reuters seed=1 RANDOM-PUBLIC
+v7 B stream Reuters seed=1 RANDOM-DI request=200
+v7 B complete Reuters seed=1 RANDOM-DI
+v7 B stream Reuters seed=2 PUBLIC request=100
+v7 B stream Reuters seed=2 RANDOM-DI request=25
+v7 B stream Reuters seed=2 PUBLIC request=125
+v7 B stream Reuters seed=2 RANDOM-PUBLIC request=25
+v7 B stream Reuters seed=2 RANDOM-DI request=50
+v7 B stream Reuters seed=2 PUBLIC request=150
+v7 B stream Reuters seed=2 RANDOM-PUBLIC request=50
+v7 B stream Reuters seed=2 RANDOM-DI request=75
+v7 B stream Reuters seed=2 PUBLIC request=175
+v7 B stream Reuters seed=2 RANDOM-PUBLIC request=75
+v7 B stream Reuters seed=2 RANDOM-DI request=100
+v7 B stream Reuters seed=2 PUBLIC request=200
+v7 B complete Reuters seed=2 PUBLIC
+v7 B stream Reuters seed=2 RANDOM-PUBLIC request=100
+v7 B stream Reuters seed=2 RANDOM-DI request=125
+v7 B stream Reuters seed=2 RANDOM-PUBLIC request=125
+v7 B stream Reuters seed=3 PUBLIC request=25
+v7 B stream Reuters seed=2 RANDOM-PUBLIC request=150
+v7 B stream Reuters seed=3 PUBLIC request=50
+v7 B stream Reuters seed=2 RANDOM-DI request=150
+v7 B stream Reuters seed=2 RANDOM-PUBLIC request=175
+v7 B stream Reuters seed=3 PUBLIC request=75
+v7 B stream Reuters seed=2 RANDOM-DI request=175
+v7 B stream Reuters seed=3 PUBLIC request=100
+v7 B stream Reuters seed=2 RANDOM-PUBLIC request=200
+v7 B complete Reuters seed=2 RANDOM-PUBLIC
+v7 B stream Reuters seed=2 RANDOM-DI request=200
+v7 B complete Reuters seed=2 RANDOM-DI
+v7 B stream Reuters seed=3 PUBLIC request=125
+v7 B stream Reuters seed=3 RANDOM-DI request=25
+v7 B stream Reuters seed=3 PUBLIC request=150
+v7 B stream Reuters seed=3 RANDOM-PUBLIC request=25
+v7 B stream Reuters seed=3 PUBLIC request=175
+v7 B stream Reuters seed=3 RANDOM-PUBLIC request=50
+v7 B stream Reuters seed=3 RANDOM-DI request=50
+v7 B stream Reuters seed=3 PUBLIC request=200
+v7 B complete Reuters seed=3 PUBLIC
+v7 B stream Reuters seed=3 RANDOM-DI request=75
+v7 B stream Reuters seed=3 RANDOM-PUBLIC request=75
+v7 B stream Reuters seed=3 RANDOM-DI request=100
+v7 B stream Reuters seed=3 RANDOM-PUBLIC request=100
+v7 B stream Reuters seed=4 PUBLIC request=25
+v7 B stream Reuters seed=3 RANDOM-DI request=125
+v7 B stream Reuters seed=4 PUBLIC request=50
+v7 B stream Reuters seed=3 RANDOM-PUBLIC request=125
+v7 B stream Reuters seed=4 PUBLIC request=75
+v7 B stream Reuters seed=3 RANDOM-DI request=150
+v7 B stream Reuters seed=3 RANDOM-PUBLIC request=150
+v7 B stream Reuters seed=4 PUBLIC request=100
+v7 B stream Reuters seed=3 RANDOM-DI request=175
+v7 B stream Reuters seed=3 RANDOM-PUBLIC request=175
+v7 B refit block NUS-WIDE-OBJ seed=4 NONPRIVATE-MATCHED block=1 complete
+v7 B stream Reuters seed=4 PUBLIC request=125
+v7 B stream Reuters seed=3 RANDOM-DI request=200
+v7 B complete Reuters seed=3 RANDOM-DI
+v7 B stream Reuters seed=3 RANDOM-PUBLIC request=200
+v7 B complete Reuters seed=3 RANDOM-PUBLIC
+v7 B stream Reuters seed=4 RANDOM-DI request=25
+v7 B stream Reuters seed=4 PUBLIC request=150
+v7 B stream Reuters seed=4 RANDOM-PUBLIC request=25
+v7 B stream Reuters seed=4 RANDOM-DI request=50
+v7 B stream Reuters seed=4 PUBLIC request=175
+v7 B stream Reuters seed=4 RANDOM-PUBLIC request=50
+v7 B stream Reuters seed=4 RANDOM-DI request=75
+v7 B stream Reuters seed=4 PUBLIC request=200
+v7 B complete Reuters seed=4 PUBLIC
+v7 B stream Reuters seed=4 RANDOM-PUBLIC request=75
+v7 B stream Reuters seed=4 RANDOM-DI request=100
+v7 B stream Handwritten seed=0 PUBLIC request=25
+v7 B stream Reuters seed=4 RANDOM-PUBLIC request=100
+v7 B stream Reuters seed=4 RANDOM-DI request=125
+v7 B stream Handwritten seed=0 RANDOM-DI request=25
+v7 B stream Reuters seed=4 RANDOM-PUBLIC request=125
+v7 B stream Handwritten seed=0 PUBLIC request=50
+v7 B stream Reuters seed=4 RANDOM-DI request=150
+v7 B stream Reuters seed=4 RANDOM-PUBLIC request=150
+v7 B stream Reuters seed=4 RANDOM-PUBLIC request=175
+v7 B stream Handwritten seed=0 RANDOM-DI request=50
+v7 B stream Handwritten seed=0 PUBLIC request=75
+v7 B stream Reuters seed=4 RANDOM-DI request=175
+v7 B stream Reuters seed=4 RANDOM-DI request=200
+v7 B complete Reuters seed=4 RANDOM-DI
+v7 B stream Handwritten seed=0 PUBLIC request=100
+v7 B stream Reuters seed=4 RANDOM-PUBLIC request=200
+v7 B complete Reuters seed=4 RANDOM-PUBLIC
+v7 B stream Handwritten seed=0 RANDOM-DI request=75
+v7 B stream Handwritten seed=0 PUBLIC request=125
+v7 B stream Handwritten seed=1 PUBLIC request=25
+v7 B stream Handwritten seed=0 RANDOM-PUBLIC request=25
+v7 B stream Handwritten seed=0 RANDOM-DI request=100
+v7 B stream Handwritten seed=0 PUBLIC request=150
+v7 B stream Handwritten seed=1 PUBLIC request=50
+v7 B stream Handwritten seed=0 RANDOM-PUBLIC request=50
+v7 B stream Handwritten seed=0 RANDOM-DI request=125
+v7 B stream Handwritten seed=1 PUBLIC request=75
+v7 B stream Handwritten seed=0 PUBLIC request=175
+v7 B stream Handwritten seed=0 RANDOM-PUBLIC request=75
+v7 B stream Handwritten seed=1 PUBLIC request=100
+v7 B stream Handwritten seed=0 PUBLIC request=200
+v7 B complete Handwritten seed=0 PUBLIC
+v7 B stream Handwritten seed=0 RANDOM-DI request=150
+v7 B stream Handwritten seed=1 PUBLIC request=125
+v7 B stream Handwritten seed=0 RANDOM-PUBLIC request=100
+v7 B stream Handwritten seed=1 RANDOM-DI request=25
+v7 B stream Handwritten seed=0 RANDOM-DI request=175
+v7 B stream Handwritten seed=1 PUBLIC request=150
+v7 B stream Handwritten seed=0 RANDOM-PUBLIC request=125
+v7 B stream Handwritten seed=1 RANDOM-DI request=50
+v7 B stream Handwritten seed=1 PUBLIC request=175
+v7 B stream Handwritten seed=0 RANDOM-DI request=200
+v7 B complete Handwritten seed=0 RANDOM-DI
+v7 B stream Handwritten seed=1 RANDOM-DI request=75
+v7 B stream Handwritten seed=1 PUBLIC request=200
+v7 B complete Handwritten seed=1 PUBLIC
+v7 B stream Handwritten seed=0 RANDOM-PUBLIC request=150
+v7 B stream Handwritten seed=1 RANDOM-PUBLIC request=25
+v7 B stream Handwritten seed=2 PUBLIC request=25
+v7 B stream Handwritten seed=1 RANDOM-DI request=100
+v7 B stream Handwritten seed=0 RANDOM-PUBLIC request=175
+v7 B stream Handwritten seed=1 RANDOM-PUBLIC request=50
+v7 B stream Handwritten seed=2 PUBLIC request=50
+v7 B stream Handwritten seed=1 RANDOM-DI request=125
+v7 B stream Handwritten seed=0 RANDOM-PUBLIC request=200
+v7 B complete Handwritten seed=0 RANDOM-PUBLIC
+v7 B stream Handwritten seed=2 PUBLIC request=75
+v7 B stream Handwritten seed=1 RANDOM-PUBLIC request=75
+v7 B stream Handwritten seed=2 PUBLIC request=100
+v7 B stream Handwritten seed=2 RANDOM-DI request=25
+v7 B stream Handwritten seed=1 RANDOM-DI request=150
+v7 B stream Handwritten seed=1 RANDOM-PUBLIC request=100
+v7 B stream Handwritten seed=2 PUBLIC request=125
+v7 B stream Handwritten seed=2 RANDOM-DI request=50
+v7 B stream Handwritten seed=1 RANDOM-PUBLIC request=125
+v7 B stream Handwritten seed=2 PUBLIC request=150
+v7 B stream Handwritten seed=1 RANDOM-DI request=175
+v7 B stream Handwritten seed=2 RANDOM-DI request=75
+v7 B stream Handwritten seed=1 RANDOM-PUBLIC request=150
+v7 B stream Handwritten seed=2 PUBLIC request=175
+v7 B stream Handwritten seed=1 RANDOM-DI request=200
+v7 B complete Handwritten seed=1 RANDOM-DI
+v7 B stream Handwritten seed=2 PUBLIC request=200
+v7 B complete Handwritten seed=2 PUBLIC
+v7 B stream Handwritten seed=2 RANDOM-DI request=100
+v7 B stream Handwritten seed=1 RANDOM-PUBLIC request=175
+v7 B stream Handwritten seed=2 RANDOM-PUBLIC request=25
+v7 B stream Handwritten seed=3 PUBLIC request=25
+v7 B stream Handwritten seed=1 RANDOM-PUBLIC request=200
+v7 B stream Handwritten seed=2 RANDOM-PUBLIC request=50
+v7 B complete Handwritten seed=1 RANDOM-PUBLIC
+v7 B stream Handwritten seed=2 RANDOM-DI request=125
+v7 B stream Handwritten seed=3 PUBLIC request=50
+v7 B stream Handwritten seed=3 PUBLIC request=75
+v7 B stream Handwritten seed=3 RANDOM-DI request=25
+v7 B stream Handwritten seed=2 RANDOM-PUBLIC request=75
+v7 B stream Handwritten seed=2 RANDOM-DI request=150
+v7 B stream Handwritten seed=3 PUBLIC request=100
+v7 B stream Handwritten seed=3 RANDOM-DI request=50
+v7 B stream Handwritten seed=2 RANDOM-PUBLIC request=100
+v7 B stream Handwritten seed=3 PUBLIC request=125
+v7 B stream Handwritten seed=2 RANDOM-DI request=175
+v7 B stream Handwritten seed=3 PUBLIC request=150
+v7 B stream Handwritten seed=2 RANDOM-PUBLIC request=125
+v7 B stream Handwritten seed=3 RANDOM-DI request=75
+v7 B stream Handwritten seed=2 RANDOM-DI request=200
+v7 B complete Handwritten seed=2 RANDOM-DI
+v7 B stream Handwritten seed=3 PUBLIC request=175
+v7 B stream Handwritten seed=3 RANDOM-DI request=100
+v7 B stream Handwritten seed=2 RANDOM-PUBLIC request=150
+v7 B stream Handwritten seed=3 RANDOM-PUBLIC request=25
+v7 B stream Handwritten seed=3 PUBLIC request=200
+v7 B complete Handwritten seed=3 PUBLIC
+v7 B stream Handwritten seed=3 RANDOM-DI request=125
+v7 B stream Handwritten seed=3 RANDOM-PUBLIC request=50
+v7 B stream Handwritten seed=2 RANDOM-PUBLIC request=175
+v7 B stream Handwritten seed=4 PUBLIC request=25
+v7 B stream Handwritten seed=3 RANDOM-PUBLIC request=75
+v7 B stream Handwritten seed=4 PUBLIC request=50
+v7 B stream Handwritten seed=3 RANDOM-DI request=150
+v7 B stream Handwritten seed=2 RANDOM-PUBLIC request=200
+v7 B complete Handwritten seed=2 RANDOM-PUBLIC
+v7 B stream Handwritten seed=4 PUBLIC request=75
+v7 B stream Handwritten seed=3 RANDOM-PUBLIC request=100
+v7 B stream Handwritten seed=4 RANDOM-DI request=25
+v7 B stream Handwritten seed=3 RANDOM-DI request=175
+v7 B stream Handwritten seed=4 PUBLIC request=100
+v7 B stream Handwritten seed=4 PUBLIC request=125
+v7 B stream Handwritten seed=4 RANDOM-DI request=50
+v7 B stream Handwritten seed=3 RANDOM-PUBLIC request=125
+v7 B stream Handwritten seed=3 RANDOM-DI request=200
+v7 B complete Handwritten seed=3 RANDOM-DI
+v7 B stream Handwritten seed=4 PUBLIC request=150
+v7 B stream Handwritten seed=4 RANDOM-DI request=75
+v7 B stream Handwritten seed=3 RANDOM-PUBLIC request=150
+v7 B stream Handwritten seed=4 RANDOM-PUBLIC request=25
+v7 B stream Handwritten seed=4 PUBLIC request=175
+v7 B stream Handwritten seed=4 RANDOM-DI request=100
+v7 B stream Handwritten seed=3 RANDOM-PUBLIC request=175
+v7 B stream Handwritten seed=4 RANDOM-PUBLIC request=50
+v7 B stream Handwritten seed=4 PUBLIC request=200
+v7 B complete Handwritten seed=4 PUBLIC
+v7 B stream Handwritten seed=3 RANDOM-PUBLIC request=200
+v7 B complete Handwritten seed=3 RANDOM-PUBLIC
+v7 B stream MNIST-10k seed=0 PUBLIC request=25
+v7 B stream Handwritten seed=4 RANDOM-DI request=125
+v7 B stream Handwritten seed=4 RANDOM-PUBLIC request=75
+v7 B stream MNIST-10k seed=0 PUBLIC request=50
+v7 B stream MNIST-10k seed=0 RANDOM-DI request=25
+v7 B stream MNIST-10k seed=0 PUBLIC request=75
+v7 B stream MNIST-10k seed=0 RANDOM-DI request=50
+v7 B stream Handwritten seed=4 RANDOM-DI request=150
+v7 B stream MNIST-10k seed=0 PUBLIC request=100
+v7 B stream MNIST-10k seed=0 RANDOM-DI request=75
+v7 B stream Handwritten seed=4 RANDOM-PUBLIC request=100
+v7 B stream MNIST-10k seed=0 PUBLIC request=125
+v7 B stream MNIST-10k seed=0 RANDOM-DI request=100
+v7 B stream MNIST-10k seed=0 PUBLIC request=150
+v7 B stream Handwritten seed=4 RANDOM-DI request=175
+v7 B stream MNIST-10k seed=0 RANDOM-DI request=125
+v7 B stream MNIST-10k seed=0 PUBLIC request=175
+v7 B stream Handwritten seed=4 RANDOM-PUBLIC request=125
+v7 B stream MNIST-10k seed=0 RANDOM-DI request=150
+v7 B stream MNIST-10k seed=0 PUBLIC request=200
+v7 B complete MNIST-10k seed=0 PUBLIC
+v7 B stream Handwritten seed=4 RANDOM-DI request=200
+v7 B complete Handwritten seed=4 RANDOM-DI
+v7 B stream Handwritten seed=4 RANDOM-PUBLIC request=150
+v7 B stream MNIST-10k seed=0 RANDOM-PUBLIC request=25
+v7 B stream MNIST-10k seed=0 RANDOM-DI request=175
+v7 B stream MNIST-10k seed=1 PUBLIC request=25
+v7 B stream MNIST-10k seed=0 RANDOM-PUBLIC request=50
+v7 B stream MNIST-10k seed=1 PUBLIC request=50
+v7 B stream MNIST-10k seed=0 RANDOM-DI request=200
+v7 B complete MNIST-10k seed=0 RANDOM-DI
+v7 B stream MNIST-10k seed=0 RANDOM-PUBLIC request=75
+v7 B stream Handwritten seed=4 RANDOM-PUBLIC request=175
+v7 B stream MNIST-10k seed=1 PUBLIC request=75
+v7 B stream MNIST-10k seed=1 RANDOM-DI request=25
+v7 B stream MNIST-10k seed=0 RANDOM-PUBLIC request=100
+v7 B stream MNIST-10k seed=1 PUBLIC request=100
+v7 B stream MNIST-10k seed=1 RANDOM-DI request=50
+v7 B stream MNIST-10k seed=0 RANDOM-PUBLIC request=125
+v7 B stream MNIST-10k seed=1 PUBLIC request=125
+v7 B stream MNIST-10k seed=1 RANDOM-DI request=75
+v7 B stream Handwritten seed=4 RANDOM-PUBLIC request=200
+v7 B complete Handwritten seed=4 RANDOM-PUBLIC
+v7 B stream MNIST-10k seed=1 PUBLIC request=150
+v7 B stream MNIST-10k seed=0 RANDOM-PUBLIC request=150
+v7 B stream MNIST-10k seed=1 RANDOM-DI request=100
+v7 B stream MNIST-10k seed=1 RANDOM-PUBLIC request=25
+v7 B stream MNIST-10k seed=1 PUBLIC request=175
+v7 B stream MNIST-10k seed=0 RANDOM-PUBLIC request=175
+v7 B stream MNIST-10k seed=1 RANDOM-DI request=125
+v7 B stream MNIST-10k seed=1 RANDOM-PUBLIC request=50
+v7 B stream MNIST-10k seed=1 PUBLIC request=200
+v7 B complete MNIST-10k seed=1 PUBLIC
+v7 B stream MNIST-10k seed=0 RANDOM-PUBLIC request=200
+v7 B complete MNIST-10k seed=0 RANDOM-PUBLIC
+v7 B stream MNIST-10k seed=1 RANDOM-DI request=150
+v7 B stream MNIST-10k seed=1 RANDOM-PUBLIC request=75
+v7 B stream MNIST-10k seed=2 PUBLIC request=25
+v7 B stream MNIST-10k seed=1 RANDOM-DI request=175
+v7 B stream MNIST-10k seed=2 RANDOM-DI request=25
+v7 B stream MNIST-10k seed=2 PUBLIC request=50
+v7 B stream MNIST-10k seed=1 RANDOM-PUBLIC request=100
+v7 B stream MNIST-10k seed=1 RANDOM-DI request=200
+v7 B complete MNIST-10k seed=1 RANDOM-DI
+v7 B stream MNIST-10k seed=2 RANDOM-DI request=50
+v7 B stream MNIST-10k seed=2 PUBLIC request=75
+v7 B stream MNIST-10k seed=1 RANDOM-PUBLIC request=125
+v7 B stream MNIST-10k seed=2 RANDOM-DI request=75
+v7 B stream MNIST-10k seed=2 PUBLIC request=100
+v7 B stream MNIST-10k seed=2 RANDOM-PUBLIC request=25
+v7 B stream MNIST-10k seed=1 RANDOM-PUBLIC request=150
+v7 B stream MNIST-10k seed=2 RANDOM-PUBLIC request=50
+v7 B stream MNIST-10k seed=2 PUBLIC request=125
+v7 B stream MNIST-10k seed=2 RANDOM-DI request=100
+v7 B stream MNIST-10k seed=1 RANDOM-PUBLIC request=175
+v7 B stream MNIST-10k seed=2 PUBLIC request=150
+v7 B stream MNIST-10k seed=2 RANDOM-PUBLIC request=75
+v7 B stream MNIST-10k seed=2 RANDOM-DI request=125
+v7 B stream MNIST-10k seed=1 RANDOM-PUBLIC request=200
+v7 B complete MNIST-10k seed=1 RANDOM-PUBLIC
+v7 B stream MNIST-10k seed=2 PUBLIC request=175
+v7 B stream MNIST-10k seed=2 RANDOM-PUBLIC request=100
+v7 B stream MNIST-10k seed=2 RANDOM-DI request=150
+v7 B stream MNIST-10k seed=2 PUBLIC request=200
+v7 B complete MNIST-10k seed=2 PUBLIC
+v7 B stream MNIST-10k seed=2 RANDOM-PUBLIC request=125
+v7 B stream MNIST-10k seed=3 PUBLIC request=25
+v7 B stream MNIST-10k seed=2 RANDOM-DI request=175
+v7 B stream MNIST-10k seed=3 PUBLIC request=50
+v7 B stream MNIST-10k seed=2 RANDOM-PUBLIC request=150
+v7 B stream MNIST-10k seed=3 RANDOM-DI request=25
+v7 B stream MNIST-10k seed=2 RANDOM-DI request=200
+v7 B complete MNIST-10k seed=2 RANDOM-DI
+v7 B stream MNIST-10k seed=3 PUBLIC request=75
+v7 B stream MNIST-10k seed=3 RANDOM-DI request=50
+v7 B stream MNIST-10k seed=2 RANDOM-PUBLIC request=175
+v7 B stream MNIST-10k seed=3 RANDOM-PUBLIC request=25
+v7 B stream MNIST-10k seed=3 PUBLIC request=100
+v7 B stream MNIST-10k seed=2 RANDOM-PUBLIC request=200
+v7 B complete MNIST-10k seed=2 RANDOM-PUBLIC
+v7 B stream MNIST-10k seed=3 RANDOM-DI request=75
+v7 B stream MNIST-10k seed=3 RANDOM-PUBLIC request=50
+v7 B stream MNIST-10k seed=3 PUBLIC request=125
+v7 B stream MNIST-10k seed=4 PUBLIC request=25
+v7 B stream MNIST-10k seed=3 RANDOM-DI request=100
+v7 B stream MNIST-10k seed=3 PUBLIC request=150
+v7 B stream MNIST-10k seed=3 RANDOM-PUBLIC request=75
+v7 B stream MNIST-10k seed=4 PUBLIC request=50
+v7 B stream MNIST-10k seed=3 RANDOM-DI request=125
+v7 B stream MNIST-10k seed=3 PUBLIC request=175
+v7 B stream MNIST-10k seed=3 RANDOM-PUBLIC request=100
+v7 B stream MNIST-10k seed=4 PUBLIC request=75
+v7 B stream MNIST-10k seed=3 RANDOM-DI request=150
+v7 B stream MNIST-10k seed=3 PUBLIC request=200
+v7 B complete MNIST-10k seed=3 PUBLIC
+v7 B stream MNIST-10k seed=3 RANDOM-PUBLIC request=125
+v7 B stream MNIST-10k seed=4 PUBLIC request=100
+v7 B stream MNIST-10k seed=4 RANDOM-DI request=25
+v7 B stream MNIST-10k seed=3 RANDOM-PUBLIC request=150
+v7 B stream MNIST-10k seed=3 RANDOM-DI request=175
+v7 B stream MNIST-10k seed=4 PUBLIC request=125
+v7 B stream MNIST-10k seed=4 RANDOM-DI request=50
+v7 B stream MNIST-10k seed=4 PUBLIC request=150
+v7 B stream MNIST-10k seed=3 RANDOM-PUBLIC request=175
+v7 B stream MNIST-10k seed=3 RANDOM-DI request=200
+v7 B complete MNIST-10k seed=3 RANDOM-DI
+v7 B stream MNIST-10k seed=4 RANDOM-DI request=75
+v7 B stream MNIST-10k seed=4 PUBLIC request=175
+v7 B stream MNIST-10k seed=3 RANDOM-PUBLIC request=200
+v7 B complete MNIST-10k seed=3 RANDOM-PUBLIC
+v7 B stream MNIST-10k seed=4 RANDOM-PUBLIC request=25
+v7 B stream MNIST-10k seed=4 RANDOM-DI request=100
+v7 B stream MNIST-10k seed=4 PUBLIC request=200
+v7 B complete MNIST-10k seed=4 PUBLIC
+v7 B stream MNIST-10k seed=4 RANDOM-PUBLIC request=50
+v7 B stream MNIST-10k seed=4 RANDOM-DI request=125
+v7 B stream MNIST-10k seed=4 RANDOM-PUBLIC request=75
+v7 B stream MNIST-10k seed=4 RANDOM-DI request=150
+v7 B stream MNIST-10k seed=4 RANDOM-PUBLIC request=100
+v7 B stream MNIST-10k seed=4 RANDOM-DI request=175
+v7 B stream MNIST-10k seed=4 RANDOM-PUBLIC request=125
+v7 B stream MNIST-10k seed=4 RANDOM-DI request=200
+v7 B complete MNIST-10k seed=4 RANDOM-DI
+v7 B stream MNIST-10k seed=4 RANDOM-PUBLIC request=150
+v7 B stream MNIST-10k seed=4 RANDOM-PUBLIC request=175
+v7 B stream MNIST-10k seed=4 RANDOM-PUBLIC request=200
+v7 B complete MNIST-10k seed=4 RANDOM-PUBLIC
+v7 B complete Handwritten seed=0 NONPRIVATE-MATCHED
+v7 B complete Handwritten seed=0 NONPRIVATE-FRESH
+v7 B complete Handwritten seed=1 NONPRIVATE-MATCHED
+v7 B complete Handwritten seed=1 NONPRIVATE-FRESH
+v7 B complete Handwritten seed=2 NONPRIVATE-MATCHED
+v7 B complete Handwritten seed=2 NONPRIVATE-FRESH
+v7 B complete Handwritten seed=3 NONPRIVATE-MATCHED
+v7 B complete Handwritten seed=3 NONPRIVATE-FRESH
+v7 B complete Handwritten seed=4 NONPRIVATE-MATCHED
+v7 B complete Handwritten seed=4 NONPRIVATE-FRESH
+v7 B complete MNIST-10k seed=0 NONPRIVATE-MATCHED
+v7 B complete MNIST-10k seed=0 NONPRIVATE-FRESH
+v7 B complete MNIST-10k seed=1 NONPRIVATE-MATCHED
+v7 B complete MNIST-10k seed=1 NONPRIVATE-FRESH
+v7 B complete MNIST-10k seed=2 NONPRIVATE-MATCHED
+v7 B complete MNIST-10k seed=2 NONPRIVATE-FRESH
+v7 B complete MNIST-10k seed=3 NONPRIVATE-MATCHED
+v7 B complete MNIST-10k seed=3 NONPRIVATE-FRESH
+v7 B complete MNIST-10k seed=4 NONPRIVATE-MATCHED
+v7 B complete MNIST-10k seed=4 NONPRIVATE-FRESH
+v7 B complete Reuters seed=0 NONPRIVATE-MATCHED
+v7 B complete Reuters seed=0 NONPRIVATE-FRESH
+v7 B complete Reuters seed=1 NONPRIVATE-MATCHED
+v7 B complete Reuters seed=1 NONPRIVATE-FRESH
+v7 B complete Reuters seed=2 NONPRIVATE-MATCHED
+v7 B complete Reuters seed=2 NONPRIVATE-FRESH
+v7 B complete Reuters seed=3 NONPRIVATE-MATCHED
+v7 B complete Reuters seed=3 NONPRIVATE-FRESH
+v7 B complete Reuters seed=4 NONPRIVATE-MATCHED
+v7 B complete Reuters seed=4 NONPRIVATE-FRESH
+v7 B complete NUS-WIDE-OBJ seed=0 NONPRIVATE-MATCHED
+v7 B complete NUS-WIDE-OBJ seed=0 NONPRIVATE-FRESH
+v7 B complete NUS-WIDE-OBJ seed=1 NONPRIVATE-MATCHED
+v7 B complete NUS-WIDE-OBJ seed=1 NONPRIVATE-FRESH
+v7 B complete NUS-WIDE-OBJ seed=2 NONPRIVATE-MATCHED
+v7 B complete NUS-WIDE-OBJ seed=2 NONPRIVATE-FRESH
+v7 B complete NUS-WIDE-OBJ seed=3 NONPRIVATE-MATCHED
+v7 B complete NUS-WIDE-OBJ seed=3 NONPRIVATE-FRESH
+v7 B complete NUS-WIDE-OBJ seed=4 NONPRIVATE-MATCHED
+v7 B complete NUS-WIDE-OBJ seed=4 NONPRIVATE-FRESH
+........................................................................ [ 48%]
+....................................................xxxxxxxxx........... [ 97%]
+....                                                                     [100%]
+============================== warnings summary ===============================
+tests/test_v7_ginart_upstream_bugs.py::test_upstream_handles_small_leaves
+  D:\MAS_genAI\mvunlearn\third_party\deletion-efficient-kmeans\del_eff_kmeans.py:118: RuntimeWarning: invalid value encountered in divide
+    P = P / sum(P)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+139 passed, 9 xfailed, 1 warning in 49.73s
+

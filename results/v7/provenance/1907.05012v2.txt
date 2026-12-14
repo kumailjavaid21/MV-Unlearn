@@ -1,0 +1,1417 @@
+
+--- PDF PAGE 1 ---
+Making AI Forget You:
+Data Deletion in Machine Learning
+Antonio A. Ginart1, Melody Y . Guan2, Gregory Valiant2, and James Zou3
+1Dept. of Electrical Engineering
+2Dept. of Computer Science
+3Dept. of Biomedial Data Science
+Stanford University, Palo Alto, CA 94305
+{tginart, mguan, valiant, jamesz}@stanford.edu
+Abstract
+Intense recent discussions have focused on how to provide individuals with control
+over when their data can and cannot be used — the EU’s Right To Be Forgotten
+regulation is an example of this effort. In this paper we initiate a framework studying
+what to do when it is no longer permissible to deploy models derivative from speciﬁc
+user data. In particular, we formulate the problem of efﬁciently deleting individual
+data points from trained machine learning models. For many standard ML models,
+the only way to completely remove an individual’s data is to retrain the whole model
+from scratch on the remaining data, which is often not computationally practical.
+We investigate algorithmic principles that enable efﬁcient data deletion in ML.
+For the speciﬁc setting ofk-means clustering, we propose two provably efﬁcient
+deletion algorithms which achieve an average of over100× improvement in deletion
+efﬁciency across 6 datasets, while producing clusters of comparable statistical
+quality to a canonicalk-means++ baseline.
+1 Introduction
+Recently, one of the authors received the redacted email below, informing us that an individual’s data
+cannot be used any longer. The UK Biobank [79] is one of the most valuable collections of genetic
+and medical records with half a million participants. Thousands of machine learning classiﬁers are
+trained on this data, and thousands of papers have been published using this data.
+EMAIL –– UK BIOBANK ––
+Subject: UK Biobank Application [REDACTED], Participant Withdrawal Notification [REDACTED]
+Dear Researcher,
+As you are aware, participants are free to withdraw form the UK Biobank at any time and request that their
+data no longer be used. Since our last review, some participants involved with Application [REDACTED]
+have requested that their data should longer be used.
+The email request from the UK Biobank illustrates a fundamental challenge the broad data science
+and policy community is grappling with: how should we provide individuals with ﬂexible control
+over how corporations, governments, and researchers use their data? Individuals could decide at
+any time that they do not wish for their personal data to be used for a particular purpose by a particular
+entity. This ability is sometimes legally enforced. For example, the European Union’s General
+Data Protection Regulation (GDPR) and former Right to Be Forgotten [ 24, 23] both require that
+companies and organizations enable users to withdraw consent to their data at any time under certain
+circumstances. These regulations broadly affect international companies and technology platforms
+with EU customers and users. Legal scholars have pointed out that the continued use of AI systems
+directly trained on deleted data could be considered illegal under certain interpretations and ultimately
+concluded that: it may be impossible to fulﬁll the legal aims of the Right to be Forgotten in artiﬁcial
+intelligence environments[86]. Furthermore, so-called model-inversion attackshave demonstrated
+the capability of adversaries to extract user information from trained ML models [85].
+33rd Conference on Neural Information Processing Systems (NeurIPS 2019), Vancouver, Canada. (Preprint)
+arXiv:1907.05012v2  [cs.LG]  4 Nov 2019
+
+--- PDF PAGE 2 ---
+Concretely, we frame the problem of data deletion in machine learning as follows. Suppose a
+statistical model is trained onn datapoints. For example, the model could be trained to perform disease
+diagnosis from data collected fromn patients. Todelete the data sampled from thei-th patient from
+our trained model, we would like to update it such that it becomes independent of samplei, and looks
+as if it had been trained on the remainingn−1 patients. A naive approach to satisfy the requested
+deletion would be to retrain the model from scratch on the data from the remainingn−1 patients. For
+many applications, this is not a tractable solution – the costs (in time, computation, and energy) for
+training many machine learning models can be quite high. Large scale algorithms can take weeks to
+train and consume large amounts of electricity and other resources. Hence, we posit that efﬁcient data
+deletion is a fundamental data management operation for machine learning models and AI systems,
+just like in relational databases or other classical data structures.
+Beyond supporting individual data rights, there are various other possible use cases in which
+efﬁcient data deletion is desirable. To name a few examples, it could be used to speed-up leave-one-
+out-cross-validation [2], support a user data marketplace [75, 80], or identify important or valuable
+datapoints within a model [37].
+Deletion efﬁciency for general learning algorithms has not been previously studied. While the
+desired output of a deletion operation on adeterministic model is fairly obvious, we have yet to even
+deﬁne data deletion for stochastic learning algorithms. At present, there is only a handful of learning
+algorithms known to support fast data deletion operations, all of which are deterministic. Even so,
+there is no pre-existing notion of how engineers should think about the asymptoticdeletion efﬁciency
+of learning systems, nor understanding of the kinds of trade-offs such systems face.
+The key components of this paper include introducing deletion efﬁcient learning, based on an
+intuitive and operational notion of what it means to (efﬁciently) delete data from a (possibly stochastic)
+statistical model. We pose data deletion as an online problem, from which a notion of optimal deletion
+efﬁciency emerges from a natural lower bound on amortized computation time. We do a case-study
+on deletion efﬁcient learning using the simple, yet perennial, k-means clustering problem. We
+propose two deletion efﬁcient algorithms that (in certain regimes) achieve optimal deletion efﬁciency.
+Empirically, on six datasets, our methods achieve an average of over 100× speedup in amortized
+runtime with respect to the canonical Lloyd’s algorithm seeded byk-means++ [53, 5]. Simultaneously,
+our proposed deletion efﬁcient algorithms perform comparably to the canonical algorithm on three
+different statistical metrics of clustering quality. Finally, we synthesize an algorithmic toolbox for
+designing deletion efﬁcient learning systems.
+We summarize our work into three contributions:
+(1) We formalize the problem and notion of efﬁcient data deletion in the context of machine learning.
+(2) We propose two different deletion efﬁcient solutions fork-means clustering that have theoretical
+guarantees and strong empirical results.
+(3) From our theory and experiments, we synthesize four general engineering principles for
+designing deletion efﬁcient learning systems.
+2 Related Works
+Deterministic Deletion Updates As mentioned in the introduction, efﬁcient deletion operations
+are known for some canonical learning algorithms. They include linear models [55, 27, 83, 81, 18, 74],
+certain types oflazy learning [88, 6, 11] techniques such as non-parametric Nadaraya-Watson kernel
+regressions [61] or nearest-neighbors methods [22, 74], recursive support vector machines [19, 81],
+and co-occurrence based collaborative ﬁltering [74].
+Data Deletion and Data Privacy Related ideas for protecting data in machine learning — e.g.
+cryptography [63, 16, 14, 13, 62, 31], and differential privacy [30, 21, 20, 64, 1] — do not lead to
+efﬁcient data deletion, but rather attempt to make data private or non-identiﬁable. Algorithms that
+support efﬁcient deletion do not have to be private, and algorithms that are private do not have to
+support efﬁcient deletion. To see the difference between privacy and data deletion, note that every
+learning algorithm supports the naive data deletion operation of retraining from scratch. The algorithm
+is not required to satisfy any privacy guarantees.Even an operation that outputs the entire dataset in
+the clear could support data deletion, whereas such an operation is certainly not private. In this sense,
+the challenge of data deletion only arises in the presence of computational limitations. Privacy, on the
+other hand, presents statistical challenges, even in the absence of any computational limitations. With
+that being said, data deletion has direct connections and consequences in data privacy and security,
+which we explore in more detail in Appendix A.
+2
+
+--- PDF PAGE 3 ---
+3 Problem Formulation
+We proceed by describing our setting and deﬁning the notion of data deletion in the context of a
+machine learning algorithm and model. Our deﬁnition formalizes the intuitive goal that after a speciﬁed
+datapoint,x, is deleted, the resulting model is updated to be indistinguishable from a model that was
+trained from scratch on the dataset sansx. Once we have deﬁned data deletion, we deﬁne a notion of
+deletion efﬁciency in the context of an online setting. Finally, we conclude by synthesizing high-level
+principles for designing deletion efﬁcient learning algorithms.
+Throughout we denote datasetD ={x1,...,xn} as a set consisting ofn datapoints, with each datapoint
+xi∈ Rd; for simplicity, we often representD as an×d real-valued matrix as well. Let A denote
+a (possibly randomized) algorithm that maps a dataset to a model in hypothesis spaceH. We allow
+models to also include arbitrary metadata that is not necessarily used at inference time. Such metadata
+could include data structures or partial computations that can be leveraged to help with subsequent
+deletions. We also emphasize that algorithm A operates on datasets of any size. Since A is often
+stochastic, we can also treatA as implicitly deﬁning a conditional distribution overH given datasetD.
+Deﬁnition 3.1. Data Deletion Operation: We deﬁne adata deletion operation for learning algorithm
+A,RA(D,A(D),i), which maps the datasetD, modelA(D), and indexi∈{ 1,...,n} to some model
+inH. Such an operation is a data deletion operation if, for allD andi, random variablesA(D−i) and
+RA(D,A(D),i) are equal in distribution,A(D−i)=dRA(D,A(D),i).
+Here we focus on exact data deletion: after deleting a training point from the model, the model should
+be as if this training point had never been seen in the ﬁrst place. The above deﬁnition can naturally be
+relaxed to approximate data deletion by requiring a bound on the distance (or divergence) between dis-
+tributions ofA(D−i) andRA(D,A(D),i). Refer to Appendix A for more details on approximate data
+deletion, especially in connection to differential privacy. We defer a full discussion of this to future work.
+A Computational Challenge Every learning algorithm,A, supports a trivial data deletion operation
+corresponding to simply retraining on the new dataset after the speciﬁed datapoint has been removed
+— namely running algorithmA on the datasetD−i. Because of this, the challenge of data deletion
+is computational: 1) Can we design a learning algorithmA, and supporting data structures, so as to
+allow for a computationally efﬁcient data deletion operation?2) For what algorithmsA is there a data
+deletion operation that runs in time sublinear in the size of the dataset, or at least sublinear in the time
+it takes to compute the original model,A(D)? 3) How do restrictions on the memory-footprint of
+the metadata contained inA(D) impact the efﬁciency of data deletion algorithms?
+Data Deletion as an Online Problem One convenient way of concretely formulating the computa-
+tional challenge of data deletion is via the lens of online algorithms [17]. Given a dataset ofn datapoints,
+a speciﬁc training algorithmA, and its corresponding deletion operationRA, one can consider a stream
+ofm≤n distinct indices,i1,i2,...,im∈{ 1,...,n}, corresponding to the sequence of datapoints to be
+deleted. The online task then is to design a data deletion operation that is given the indices{ij} one
+at a time, and must outputA(D−{i1,...,ij}) upon being given indexij. As in the extensive body of
+work on online algorithms, the goal is to minimize the amortized computation time. The amortized
+runtime in the proposed online deletion setting is a natural and meaningful way to measure deletion
+efﬁciency. A formal deﬁnition of our proposed online problem setting can be found in Appendix A.
+In online data deletion, a simple lower bound on amortized runtime emerges. All (sequential)
+learning algorithms A run in time Ω(n) under the natural assumption that A must process each
+datapoint at least once. Furthermore, in the best case,A comes with a constant time deletion operation
+(or a deletion oracle).
+Remark 3.1. In the online setting, forn datapoints andm deletion requests we establish an asymptotic
+lower bound ofΩ(nm) for the amortized computation time of any (sequential) learning algorithm.
+We refer to an algorithm achieving this lower bound asdeletion efﬁcient. Obtaining tight upper
+and lower bounds is an open question for many basic learning paradigms including ridge regression,
+decision tree models, and settings whereA corresponds to the solution to a stochastic optimization
+problem. In this paper, we do a case study onk-means clustering, showing that we can achieve deletion
+efﬁciency without sacriﬁcing statistical performance.
+3.1 General Principles for Deletion Efﬁcient Machine Learning Systems
+We identify four design principles which we envision as the pillars of deletion efﬁcient learning
+algorithms.
+3
+
+--- PDF PAGE 4 ---
+Linearity Use of linear computation allows for simple post-processing to undo the inﬂuence of
+a single datapoint on a set of parameters. Generally speaking, the Sherman-Morrison-Woodbury
+matrix identity and matrix factorization techniques can be used to derive fast and explicit formulas for
+updating linear models [55, 27, 83, 43]. For example, in the case of linear least squares regressions, QR
+factorization can be used to delete datapoints from learned weights in timeO(d2) [41, 90]. Linearity
+should be most effective in domains in which randomized [70], reservoir [89, 76], domain-speciﬁc
+[54], or pre-trained feature spaces elucidate linear relationships in the data.
+Laziness Lazy learning methods delay computation until inference time [88, 11, 6], resulting in
+trivial deletions. One of the simplest examples of lazy learning is k-nearest neighbors [32, 4, 74],
+where deleting a point from the dataset at deletion time directly translates to an updated model at
+inference time. There is a natural afﬁnity between lazy learning and non-parametric techniques
+[61, 15]. Although we did not make use of laziness for unsupervised learning in this work, pre-existing
+literature on kernel density estimation for clustering would be a natural starting place [44]. Laziness
+should be most effective in regimes when there are fewer constraints on inference time and model
+memory than training time or deletion time. In some sense, laziness can be interpreted as shifting
+computation from training to inference. As a side effect, deletion can be immensely simpliﬁed.
+Modularity In the context of deletion efﬁcient learning, modularity is the restriction of dependence
+of computation state or model parameters to speciﬁc partitions of the dataset. Under such a
+modularization, we can isolate speciﬁc modules of data processing that need to be recomputed in
+order to account for deletions to the dataset. Our notion of modularity is conceptually similar to its use
+in software design [10] and distributed computing [67]. In DC-k-means, we leverage modularity by
+managing the dependence between computation and data via the divide-and-conquer tree. Modularity
+should be most effective in regimes for which the dimension of the data is small compared to the
+dataset size, allowing for partitions of the dataset to capture the important structure and features.
+Quantization Many models come with a sense of continuity from dataset space to model space —
+small changes to the dataset should result in small changes to the (distribution over the) model. In
+statistical and computational learning theory, this idea is known to asstability [60, 47, 50, 29, 77, 68]. We
+can leverage stability by quantizing the mapping from datasets to models (either explicitly or implicitly).
+Then, for a small number of deletions, such a quantized model is unlikely to change. If this can be
+efﬁciently veriﬁed at deletion time, then it can be used for fast average-case deletions. Quantization
+is most effective in regimes for which the number of parameters is small compared to the dataset size.
+4 Deletion Efﬁcient Clustering
+Data deletion is a general challenge for machine learning. Due to its simplicity we focus onk-means
+clustering as a case study. Clustering is a widely used ML application, including on the UK Biobank
+(for example as in [33]). We propose two algorithms for deletion efﬁcientk-means clustering. In the
+context ofk-means, we treat the output centroids as the model from which we are interested in deleting
+datapoints. We summarize our proposed algorithms and state theoretical runtime complexity and
+statistical performance guarantees. Please refer to [32] for background concerningk-means clustering.
+4.1 Quantized k-Means
+We propose a quantized variant of Lloyd’s algorithm as a deletion efﬁcient solution to k-means
+clustering, called Q-k-means. By quantizing the centroids at each iteration, we show that the
+algorithm’s centroids are constant with respect to deletions with high probability. Under this notion
+of quantized stability, we can support efﬁcient deletion, since most deletions can be resolved without
+re-computing the centroids from scratch. Our proposed algorithm is distinct from other quantized
+versions ofk-means [73], which quantize the data to minimize memory or communication costs. We
+present an abridged version of the algorithm here (Algorithm 1). Detailed pseudo-code for Q-k-means
+and its deletion operation may be found in Appendix B.
+Q-k-means follows the iterative protocol as does the canonical Lloyd’s algorithm (and makes use
+of thek-means++ initialization). There are four key differences from Lloyd’s algorithm. First and
+foremost, the centroids are quantized in each iteration before updating the partition. The quantization
+maps each point to the nearest vertex of a uniformϵ-lattice [38]. To de-bias the quantization, we apply a
+random phase shift to the lattice. The particulars of the quantization scheme are discussed in Appendix
+B. Second, at various steps throughout the computation, wememoize the optimization state into the
+model’s metadata for use at deletion time (incurring an additionalO(ktd) memory cost). Third, we
+4
+
+--- PDF PAGE 5 ---
+introduce a balance correction step, which compensates forγ-imbalanced clusters by averaging current
+centroids with a momentum term based on the previous centroids. Explicitly, for someγ∈(0,1), we
+consider any partitionπκ to beγ-imbalanced if|πκ|≤ γnk . We may think ofγ as being the ratio ofthe smallest cluster size to the average cluster size. Fourth, because of the quantization, the iterations
+are no longer guaranteed to decrease the loss, so we have an early termination if the loss increases
+at any iteration. Note that the algorithm terminates almost surely.
+Algorithm 1 Quantizedk-means (abridged)
+Input: data matrixD∈ Rn×d
+Parameters:k∈ N,T∈ N,γ∈(0,1),ϵ> 0
+c←k++(D) // initialize centroids withk-means++
+Save initial centroids: save(c).
+L←k-means loss of initial partitionπ(c)
+forτ =1 toT do
+Store current centroids:c′←c
+Compute centroids:c←c(π)
+Apply correction toγ-imbalanced partitions
+Quantize to randomϵ-lattice: ˆc←Q(c;θ)
+Update partition:π′←π(ˆc)
+Save state to metadata:save(c,θ,ˆc,|π′|)
+Compute lossL′
+ifL′<L then (c,π,L)←(ˆc,π′,L′) else break
+end for
+returnc //output ﬁnal centroids as model
+Deletion in Q-k-means is straightforward. Us-
+ing the metadata saved from training time, we
+can verify if deleting a speciﬁc datapoint would
+have resulted in a different quantized centroid
+than was actually computed during training. If
+this is the case (or if the point to be deleted is
+one of randomly chosen initial centroids accord-
+ing tok-means++) we must retrain from scratch
+to satisfy the deletion request. Otherwise, we
+may satisfy deletion by updating our metadata
+to reﬂect the deletion of the speciﬁed datapoint,
+but we do not have to recompute the centroids.
+Q-k-means directly relies the principle of quanti-
+zation to enable fast deletion in expectation. It is
+also worth noting that Q-k-means also leverages
+on the principle of linearity to recycle computa-
+tion. Since centroid computation is linear in the
+datapoints, it is easy to determine the centroid
+update due to a removal at deletion time.
+Deletion Time Complexity We turn our attention to an asymptotic time complexity analysis of
+Q-k-means deletion operation. Q-k-means supports deletion by quantizing the centroids, so they are
+stable to against small perturbations (caused by deletion of a point).
+Theorem 4.1. LetD be a dataset on [0,1]d of sizen. Fix parametersT ,k,ϵ, andγ for Q-k-means.
+Then, Q-k-means supportsm deletions in timeO(m2d5/2/ϵ) in expectation, with probability over the
+randomness in the quantization phase andk-means++ initialization.
+The proof for the theorem is given in Appendix C. The intuition is as follows. Centroids are computed
+by taking an average. With enough terms in an average, the effect of a small number of those terms is
+negligible. The removal of those terms from the average can be interpreted as a small perturbation to
+the centroid. If that small perturbation is on a scale far below the granularity of the quantizingϵ-lattice,
+then it is unlikely to change the quantized value of the centroid. Thus, beyond stability veriﬁcation,
+no additional computation is required for a majority of deletion requests. This result is in expectation
+with respect to the randomized initializations and randomized quantization phase, but is actually
+worst-case over all possible (normalized) dataset instances. The number of clustersk, iterationsT ,
+and cluster imbalance ratioγ are usually small constants in many applications, and are treated as such
+here. Interestingly, for constantm andϵ, the expected deletion time is independent ofn due to the
+stability probability increasing at the same rate as the problem size (see Appendix C). Deletion time
+for this method may not scale well in the high-dimensional setting. In the low-dimensional case, the
+most interesting interplay is betweenϵ,n, andm. To obtain as high-quality statistical performance as
+possible, it would be ideal ifϵ→0 asn→∞. In this spirit, we can parameterizeϵ=n−β forβ∈(0,1).
+We will use this parameterization for theoretical analysis of the online setting in Section 4.3.
+Theoretical Statistical Performance We proceed to state a theoretical guarantee on statistical
+performance of Q-k-means, which complements the asymptotic time complexity bound of the deletion
+operation. Recall that the loss for ak-means problem instance is given by the sum of squared Euclidean
+distance from each datapoint to its nearest centroid. LetL∗ be the optimal loss for a particular problem
+instance. Achieving the optimal solution is, in general, NP-Hard [3]. Instead, we can approximate it
+withk-means++, which achievesEL++≤(8logk+16)L∗ [5].
+Corollary 4.1.1. LetL be a random variable denoting the loss of Q-k-means on a particular problem
+instance of sizen. Then EL≤ (8logk+16)L∗+ϵ√nd(8logk+16)L∗+ 14ndϵ2.
+This corollary follows from the theoretical guarantees already known to apply to Lloyd’s algorithm
+when initialized with k-means++, given by [5]. The proof can be found in Appendix C. We can
+5
+
+--- PDF PAGE 6 ---
+interpret the bound by looking at the ratio of expected loss upper bounds fork-means++ and Q-k-
+means. If we assume our problem instance is generated by iid samples from some arbitrary non-
+atomic distribution, then it follows thatL∗ =O(n). Taking the loss ratio of upper bounds yields
+EL/EL++≤1+O(dϵ2+√dϵ). Ensuring thatϵ<< 1/√d implies the upper bound is as good as that
+ofk-means++.
+4.2 Divide-and-Conquer k-Means
+Algorithm 2 DC-k-means
+Input: data matrixD∈ Rn×d
+Parameters:k∈ N,T∈ N, tree widthw∈ N, tree
+heighth∈ N
+Initialize aw-ary tree of heighth such that eachnode
+has a pointer to adataset and centroids
+fori=1 ton do
+Select a leafnode uniformly at random
+node.dataset.add(Di)
+end for
+forl=h down to0 do
+for each node in levell do
+c← k-means++(node.dataset,k,T )
+node.centroids←c
+ifl> 0 then
+node.parent.dataset.add(c)
+else
+save all nodes as metadata
+returnc //model output
+end if
+end for
+end for
+We turn our attention to another variant of
+Lloyd’s algorithm that also supports efﬁcient
+deletion, albeit through quite different means.
+We refer to this algorithm as Divide-and-Conquer
+k-means (DC-k-means). At a high-level, DC-
+k-means works by partitioning the dataset into
+small sub-problems, solving each sub-problem
+as an independentk-means instance, and recur-
+sively merging the results. We present pseudo-
+code for DC-k-means here, and we refer the
+reader to Appendix B for pseudo-code of the
+deletion operation.
+DC-k-means operates on a perfectw-ary tree
+of heighth (this could be relaxed to any rooted
+tree). The original dataset ispartitioned into each
+leaf in the tree as a uniform multinomial random
+variable with datapoints as trials and leaves as
+outcomes. At each of these leaves, we solve
+for some number of centroids via k-means++.
+When we merge leaves into their parent node,
+we construct a new dataset consisting of all the
+centroids from each leaf. Then, we compute new centroids at the parent via another instance of
+k-means++. For simplicity, we keepk ﬁxed throughout all of the sub-problems in the tree, but this
+could be relaxed. We make use of the tree hierarchy tomodularize the computation’s dependence on
+the data. At deletion time, we need only to recompute the sub-problems fromone leaf up to the root.
+This observation allows us to support fast deletion operations.
+Our method has close similarities to pre-existing distributedk-means algorithms [69, 67, 9, 7, 39, 8,
+92], but is in fact distinct (not only in that it is modiﬁed for deletion, but also in that it operates over
+general rooted trees). For simplicity, we restrict our discussion to only the simplest of divide-and-
+conquer trees. We focus on depth-1 trees withw leaves where each leaf solves fork centroids. This
+requires only one merge step with a root problem size ofkn/w.
+Analogous to howϵ serves as a knob to trade-off between deletion efﬁciency and statistical perfor-
+mance in Q-k-means, for DC-k-means, we imagine thatw might also serve as a similar knob. For
+example, ifw = 1, DC-k-means degenerates into canonical Lloyd’s (as does Q-k-means asϵ→ 0).
+The dependence of statistical performance on tree widthw is less theoretically tractable than that of
+Q-k-means onϵ, but in Appendix D, we empirically show that statistical performance tends to decrease
+asw increases, which is perhaps somewhat expected.
+As we show in our experiments, depth-1 DC-k-means demonstrates an empirically compelling trade-
+off between deletion time and statistical performance. There are various other potential extensions
+of this algorithm, such as weighting centroids based on cluster mass as they propagate up the tree or
+exploring the statistical performance of deeper trees.
+Deletion Time Complexity For ensuing asymptotic analysis, we may consider parameterizing tree
+widthw asw =Θ(nρ) forρ∈(0,1). As before, we treatk andT as small constants. Although intuitive,
+there are some technical minutia to account for to prove correctness and runtime for the DC-k-means
+deletion operation. The proof of Proposition 3.2 may be found in Appendix C.
+Proposition 4.2. LetD be a dataset onRd of sizen. Fix parametersT andk for DC-k-means. Let
+w =Θ(nρ) andρ∈(0,1) Then, with a depth-1,w-ary divide-and-conquer tree, DC-k-means supports
+m deletions in timeO(mmax{nρ,n1−ρ}d) in expectation with probability over the randomness in
+dataset partitioning.
+6
+
+--- PDF PAGE 7 ---
+4.3 Amortized Runtime Complexity in Online Deletion Setting
+We state the amortized computation time for both of our algorithms in the online deletion setting
+deﬁned in Section 3. We are in an asymptotic regime where the number of deletionsm=Θ(nα) for
+0<α< 1 (see Appendix C for more details). Recall the Ω(nm) lower bound from Section 3. For aparticular fractional powerα, an algorithm achieving the optimal asymptotic lower bound on amortized
+computation is said to beα-deletion efﬁcient. This corresponds to achieving an amortized runtime of
+O(n1−α). The following corollaries result from direct calculations which may be found in Appendix
+C. Note that Corollary 4.2.2 assumes DC-k-means is training sequentially.
+Corollary 4.2.1. Withϵ=Θ(n−β), for 0<β< 1, the Q-k-means algorithm isα-deletion efﬁcient in
+expectation ifα≤ 1−β2 .
+Corollary 4.2.2. Withw = Θ(nρ), for 0<ρ< 1, and a depth-1 w-ary divide-and-conquer tree,
+DC-k-means isα-deletion efﬁcient in expectation ifα< 1−max{1−ρ,ρ}.
+5 Experiments
+With a theoretical understanding in hand, we seek to empirically characterize the trade-off between
+runtime and performance for the proposed algorithms. In this section, we provide proof-of-concept
+for our algorithms by benchmarking their amortized runtimes and clustering quality on a simulated
+stream of online deletion requests. As a baseline, we use the canonical Lloyd’s algorithm initialized
+byk-means++ seeding [53, 5]. Following the broader literature, we refer to this baseline simply as
+k-means, and refer to our two proposed methods as Q-k-means and DC-k-means.
+Datasets We run our experiments on ﬁve real, publicly available datasets:Celltype (N =12,009,
+D = 10,K = 4) [42], Covtype (N = 15,120,D = 52,K = 7) [12], MNIST (N = 60,000,D = 784,
+K = 10) [51], Postures (N = 74,975,D = 15,K = 5) [35, 34] , Botnet (N = 1,018,298,D = 115,
+K =11)[56], and a synthetic dataset made from a Gaussian mixture model which we callGaussian
+(N =100,000,D =25,K =5). We refer the reader to Appendix D for more details on the datasets. All
+datasets come with ground-truth labels as well. Although we do not make use of the labels at learning
+time, we can use them to evaluate the statistical quality of the clustering methods.
+Online Deletion Benchmark We simulate a stream of 1,000 deletion requests, selected uniformly
+at random and without replacement. An algorithm trains once, on the full dataset, and then runs its
+deletion operation to satisfy each request in the stream, producing an intermediate model at each
+request. For the canonicalk-means baseline, deletions are satisﬁed by re-training from scratch.
+Protocol To measure statistical performance, we evaluate with three metrics (see Section 5.1) that
+measure cluster quality. To measure deletion efﬁciency, we measure the wall-clock time to complete
+our online deletion benchmark. For both of our proposed algorithms, we always ﬁx 10 iterations
+of Lloyd’s, and all other parameters are selected with simple but effective heuristics (see Appendix
+D). This alleviates the need to tune them. To set a fair k-means baseline, when reporting runtime
+on the online deletion benchmark, we also ﬁx 10 iterations of Lloyd’s, but when reporting statistical
+performance metrics, we run until convergence. We run ﬁve replicates for each method on each dataset
+and include standard deviations with all our results. We refer the reader to Appendix D for more
+experimental details.
+5.1 Statistical Performance Metrics
+To evaluate clustering performance of our algorithms, the most obvious metric is the optimization loss
+of thek-means objective. Recall that this is the sum of square Euclidean distances from each datapoint
+to its nearest centroid. To thoroughly validate the statistical performance of our proposed algorithms,
+we additionally include two canonical clustering performance metrics.
+Silhouette Coefﬁcient [72]: This coefﬁcient measures a type of correlation (between -1 and +1)
+that captures how dense each cluster is and how well-separated different clusters are. The silhouette
+coefﬁcient is computed without ground-truth labels, and uses only spatial information. Higher scores
+indicate denser, more well-separated clusters.
+Normalized Mutual Information (NMI) [87, 49]: This quantity measures the agreement of the
+assigned clusters to the ground-truth labels, up to permutation. NMI is upper bounded by 1, achieved by
+perfect assignments. Higher scores indicate better agreement between clusters and ground-truth labels.
+7
+
+--- PDF PAGE 8 ---
+5.2 Summary of Results
+We summarize our key ﬁnd-
+ings in four tables. In Tables
+1-3, we report the statistical
+clustering performance of the
+3 algorithms on each of the 6
+datasets. In Table 1, we report
+the optimization loss ratios of
+our proposed methods over the
+k-means++ baseline.
+Table 1: Loss Ratio
+Dataset k-means Q-k-means DC-k-means
+Celltype 1.0±0.0 1.158±0.099 1.439±0.157
+Covtype 1.0±0.029 1.033±0.017 1.017±0.031
+MNIST 1.0±0.002 1.11±0.004 1.014±0.003
+Postures 1.0±0.004 1.014±0.015 1.034±0.017
+Gaussian 1.0±0.014 1.019±0.019 1.003±0.014
+Botnet 1.0±0.126 1.018±0.014 1.118±0.102
+In Table 2, we report the sil-
+houette coefﬁcient for the clus-
+ters. In Table 3, we report
+the NMI. In Table 4, we report
+the amortized total runtime of
+training and deletion for each
+method. Overall, we see that
+the statistical clustering per-
+formance of the three meth-
+ods are competitive.
+Table 2: Silhouette Coefﬁcients (higher is better)
+Dataset k-means Q-k-means DC-k-means
+Celltype 0.384±0.001 0.367±0.048 0.422±0.057
+Covtype 0.238±0.027 0.203±0.026 0.222±0.017
+Gaussian 0.036±0.002 0.031±0.002 0.035±0.001
+Postures 0.107±0.003 0.107±0.004 0.109±0.005
+Gaussian 0.066±0.007 0.053±0.003 0.071±0.004
+Botnet 0.583±0.042 0.639±0.028 0.627±0.046
+Furthermore, we ﬁnd that
+both proposed algorithms
+yield orders of magnitude of
+speedup. As expected from
+the theoretical analysis, Q-k-
+means offers greater speed-ups
+when the dimension is lower
+relative to the sample size,
+whereas DC-k-means is more
+consistent across dimensional-
+ities.
+Table 3: Normalized Mutual Information (higher is better)
+Dataset k-means Q-k-means DC-k-means
+Celltype 0.36±0.0 0.336±0.032 0.294±0.067
+Covtype 0.311±0.009 0.332±0.024 0.335±0.02
+MNIST 0.494±0.006 0.459±0.011 0.494±0.004
+Gaussian 0.319±0.024 0.245±0.024 0.318±0.024
+Postures 0.163±0.018 0.169±0.012 0.173±0.011
+Botnet 0.708±0.048 0.73±0.015 0.705±0.039
+Table 4: Amortized Runtime in Online Deletion Benchmark (Train once + 1,000 Deletions)
+k-means Q-k-means DC-k-means
+Dataset Runtime (s) Runtime (s) Speedup Runtime (s) Speedup
+Celltype 4.241±0.248 0.026±0.011 163 .286× 0.272±0.007 15 .6×
+Covtype 6.114±0.216 0.454±0.276 13 .464× 0.469±0.021 13 .048×
+MNIST 65.038±1.528 29.386±0.728 2 .213× 2.562±0.056 25 .381×
+Postures 26.616±1.222 0.413±0.305 64 .441× 1.17±0.398 22 .757×
+Gaussian 206.631±67.285 0.393±0.104 525 .63× 5.992±0.269 34 .483×
+Botnet 607.784±64.687 1.04±0.368 584 .416× 8.568±0.652 70 .939×
+Figure 1: Online deletion efﬁciency: # of deletions vs. amortized runtime (secs) for 3 algorithms on 6 datasets.
+8
+
+--- PDF PAGE 9 ---
+In particular, note thatMNIST has the highestd/n ratio of the datasets we tried, followed byCovtype,
+These two datasets are, respectively, the datasets for which Q- k-means offers the least speedup.
+On the other hand, DC-k-means offers consistently increasing speedup asn increases, for ﬁxedd.
+Furthermore, we see that Q-k-means tends to have higher variance around its deletion efﬁciency,
+due to the randomness in centroid stabilization having a larger impact than the randomness in the
+dataset partitioning. We remark that 1,000 deletions is less than 10% of every dataset we test on, and
+statistical performance remains virtually unchanged throughout the benchmark. In Figure 1, we plot
+the amortized runtime on the online deletion benchmark as a function of number of deletions in the
+stream. We refer the reader to Appendix D for supplementary experiments providing more detail on
+our methods.
+6 Discussion
+At present, the main options for deletion efﬁcient supervised methods are linear models, support vector
+machines, and non-parametric regressions. While our analysis here focuses on the concrete problem
+of clustering, we have proposed four design principles which we envision as the pillars of deletion
+efﬁcient learning algorithms. We discuss the potential application of these methods to other supervised
+learning techniques.
+Segmented Regression Segmented (or piece-wise) linear regression is a common relaxation of
+canonical regression models [58, 59, 57]. It should be possible to support a variant of segmented
+regression by combining Q-k-means with linear least squares regression. Each cluster could be given
+a separate linear model, trained only on the datapoints in said cluster. At deletion time, Q-k-means
+would likely keep the clusters stable, enabling a simple linear update to the model corresponding to the
+cluster from which the deleted point belonged.
+Kernel Regression Kernel regressions in the style of random Fourier features [70] could be readily
+amended to support efﬁcient deletions for large-scale supervised learning. Random features do not
+depend on data, and thus only the linear layer over the feature space requires updating for deletion.
+Furthermore, random Fourier feature methods have been shown to have afﬁnity for quantization [91].
+Decision Trees and Random Forests Quantization is also a promising approach for decision trees.
+By quantizing or randomizing decision tree splitting criteria (such as in [ 36]) it seems possible to
+support efﬁcient deletion. Furthermore, random forests have a natural afﬁnity with bagging, which
+naturally can be used to impose modularity.
+Deep Neural Networks and Stochastic Gradient Descent A line of research has observed the
+robustness of neural network training robustness to quantization and pruning [84, 46, 40, 71, 25, 52].
+It could be possible to leverage these techniques to quantize gradient updates during SGD-style
+optimization, enabling a notion of parameter stability analgous to that in Q-k-means. This would
+require larger batch sizes and fewer gradient steps in order to scale well. It is also possible that
+approximate deletion methods may be able to overcome shortcomings of exact deletion methods for
+large neural models.
+7 Conclusion
+In this work, we developed a notion of deletion efﬁciency for large-scale learning systems, proposed
+provably deletion efﬁcient unsupervised clustering algorithms, and identiﬁed potential algorithmic
+principles that may enable deletion efﬁciency for other learning algorithms and paradigms. We have
+only scratched the surface of understanding deletion efﬁciency in learning systems. Throughout, we
+made a number of simplifying assumptions, such that there is only one model and only one database
+in our system. We also assumed that user-based deletion requests correspond to only a single data
+point. Understanding deletion efﬁciency in a system with many models and many databases, as well as
+complex user-to-data relationships, is an important direction for future work.
+Acknowledgments: This research was partially supported by NSF Awards AF:1813049,
+CCF:1704417, and CCF 1763191, NIH R21 MD012867-01, NIH P30AG059307, an Ofﬁce of Naval
+Research Young Investigator Award (N00014-18-1-2295), a seed grant from Stanford’s Institute for
+Human-Centered AI, and the Chan-Zuckerberg Initiative. We would also like to thank I. Lemhadri, B.
+He, V . Bagaria, J. Thomas and anonymous reviewers for helpful discussion and feedback.
+9
+
+--- PDF PAGE 10 ---
+References
+[1] M. Abadi, A. Chu, I. Goodfellow, H. B. McMahan, I. Mironov, K. Talwar, and L. Zhang. Deep
+learning with differential privacy. In Proceedings of the 2016 ACM SIGSAC Conference on
+Computer and Communications Security, pages 308–318. ACM, 2016.
+[2] Y . S. Abu-Mostafa, M. Magdon-Ismail, and H.-T. Lin.Learning from data, volume 4. AMLBook
+New York, NY , USA:, 2012.
+[3] D. Aloise, A. Deshpande, P. Hansen, and P. Popat. Np-hardness of euclidean sum-of-squares
+clustering. Machine learning, 75(2):245–248, 2009.
+[4] N. S. Altman. An introduction to kernel and nearest-neighbor nonparametric regression. The
+American Statistician, 46(3):175–185, 1992.
+[5] D. Arthur and S. Vassilvitskii. k-means++: The advantages of careful seeding. InProceedings of
+the eighteenth annual ACM-SIAM symposium on Discrete algorithms, pages 1027–1035. Society
+for Industrial and Applied Mathematics, 2007.
+[6] C. G. Atkeson, A. W. Moore, and S. Schaal. Locally weighted learning for control. In Lazy
+learning, pages 75–113. Springer, 1997.
+[7] O. Bachem, M. Lucic, and A. Krause. Distributed and provably good seedings for k-means in
+constant rounds. In Proceedings of the 34th International Conference on Machine Learning-
+Volume 70, pages 292–300. JMLR. org, 2017.
+[8] B. Bahmani, B. Moseley, A. Vattani, R. Kumar, and S. Vassilvitskii. Scalable k-means++.
+Proceedings of the VLDB Endowment, 5(7):622–633, 2012.
+[9] M.-F. F. Balcan, S. Ehrlich, and Y . Liang. Distributedk-means andk-median clustering on
+general topologies. In Advances in Neural Information Processing Systems, pages 1995–2003,
+2013.
+[10] O. Berman and N. Ashraﬁ. Optimization models for reliability of modular software systems.
+IEEE Transactions on Software Engineering, 19(11):1119–1123, 1993.
+[11] M. Birattari, G. Bontempi, and H. Bersini. Lazy learning meets the recursive least squares
+algorithm. In Proceedings of the 1998 Conference on Advances in Neural Information Processing
+Systems II, pages 375–381, Cambridge, MA, USA, 1999. MIT Press.
+[12] J. A. Blackard and D. J. Dean. Comparative accuracies of artiﬁcial neural networks and dis-
+criminant analysis in predicting forest cover types from cartographic variables.Computers and
+electronics in agriculture, 24(3):131–151, 1999.
+[13] D. Bogdanov, L. Kamm, S. Laur, and V . Sokk. Implementation and evaluation of an algorithm for
+cryptographically private principal component analysis on genomic data.IEEE/ACM transactions
+on computational biology and bioinformatics, 15(5):1427–1432, 2018.
+[14] K. Bonawitz, V . Ivanov, B. Kreuter, A. Marcedone, H. B. McMahan, S. Patel, D. Ramage,
+A. Segal, and K. Seth. Practical secure aggregation for privacy-preserving machine learning. In
+Proceedings of the 2017 ACM SIGSAC Conference on Computer and Communications Security,
+pages 1175–1191. ACM, 2017.
+[15] G. Bontempi, H. Bersini, and M. Birattari. The local paradigm for modeling and control: from
+neuro-fuzzy to lazy learning. Fuzzy sets and systems, 121(1):59–72, 2001.
+[16] R. Bost, R. A. Popa, S. Tu, and S. Goldwasser. Machine learning classiﬁcation over encrypted
+data. In NDSS, 2015.
+[17] L. Bottou. Online learning and stochastic approximations.On-line learning in neural networks,
+17(9):142, 1998.
+[18] Y . Cao and J. Yang. Towards making systems forget with machine unlearning. In2015 IEEE
+Symposium on Security and Privacy, pages 463–480. IEEE, 2015.
+[19] G. Cauwenberghs and T. Poggio. Incremental and decremental support vector machine learning.
+In Advances in neural information processing systems, pages 409–415, 2001.
+10
+
+--- PDF PAGE 11 ---
+[20] K. Chaudhuri, C. Monteleoni, and A. D. Sarwate. Differentially private empirical risk minimiza-
+tion. Journal of Machine Learning Research, 12(Mar):1069–1109, 2011.
+[21] K. Chaudhuri, A. D. Sarwate, and K. Sinha. A near-optimal algorithm for differentially-private
+principal components. The Journal of Machine Learning Research, 14(1):2905–2943, 2013.
+[22] D. Coomans and D. L. Massart. Alternative k-nearest neighbour rules in supervised pattern
+recognition: Part 1. k-nearest neighbour classiﬁcation by using alternative voting rules.Analytica
+Chimica Acta, 136:15–27, 1982.
+[23] Council of European Union. Council regulation (eu) no 2012/0011, 2014.https://eur-lex.
+europa.eu/legal-content/EN/TXT/?uri=CELEX:52012PC0011.
+[24] Council of European Union. Council regulation (eu) no 2016/678, 2014.https://eur-lex.
+europa.eu/eli/reg/2016/679/oj.
+[25] M. Courbariaux, Y . Bengio, and J.-P. David. Training deep neural networks with low precision
+multiplications. arXiv preprint arXiv:1412.7024, 2014.
+[26] T. M. Cover and J. A. Thomas. Elements of information theory. John Wiley & Sons, 2012.
+[27] R. E. W. D. A. Belsley, E. Kuh.Regression Diagnostics: Identifying Inﬂuential Data and Sources
+of Collinearity. John Wiley & Sons, Inc., New York, NY , USA, 1980.
+[28] S. Dasgupta and A. Gupta. An elementary proof of a theorem of johnson and lindenstrauss.
+Random Structures and Algorithms, 22(1):60–65, 2003.
+[29] L. Devroye and T. Wagner. Distribution-free performance bounds for potential function rules.
+IEEE Transactions on Information Theory, 25(5):601–604, 1979.
+[30] C. Dwork, A. Roth, et al. The algorithmic foundations of differential privacy.Foundations and
+Trends in Theoretical Computer Science, 9(3–4):211–407, 2014.
+[31] Z. Erkin, T. Veugen, T. Toft, and R. L. Lagendijk. Generating private recommendations efﬁciently
+using homomorphic encryption and data packing.IEEE transactions on information forensics
+and security, 7(3):1053–1066, 2012.
+[32] J. Friedman, T. Hastie, and R. Tibshirani. The elements of statistical learning. Number 10.
+Springer series in statistics New York, 2001.
+[33] K. J. Galinsky, P.-R. Loh, S. Mallick, N. J. Patterson, and A. L. Price. Population structure of
+uk biobank and ancient eurasians reveals adaptation at genes inﬂuencing blood pressure.The
+American Journal of Human Genetics, 99(5):1130–1139, 2016.
+[34] A. Gardner, C. A. Duncan, J. Kanno, and R. Selmic. 3d hand posture recognition from small
+unlabeled point sets. In 2014 IEEE International Conference on Systems, Man, and Cybernetics
+(SMC), pages 164–169. IEEE, 2014.
+[35] A. Gardner, J. Kanno, C. A. Duncan, and R. Selmic. Measuring distance between unordered
+sets of different sizes. InProceedings of the IEEE Conference on Computer Vision and Pattern
+Recognition, pages 137–143, 2014.
+[36] P. Geurts, D. Ernst, and L. Wehenkel. Extremely randomized trees.Machine learning, 63(1):3–42,
+2006.
+[37] A. Ghorbani and J. Zou. Data shapley: Equitable valuation of data for machine learning.arXiv
+preprint arXiv:1904.02868, 2019.
+[38] R. M. Gray and D. L. Neuhoff. Quantization. IEEE transactions on information theory ,
+44(6):2325–2383, 1998.
+[39] S. Guha, R. Rastogi, and K. Shim. Cure: an efﬁcient clustering algorithm for large databases. In
+ACM Sigmod Record, pages 73–84. ACM, 1998.
+[40] P. Gysel, J. Pimentel, M. Motamedi, and S. Ghiasi. Ristretto: A framework for empirical study
+of resource-efﬁcient inference in convolutional neural networks.IEEE Transactions on Neural
+Networks and Learning Systems, 2018.
+11
+
+--- PDF PAGE 12 ---
+[41] S. Hammarling and C. Lucas. Updating the qr factorization and the least squares problem.Tech.
+Report, The University of Manchester (2008), 2008.
+[42] X. Han, R. Wang, Y . Zhou, L. Fei, H. Sun, S. Lai, A. Saadatpour, Z. Zhou, H. Chen, F. Ye, et al.
+Mapping the mouse cell atlas by microwell-seq.Cell, 172(5):1091–1107, 2018.
+[43] N. J. Higham. Accuracy and stability of numerical algorithms, volume 80. Siam, 2002.
+[44] A. Hinneburg and H.-H. Gabriel. Denclue 2.0: Fast clustering based on kernel density estimation.
+In International symposium on intelligent data analysis, pages 70–80. Springer, 2007.
+[45] W. B. Johnson and J. Lindenstrauss. Extensions of lipschitz mappings into a hilbert space.
+Contemporary mathematics, 26(189-206):1, 1984.
+[46] N. P. Jouppi, C. Young, N. Patil, D. Patterson, G. Agrawal, R. Bajwa, S. Bates, S. Bhatia, N. Boden,
+A. Borchers, et al. In-datacenter performance analysis of a tensor processing unit. InComputer
+Architecture (ISCA), 2017 ACM/IEEE 44th Annual International Symposium on, pages 1–12.
+IEEE, 2017.
+[47] M. Kearns and D. Ron. Algorithmic stability and sanity-check bounds for leave-one-out cross-
+validation. Neural computation, 11(6):1427–1453, 1999.
+[48] A. Knoblauch. Closed-form expressions for the moments of the binomial probability distribution.
+SIAM Journal on Applied Mathematics, 69(1):197–204, 2008.
+[49] Z. F. Knops, J. A. Maintz, M. A. Viergever, and J. P. Pluim. Normalized mutual information
+based registration using k-means clustering and shading correction. Medical image analysis,
+10(3):432–439, 2006.
+[50] S. Kutin and P. Niyogi. Almost-everywhere algorithmic stability and generalization error: Tech.
+rep. Technical report, TR-2002-03: University of Chicago, Computer Science Department, 2002.
+[51] Y . LeCun, L. Bottou, Y . Bengio, P. Haffner, et al. Gradient-based learning applied to document
+recognition. Proceedings of the IEEE, 86(11):2278–2324, 1998.
+[52] D. Lin, S. Talathi, and S. Annapureddy. Fixed point quantization of deep convolutional networks.
+In International Conference on Machine Learning, pages 2849–2858, 2016.
+[53] S. Lloyd. Least squares quantization in pcm.IEEE transactions on information theory, 28(2):129–
+137, 1982.
+[54] D. G. Lowe et al. Object recognition from local scale-invariant features. In ICCV, number 2,
+pages 1150–1157, 1999.
+[55] J. H. Maindonald. Statistical Computation. John Wiley & Sons, Inc., New York, NY , USA, 1984.
+[56] Y . Meidan, M. Bohadana, Y . Mathov, Y . Mirsky, A. Shabtai, D. Breitenbacher, and Y . Elovici.
+N-baiot—network-based detection of iot botnet attacks using deep autoencoders.IEEE Pervasive
+Computing, 17(3):12–22, 2018.
+[57] V . M. Muggeo. Estimating regression models with unknown break-points.Statistics in medicine,
+22(19):3055–3071, 2003.
+[58] V . M. Muggeo. Testing with a nuisance parameter present only under the alternative: a score-
+based approach with application to segmented modelling.Journal of Statistical Computation and
+Simulation, 86(15):3059–3067, 2016.
+[59] V . M. Muggeo et al. Segmented: an r package to ﬁt regression models with broken-line relation-
+ships. R news, 8(1):20–25, 2008.
+[60] S. Mukherjee, P. Niyogi, T. Poggio, and R. Rifkin. Learning theory: stability is sufﬁcient
+for generalization and necessary and sufﬁcient for consistency of empirical risk minimization.
+Advances in Computational Mathematics, 25(1-3):161–193, 2006.
+[61] E. A. Nadaraya. On estimating regression.Theory of Probability & Its Applications, 9(1):141–142,
+1964.
+12
+
+--- PDF PAGE 13 ---
+[62] V . Nikolaenko, U. Weinsberg, S. Ioannidis, M. Joye, D. Boneh, and N. Taft. Privacy-preserving
+ridge regression on hundreds of millions of records. InSecurity and Privacy (SP), 2013 IEEE
+Symposium on, pages 334–348. IEEE, 2013.
+[63] O. Ohrimenko, F. Schuster, C. Fournet, A. Mehta, S. Nowozin, K. Vaswani, and M. Costa.
+Oblivious multi-party machine learning on trusted processors. InUSENIX Security Symposium,
+pages 619–636, 2016.
+[64] N. Papernot, M. Abadi, U. Erlingsson, I. Goodfellow, and K. Talwar. Semi-supervised knowledge
+transfer for deep learning from private training data.arXiv preprint arXiv:1610.05755, 2016.
+[65] F. Pedregosa, G. Varoquaux, A. Gramfort, V . Michel, B. Thirion, O. Grisel, M. Blondel, P. Pretten-
+hofer, R. Weiss, V . Dubourg, et al. Scikit-learn: Machine learning in python.Journal of machine
+learning research, 12(Oct):2825–2830, 2011.
+[66] F. Pedregosa, G. Varoquaux, A. Gramfort, V . Michel, B. Thirion, O. Grisel, M. Blondel, P. Pret-
+tenhofer, R. Weiss, V . Dubourg, J. Vanderplas, A. Passos, D. Cournapeau, M. Brucher, M. Perrot,
+and E. Duchesnay. Scikit-learn: Machine learning in Python. Journal of Machine Learning
+Research, 12:2825–2830, 2011.
+[67] D. Peleg. Distributed computing. SIAM Monographs on discrete mathematics and applications,
+5:1–1, 2000.
+[68] T. Poggio, R. Rifkin, S. Mukherjee, and P. Niyogi. General conditions for predictivity in learning
+theory. Nature, 428(6981):419, 2004.
+[69] J. Qin, W. Fu, H. Gao, and W. X. Zheng. Distributed k-means algorithm and fuzzyc-means
+algorithm for sensor networks based on multiagent consensus theory. IEEE transactions on
+cybernetics, 47(3):772–783, 2016.
+[70] A. Rahimi and B. Recht. Random features for large-scale kernel machines. InAdvances in neural
+information processing systems, pages 1177–1184, 2008.
+[71] M. Rastegari, V . Ordonez, J. Redmon, and A. Farhadi. Xnor-net: Imagenet classiﬁcation using
+binary convolutional neural networks. In European Conference on Computer Vision, pages
+525–542. Springer, 2016.
+[72] P. J. Rousseeuw. Silhouettes: a graphical aid to the interpretation and validation of cluster analysis.
+Journal of computational and applied mathematics, 20:53–65, 1987.
+[73] V . Schellekens and L. Jacques. Quantized compressive k-means.IEEE Signal Processing Letters,
+25(8):1211–1215, 2018.
+[74] S. Schelter. “amnesia”–towards machine learning models that can forget user data very fast. In
+1st International Workshop on Applied AI for Database Systems and Applications (AIDB’19),
+2019.
+[75] F. Schomm, F. Stahl, and G. V ossen. Marketplaces for data: an initial survey.ACM SIGMOD
+Record, 42(1):15–26, 2013.
+[76] B. Schrauwen, D. Verstraeten, and J. Van Campenhout. An overview of reservoir computing:
+theory, applications and implementations. InProceedings of the 15th european symposium on
+artiﬁcial neural networks. p. 471-482 2007, pages 471–482, 2007.
+[77] S. Shalev-Shwartz, O. Shamir, N. Srebro, and K. Sridharan. Learnability, stability and uniform
+convergence. Journal of Machine Learning Research, 11(Oct):2635–2670, 2010.
+[78] C. E. Shannon. Communication theory of secrecy systems. Bell system technical journal ,
+28(4):656–715, 1949.
+[79] C. Sudlow, J. Gallacher, N. Allen, V . Beral, P. Burton, J. Danesh, P. Downey, P. Elliott, J. Green,
+M. Landray, et al. Uk biobank: an open access resource for identifying the causes of a wide range
+of complex diseases of middle and old age.PLoS medicine, 12(3):e1001779, 2015.
+[80] H.-L. Truong, M. Comerio, F. De Paoli, G. Gangadharan, and S. Dustdar. Data contracts for
+cloud-based data marketplaces.International Journal of Computational Science and Engineering,
+7(4):280–295, 2012.
+13
+
+--- PDF PAGE 14 ---
+[81] C.-H. Tsai, C.-Y . Lin, and C.-J. Lin. Incremental and decremental training for linear classiﬁcation.
+In Proceedings of the 20th ACM SIGKDD international conference on Knowledge discovery and
+data mining, pages 343–352. ACM, 2014.
+[82] S. Van Der Walt, S. C. Colbert, and G. Varoquaux. The numpy array: a structure for efﬁcient
+numerical computation. Computing in Science & Engineering, 13(2):22, 2011.
+[83] C. F. Van Loan and G. H. Golub.Matrix computations. Johns Hopkins University Press, 1983.
+[84] V . Vanhoucke, A. Senior, and M. Z. Mao. Improving the speed of neural networks on cpus.
+Citeseer.
+[85] M. Veale, R. Binns, and L. Edwards. Algorithms that remember: model inversion attacks and
+data protection law. Philosophical Transactions of the Royal Society A: Mathematical, Physical
+and Engineering Sciences, 376(2133):20180083, 2018.
+[86] E. F. Villaronga, P. Kieseberg, and T. Li. Humans forget, machines remember: Artiﬁcial
+intelligence and the right to be forgotten. Computer Law & Security Review, 34(2):304–313,
+2018.
+[87] N. X. Vinh, J. Epps, and J. Bailey. Information theoretic measures for clusterings comparison:
+Variants, properties, normalization and correction for chance. Journal of Machine Learning
+Research, 11(Oct):2837–2854, 2010.
+[88] G. I. Webb. Lazy Learning, pages 571–572. Springer US, 2010.
+[89] J. Yin and Y . Meng. Self-organizing reservior computing with dynamically regulated cortical
+neural networks. InThe 2012 International Joint Conference on Neural Networks (IJCNN), pages
+1–7. IEEE, 2012.
+[90] S. Zeb and M. Yousaf. Updating qr factorization procedure for solution of linear least squares
+problem with equality constraints. Journal of inequalities and applications, 2017(1):281, 2017.
+[91] J. Zhang, A. May, T. Dao, and C. Ré. Low-precision random fourier features for memory-
+constrained kernel approximation. arXiv preprint arXiv:1811.00155, 2018.
+[92] W. Zhao, H. Ma, and Q. He. Parallel k-means clustering based on mapreduce. InIEEE Interna-
+tional Conference on Cloud Computing, pages 674–679. Springer, 2009.
+14
+
+--- PDF PAGE 15 ---
+A Supplementary Materials
+Here we provide material supplementary to the main text. While some of the material provided here
+may be somewhat redundant, it also contains technical minutia perhaps too detailed for the main body.
+A.1 Online Data Deletion
+We precisely deﬁne the notion of alearning algorithm for theoretical discussion in the context of data
+deletion.
+Deﬁnition A.1. Learning Algorithm
+A learning algorithmA is an algorithm (on some standard model of computation) taking values in
+some hypothesis space and metadata spaceH×M based on an input datasetD. Learning algorithm
+A may be randomized, implying a conditional distribution overH×M givenD. Finally, learning
+algorithms must process each datapoint inD at least once, and are constrained to sequential computation
+only, yielding a runtime bounded byΩ(n).
+We re-state the deﬁnition of data deletion. We distinguish between a deletion operation and a
+robust deletion operation. We focus on the former throughout our main body, as it is appropriate for
+average-case analysis in a non-security context. We use=d to denote distributional equality.
+Deﬁnition A.2. Data Deletion Operation
+Fix any dataset D and learning algorithm A. Operation RA is a deletion operation for A if
+RA(D,A(D),i)=dA(D−i) for anyi selected independently ofA(D).
+For notational simplicity, we may letRA refer to an entire sequence of deletions (∆={i1,i2,...,im})
+by writingRA(D,A(D),∆). This notation means the output of a sequence of applications of RA
+to eachi in deletion sequence ∆. We also may drop the dependence on A when it is understood
+for whichA the deletion operationR corresponds. We also drop the arguments forA andR when
+they are understood from context. For example, when datasetD can be inferred from context, we let
+A−i directly meanA(D−i) and when and deletion stream∆ can be inferred, we letR directly mean
+R(D,A(D),∆).
+Our deﬁnition is somewhat analogous toinformation-theoretic (or perfect) secrecy in cryptography
+[78]. Much like in cryptography, it is possible to relax to weaker notions – for example, by statistically
+approximating deletion and bounding the amount of computation some hypothetical adversary could
+use to determine if a genuine deletion took place. Such relaxations are required for encryption
+algorithms because perfect secrecy can only be achieved via one-time pad [ 78]. In the context of
+deletion operations, retraining from scratch is, at least slightly, analogous to one-time pad encryption:
+both are simple solutions that satisfy distributional equality requirements, but both solutions are
+impractical. However, unlike in encryption, when it comes to deletion, we can, in fact, at least for some
+learning algorithms, ﬁnd deletion operations that would be both practical and perfect.
+The upcoming robust deﬁnition may be of more interest in a worst-case, security setting. In such
+a setting, an adaptive adversary makes deletion requests while also having perfect eavesdropping
+capabilities to the server (or at least the internal state of the learning algorithm, model and metadata).
+Deﬁnition A.3. Robust Data Deletion Operation
+Fix any dataset D and learning algorithm A. Operation RA is a robust deletion operation if
+RA(D,A(D),i) =dA(D−i) in distribution, for anyi, perhaps selected by an adversarial agent with
+knowledge ofA(D).
+To illustrate the difference between these two deﬁnitions, consider Q-k-means and DC-k-means.
+Assume an adversary has compromised the server with read-access and gained knowledge of the
+algorithm’s internal state. Further assume that said adversary may issue deletion requests. Such a
+powerful adversary could compromise the exactness of DC-k-means deletion operations by deleting
+datapoints from speciﬁc leaves. For example, if the adversary always deletes datapoints partitioned to
+the ﬁrst leaf, then the number of datapoints assigned to each leaf is no longer uniform or independent
+of deletion requests. In principle, this, at least rigorously speaking, violates equality in distribution.
+Note that this can only occur if requests are somehow dependent on the partition. However, despite an
+adversary being able to compromise the correctness of the deletion operation, it cannot compromise
+the efﬁciency. That is because efﬁciency depends on the maximum number of datapoints partitioned to
+a particular leaf, a quantity which is decided randomly without input from the adversary.
+15
+
+--- PDF PAGE 16 ---
+In the case of Q-k-means we can easily see the deletion is robust to the adversary by the enforced
+equality of outcome imposed by the deletion operation. However, an adversary with knowledge of
+algorithm state could make the Q-k-means deletion operation entirely inefﬁcient by always deleting
+an initial centroid. This causes every single deletion to be satisﬁed by retraining from scratch. From
+the security perspective, it could be of interest to study deletion operations that are both robust and
+efﬁcient.
+We continue by deﬁning theonline data deletion setting in theaverage-case.
+Deﬁnition A.4. Online Data Deletion (Average-Case)
+We may formally deﬁne the runtime in the online deletion setting as the expected runtime of
+Algorithm 3. We amortize the total runtime bym.
+Algorithm 3 Online Data Deletion
+Input: DatasetD, learning algorithmA, deletion operationR
+Parameters:α∈(0,1)
+µ←A(D)
+m←Θ(|D|α)
+forτ =1 tom do
+i←Unif[1,...,|D|] //constant time
+µ←R(D,µ,i)
+D←D−i //constant time
+end for
+Fractional power regime.For dataset sizen, whenm=Θ(nα) for 0<α< 1, we say we are in the
+fractional power regime. For k-means, our proposed algorithms achieve the ideal lower bound for
+small enoughα, but not for allα in (0,1).
+Online data deletion is interesting in both theaverage-case setting (treated here), where the indices
+{i1,...,im} are chosen uniformly and independently without replacement, as well as in aworst-case
+setting, where the sequence of indices is computed adversarially (left for future work). It may also
+be practical to include a bound on the amount of memory available to the data deletion operation and
+model (including metadata) as an additional constraint.
+Deﬁnition A.5. Deletion Efﬁcient Learning Algorithm
+Recall the Ω(n/m) lower bound on amortized computation for any sequential learning algorithm in
+the online deletion setting (Section 2). Given some fractional power scalingm= Θ(nα), we say an
+algorithmA isα-deletion efﬁcient if it runs Algorithm 3 in amortized timeO(n1−α).
+Inference Time Of course, lazy learning and non-parametric techniques are a clear exception to
+our notions of learning algorithm. For these methods, data is processed at inference time rather than
+training time – a more complete study of the systems trade-offs between training time, inference time,
+and deletion time is left for future work.
+A.2 Approximate Data Deletion
+We present one possible relaxation from exact toapproximate data deletion.
+Deﬁnition A.6. Approximate deletion
+We say that such a data deletion operationRA is anδ-deletion for algorithmA if, for allD and for
+every measurable subsetS⊆H×M:
+Pr[A(D−i)∈S|D−i]≥δPr[RA(D,A(D),i)∈S|D−i]
+The above deﬁnition corresponds to requiring that the probability that the data deletion operation
+returns a model in some speciﬁed set,S, cannot be more than aδ−1 factor larger than the probability that
+algorithmA retrained on the datasetD−i returns a model in that set. We note that the above deﬁnition
+does allow for the possibility that some outcomes that have positive probability underA(D−i) have
+zero probability under the deletion operation. In such a case, an observer could conclude that the model
+was returned by runningA from scratch.
+16
+
+--- PDF PAGE 17 ---
+A.2.1 Approximate Deletion and Differential Privacy
+We recall the deﬁnition of differential privacy [30]. A map,A, from a datasetD to a set of outputs,H,
+is said to beϵ-differentially private if, for any two datasetsD1,D2 that differ in a single datapoint, and
+any subsetS⊂H, Pr[A(D1)∈S]≤eϵ·Pr[A(D2)∈S].
+Under the relaxed notion of data deletion, it is natural to consider privatization as a manner to
+support approximation deletion. The idea could be to privatize the model, and then resolve deletion
+requests by ignoring them. However, there are some nuances involved here that one should be careful
+of. For example, differential privacy does not privatize the number of datapoints, but this should not
+be leaked in data deletion. Furthermore, since we wish to support a stream of deletions in the online
+setting, we would need to usegroup differential privacy[30], which can greatly increase the amount
+of noise needed for privatization. Even worse, this requires selecting the group size (i.e. total privacy
+budget) during training time (at least for canonical constructions such as the Laplace mechanism). In
+differential privacy, this group size is not necessarily a hidden parameter. In the context of deletion,
+it could leak information about the total dataset size as well as how many deletions any given model
+instance has processed. While privatization-like methods are perhaps a viable approach to support
+approximate deletion, there remain some technical details to work out, and this is left for future work.
+B Algorithmic Details
+In Appendix B, we present psuedo-code for the algorithms described in Section 3. We also reference
+https://github.com/tginart/deletion-efficient-kmeans for Python implementations of
+our algorithms.
+B.1 Quantized k-Means
+We present the psuedo-code for Q-k-means (Algo. 4). Q-k-means follows the iterative protocol as
+the canonical Lloyd’s (and makes use of thek-means++ initialization). As mentioned in the main
+body, there are four key variations from the canonical Lloyd’s algorithm that make this method
+different: quantization, memoization, balance correction, and early termination. The memoization of
+the optimization state and the early termination for increasing loss are self-explanatory from Algo. 4.
+We provide more details concerning the quantization step and the balance correction in Appendix B.1.1
+and B.1.2 respectively.
+Algorithm 4 Quantizedk-means
+Input: data matrixD∈ Rn×d
+Parameters:k∈ N,T∈ N,γ∈(0,1),ϵ> 0
+c←k++(D) // initialize centroids withk-means++
+Save initial centroids: save(c).
+L←k-means loss of initial partitionπ
+forτ =1 toT do
+Store current centroids:c′←c
+Compute centroids:c←c(π)
+forκ=1 tok do
+if|π(cκ)|<γnk thenApply correction toγ-imbalanced partition:
+cκ←|π(cκ)|cκ+(γnk−|π(cκ)|)c′κ
+end if
+end for
+Generate random phaseθ∼ Unif[− 12, 12]d
+Quantize toϵ-lattice: ˆc←Q(c;θ)
+Update partition:π′←π(ˆc)
+Save state to metadata:save(c,θ,ˆc,|π′|)
+Compute lossL′
+ifL′<L then
+(c,π,L)←(ˆc,π′,L′) //update state
+else
+break
+end if
+end for
+returnc //output ﬁnal centroids as model
+17
+
+--- PDF PAGE 18 ---
+Although it is rare, it is possible for a Lloyd’s iteration to result in a degenerate (empty) cluster. In
+this scenario, we have two reasonable options. All of the theoretical guarantees are remain valid under
+both of the following options. The ﬁrst option is to re-initialize a new cluster via ak-means++ seeding.
+Since the number of clustersk and iterationsT are constant, this does not impact any of the asymptotic
+deletion efﬁciency results. The second option is to simply leave a degenerate partition. This does not
+impact the upper bound on expected statistical performance which is derived only as a function of
+thek-means++ initialization. For most datasets, this issue hardly matters in practice, since Lloyd’s
+iterations do not usually produce degenerate clusters (even the presence of quantization noise). In our
+implementation, we have chosen to re-initialize degenerate clusters, and are careful to account for this
+in our metadata, since such a re-initialization could trigger the need to retrain at deletion time if the
+re-initialized point is part of the deletion stream.
+We present the pseudo-code for the deletion operation (Algo. 5), and then elaborate on the quantiza-
+tion scheme and balance correction.
+Algorithm 5 Deletion Op for Q-k-means
+Input: data matrixD∈ Rn×d, target deletion indexi, training metadata
+Obtain target deletion pointp←Di
+Retrieve initial centroids from metadata:load(c0)
+ifp∈c0 then
+// Selected initial point.
+return Q-k-means(D−i) // Need to retrain from scratch.
+else
+forτ =1 toT do
+Retrieve state for iterationτ: load(c,θ,ˆc,|π|)
+Cluster assignment ofp:κ← argmink|p−ck|
+Perturbed centroid:c′κ←cκ−p/|π(cκ)|
+Applyγ-correction toc′κ if necessary
+Quantize perturbed centroid: ˆc′κ←Q(c′κ;θ)
+if ˆc′κ⁄= ˆcκ then
+// Centroid perturbed→ unstable quantization
+return Q-k-means(D−i) // Need to retrain from scratch.
+end if
+Update metadata with perturbed state:save(c′,θ,ˆc′,|π′|)
+end for
+end if
+UpdateD←D−i
+return ˆc //Successfully veriﬁed centroid stability
+We proceed elaborate on the details of the balance correction and quantization steps
+B.1.1 γ-Balanced Clusters
+Deﬁnition B.1. γ-Balanced
+Given a partition π, we say it us γ-balanced if|πκ|≥ γnk for all partitions κ. The partition isγ-imbalanced if it is notγ-balanced.
+In Q-k-means, imbalanced partitions can lead to unstable quantized centroids. Hence, it is preferable
+to avoid such partitions. As can be seen in the pseudo-code, we add mass to small clusters to correct
+forγ-unbalance. At each iteration we apply the following formula on all clusters such that|πκ|≥ γnk :
+cκ←|π(cκ)|cκ+(γnk−|π(cκ)|)c′κ wherec′ denotes the centroids from the previous iteration.
+In prose, for small clusters, current centroids are averaged with the centroids from the previous
+iteration to increase stability.
+For use in practice, a choice ofγ must be made. If no class balance information is known, then,
+based on our observations, settingγ =0.2 is a solid heuristic for all but severely imbalanced datasets,
+in which case it is likely that DC-k-means would be preferable to Q-k-means.
+B.1.2 Quantizing with an ϵ-Lattice
+We detail the quantization scheme used. A quantization maps analog values to a discrete set of points.
+In our scheme, we uniformly coverRd with anϵ-lattice, and round analog values to the nearest vertex
+18
+
+--- PDF PAGE 19 ---
+on the lattice. It is also important to add an independent, uniform random phase shift to each dimension
+of lattice, effectively de-biasing the quantization.
+We proceed to formally deﬁne our quantizationQ(ϵ,θ). Q(ϵ,θ) is parameterized by a phase shift
+θ∈[− 12, 12]d and an granularity parameterϵ> 0. For brevity, we omit the explicit dependence on phase
+and granularity when it is clear from context. For a given(ϵ,θ):
+a(x)= argminj∈Zd{||x−ϵ(θ+j)||2}
+Q(x)=ϵ(θ+a(x))
+We set{θ}t0 with an iid random sequence such thatθτ∼ Unif[− 12, 12]d.
+B.2 Divide-and-Conquer k-Means
+We present pseudo-code for the deletion operation of divide-and-conquerk-means. The pseudo-code
+for the training algorithm may be found in the main body. The deletion update is conceptually simple.
+Since a deleted datapoint only belong to one leaf’s dataset, we only need recompute the sub-problems
+on the path from said leaf to the root.
+Algorithm 6 Deletion Op for DC-k-means
+Input: data matrixD∈ Rn×d, target deletion indexi, model metadataM
+Obtain target deletion pointp←Di
+node← leaf node assignment ofp
+node.dataset← node.dataset\p
+while node is not rootdo
+node.parent.data← node.parent.data\node.centroids
+node.centroids← k-means++(node.data,k,T )
+node.parent.dataset.add(node.centroids)
+node← node.parent
+end while
+node.centroids← k-means++(node.dataset,k,T )
+UpdateD←D−i
+return node.centroids
+B.3 Initialization for k-Means
+For both of our algorithms, we make use of thek-means++ initialization scheme [5]. This initialization
+is commonplace, and is the standard initialization in many scientiﬁc libraries, such as Sklearn [66]. In
+order to provide a more self-contained presentation, we provide some pseudo-code for thek-means++
+initialization.
+Algorithm 7 Initialization byk-means++
+Input: data matrixD∈ Rn×d, number of clustersk
+i← Uni{1,...,n}
+I←{Di}.
+u←0n∈ Rn.
+for 1<l≤k do
+uj =minη∈I||η−Dj||2 for all 1≤j≤n
+Z = ∑nj=1uj
+Samplei∼ 1Z u
+I←I∪{Di}
+end for
+returnI
+C Mathematical Details
+Here, we provide proofs for the claims in the main body. We follow notation introduced in the main body
+and Appendix A. As a notational shorthand, we will let denoteA(D−i) byA−i andR(D,A(D),D−i)
+asR when there is only one dataset in the context. Also, when it is unambiguous, we will useA to
+denote the speciﬁc learning algorithm in question, andR to denote its corresponding deletion operation.
+19
+
+--- PDF PAGE 20 ---
+C.1 Proof of Theorem 4.1
+Refer to the main body for the statement of Theorem 4.1. Here is an abridged version:
+Theorem. Q-k-means supportsm deletions in expected timeO(m2d5/2/ϵ).
+Note that we assume the dataset is scaled onto the unit hypercube. Otherwise, the theorem still holds
+with an assumed constant factor radial bound. We prove the theorem in three successive steps, given by
+Lemma C.1 through Lemma C.3.
+Lemma C.1. DeﬁneC = [−ϵ2,ϵ2]d for someϵ> 0. C is the hypercube in Euclideand-space of side
+lengthϵ centered at the origin. LetC′ = [−ϵ+ϵ′2 ,ϵ−ϵ′2 ]d for someϵ′<ϵ . LetX be a uniform random
+variable with supportC. Then, Pr[X∈C/C′]≤ 2dϵ′ϵ .
+Proof. (Lemma C.1) IfX∈C/C′, then there exists somei∈{ 1,...,d} such thatXi∈ [−ϵ2,−ϵ+ϵ′2 ]∪
+[ϵ−ϵ′2 ,ϵ2]. Marginally, Pr[Xi∈ [−ϵ2,−ϵ+ϵ′2 ]∪ [ϵ−ϵ′2 ,ϵ2]] = 2ϵ′/ϵ. Taking a union bound over theddimensions obtains the bound.
+We make use of Lemma C.1 in proving the following lemma. First, recall the deﬁnition of our
+quantization schemeQ from Section 3:
+Q(x)=ϵ(θ+argminj∈Zd{||x−ϵ(θ+j)||2}).
+We takeθ∼ Uni[− 12, 12]d, implying a distribution forQ.
+Lemma C.2. LetQ be a uniform quantizationϵ-lattice over Rd with uniform phase shiftθ. LetQ(·)
+denote the quantization mapping overRd and letQ[·] denote the quantization image for subsets of
+Rd. LetX∈ Rd. Then Pr[{Q(X)}⁄=Q[Bϵ′(X)]]< 2dϵ′ϵ , whereBϵ′(X) is theϵ′-ball aboutX underEuclidean norm.
+Proof. (Lemma C.2) Due to invariance of measure under translation, we may apply a coordinate trans-
+formation by translationQ(X) to the origin ofRd. Under this coordinate transform,X∼ Uni[−ϵ2,ϵ2]d.
+Further, note thatPr[Bϵ′(X)⊂[−ϵ2,ϵ2]d] is precisely equivalent toPr[X∈[−ϵ+ϵ′2 ,ϵ−ϵ′2 ]d]. BecauseX is uniform, applying Lemma C.1 as an upper bound completes the proof.
+With Lemma C.2 in hand, we proceed to state and prove Lemma C.3.
+Lemma C.3. LetD be an dataset on[0,1]d of sizen. Let c(D) be the centroids computed by Q-k-means
+with initializationI and parametersT ,k,ϵ, andγ. Then, with probability greater than1− 2mTkd 3/2ϵγn ,
+it holds that c(D) =c(D−∆) for any ∆⊂D with|∆|≤m and ∆∩I =∅, where probability is with
+respect to the randomness in the quantization phase.
+Proof. (Lemma C.3) We analyze two instances of Q-k-means algorithm operating with the same initial
+centroids and the same sequence of iid quantization maps{Qτ}t1. One instance runs on input datasetD and the other runs on input datasetD−∆. This is the only difference between the two instances.
+Let c(τ,κ)I (δ) denote theκ-th analog (i.e. non-quantized) centroid at theτ-th iteration of Q-k-means
+on some input dataset δ with initializationI. By construction, for any datasets δ,δ′, we have that
+cI(δ)= cI(δ′) ifQτ(c(τ,κ)I (δ)) =Qτ(c(τ,κ)I (δ′)) for allτ∈{1,...,t} and allκ∈{1,...,k}.
+Fix any particular τ andκ. We can bound ||c(τ,κ)I (D)− c(τ,κ)I (D−∆)||2 as follows. Note that
+c(τ,κ)I (D) = 1n ∑ni=1Di1(Di ∈ πκ) where 1(·) denotes the indicator function. Furthermore,
+c(τ,κ)I (D−∆) = 1n ∑ni=1Di1(Di∈πκ)1(Di /∈ ∆). Assume that |πκ|≥ γn/k. Because |∆|≤ m
+and||Di||2≤
+√
+d, these sums can differ by at mostmk
+√
+d
+γn . On the other hand, assume that|πκ|<γn/k .
+In this case, the γ-correction still ensures that the sums differ by at most mk
+√
+d
+γn . This bounds
+||c(τ,κ)I (D)−c(τ,κ)I (D−∆)||2≤mk√dγn .
+To complete the proof, apply Lemma C.2 settingϵ′ =mk
+√
+d
+γn . Taking a union bound overτ∈{1,...,t}
+andκ∈{1,...,k} yields the desired result.
+20
+
+--- PDF PAGE 21 ---
+We are now ready to complete the theorem. We brieﬂy sketch and summarize the argument before
+presenting the proof. Recall the deletion algorithm for Q-k-means (Appendix B). Using the runtime
+memo, we verify that the deletion of a point does not change what would have been the algorithm’s
+output. If it would have changed the output, then we retrain the entire algorithm from scratch. Thus,
+we take a weighted average of the computation expense in these two scenarios. Recall that retraining
+from scratch takes timeO(nkTd ) and verifying the memo at deletion time takes timeO(kTd ). Finally,
+note that we must sequentially process a sequence ofm deletions, with a valid model output after each
+request. We are mainly interested in the scaling with respect tom,ϵ andn, treating other factors as
+non-asymptotic constants in our analysis. We now proceed with the proof.
+Theorem. Q-k-means supportsm deletions in expected timeO(m2d5/2/ϵ).
+Proof. (Correctness)
+In order forR to be a valid deletion, we require thatR =dA−i for anyi. In this setting, we identify
+models with the output centroids: A(D) = cI(D). Consider the sources of randomness: the iid
+sequence of random phases and thek-means++ initializations.
+LetI(·) be a set-valued random function computing thek-means++ initializations over a given
+dataset. E denote the event thatDi /∈I(D). Then, from the construction of k-means++, we have
+that for all j⁄=i, Pr[Dj∈I(D−i)] = Pr[Dj∈I(D)|E]. Thus, I(D) andI(D−i) are equal in
+distribution conditioned oni not being an initial centroid. Note that this is evident from the construction
+ofk-means++ (see algorithm 7).
+Letθ denote the iid sequence of random phases forA and letθ−i denote the iid sequence of random
+phases forA−i. Within eventE, we deﬁne a set of eventsE′(ˆθ), parameterized by ˆθ, as the event that
+output centroids are stable under deletion conditioned on a given sequence of phasesˆθ:
+E ={i/∈I(D)},E′(ˆθ)={A|{θ = ˆθ}=A−i|{θ−i = ˆθ}}∩E
+By construction ofR, we haveR=A1(E′(θ))+A−i1(E′(θ)) where eventE′(θ) is veriﬁed given
+the training time memo. To conclude, letS be any Borel set:
+Pr[R∈S] = Pr[E′(θ)]Pr[R∈S|E′(θ)] + (1− Pr[E′(θ)])Pr[R∈S|E′(θ)] by law of total
+probability.
+= Pr[E′(θ)]Pr[A∈S|E′(θ)]+(1−Pr[E′(θ)])Pr[A−i∈S] by construction ofR
+= Pr[E′(θ)]Pr[A−i∈S|θ−i =θ]+(1−Pr[E′(θ)])Pr[A−i∈S] by deﬁnition ofE′
+= Pr[E′(θ)]Pr[A−i∈S]+(1−Pr[E′(θ)])Pr[A−i∈S]= Pr[A−i∈S] byθ =dθ−i.
+Proof. (Runtime)
+LetT be the total runtime ofR after trainingA once and then satisfyingm deletion requests withR.
+Let ∆={i1,i2,...,im} denote the deletion sequence, with each deletion sampled uniformly without
+replacement fromD.
+Let Ψ be the event that the centroids are stable for allm deletions. Using Theorem 3.1 to bound the
+event complement probabilityPr(Ψ):
+ET≤ E[T| Ψ]+ Pr[Ψ]E[T| Ψ]=O(mkTd )+O(ϵ−1m2T 2k3d2.5)=O(m2d2.5/ϵ).
+In Ψ the centroids are stable, and verifying inΨ takes timeO(mktd) in total. InΨ we coarsely upper
+boundedT by assuming we re-train to satisfy each deletion.
+C.2 Proofs of Corollaries and Propositions
+We present the proofs of the corollaries in the main body. We are primarily interested in the asymptotic
+effects ofn,m,ϵ, andw. We treat other variables as constants. For the purposes of online analysis, we
+letϵ=Θ(n−β) for someβ∈(0,1) andw =Θ(nρ) for someρ∈(0,1)
+21
+
+--- PDF PAGE 22 ---
+C.2.1 Proof of Corollory 4.1.1
+We state the following Theorem of Arthur and Vassilvitskii concerningk-means++ initializations [5]:
+Theorem C.4. (Arthur and Vassilivitskii)
+LetL∗ be the optimal loss for ak-means clustering problem instance. Thenk-means++ achieves
+expected loss EL++≤(8lnk+16)L∗
+We re-state corollary 4.1.1:
+Corollary. LetL be a random variable denoting the loss of Q-k-means on a particular problem
+instance of sizen. Then EL≤ (8lnk+16)L∗+ϵ√nd(8lnk+16)L∗+ 14ndϵ2.
+Proof. Letc be the initialization producedk-means++. LetL++ = ∑ni=1||c(i)−xi||22 wherec(i) is the
+centroid closest to thei-th datapoint. Let||c(i)−xi||22 = ∑dj=1δ2ij, withδij denoting the scalar distance
+betweenxi andc(i) in thej-th dimension. Then we may upper boundL≤ ∑ni=1∑dj=1(δ2ij + 14ϵ2+δijϵ)
+by adding a worst-caseϵ2 quantization penalty in each dimension. This sum reduces to:
+L≤ ∑ni ∑djδ2ij +∑ni ∑dj 14ϵ2 +∑ni ∑djδijϵ =L++ + 14ndϵ2 +ϵ√ndL++. The third term comes
+from the fact that
+√
+ndL++≥ ∑ni ∑djδij≥√L++ if ∑ni ∑djδ2ij =L++ andδij>0 (to see this, treat it
+as a constrained optimization over theδij). Thus:
+EL≤ EL+++ 14ndϵ2+ϵ√ndE√L++
+Using Jensen’s inequality [26] yieldsE
+√
+L≤
+√
+EL:
+EL≤ EL+++ 14ndϵ2+ϵ√nd√EL++
+To complete the proof, apply Theorem C.5:
+EL≤CL∗+ 14ndϵ2+ϵ√ndCL∗
+whereC =8lnk+16.
+C.2.2 Proof of Proposition 4.2
+Proposition. LetD be an dataset on Rd of sizen. Fix parameters T andk for DC-k-means. Let
+w =Θ(nρ) andρ∈(0,1) Then, with a depth-1,w-ary divide-and-conquer tree, DC-k-means supports
+m deletions in timeO(mnmax(ρ,1−ρ)d) in expectation with probability over the randomness in dataset
+partitioning.
+Proof. (Correctness) We require thatR(D,A(D),i) =dA(D−i). Since each datapoint is assigned
+to a leaf independently, the removal of a datapoint does not change the distribution of the remaining
+datapoints to leaves. However, one must be careful when it comes to the number of leaves, which
+cannot change due to a deletion. This is problematic if the number of leaves is⌈nρ⌉ (or another similar
+quantity based onn).
+The simplest way to address this (without any impact on asymptotic rates) is to round the number of
+leaves to the nearest power of 2. This works because the intended number of leaves will only be off
+fromnρ by at most a factor of 2. In the rare event this rounding changes due to a deletion, we will have
+to default to retraining from scratch, but, asymptotically in the fractional power regime, this can only
+happen a constant number of times which does not affect an amortized or average-case time complexity
+analysis.
+We proceed to prove the runtime analysis.
+Proof. (Runtime)
+LetT be the total runtime ofR after trainingA once and then satisfyingm deletion requests withR.
+Let ∆={i1,i2,...,im} denote the deletion sequence, with each deletion sampled uniformly without
+replacement fromD.
+22
+
+--- PDF PAGE 23 ---
+LetS be the uniform distribution overnρ elements and let ˆS be the empirical distribution of n
+independent samples ofS. The fraction of datapoints assigned to thei-th leaf is then modeled byˆSi.
+We treat ˆS as probability vector. Let random variableJ =n ˆSi with probability ˆSi. Thus,J models the
+distribution over sub-problem sizes for a randomly selected datapoint. Direct calculation yields the
+following upper bound on runtime:
+T≤ m(O(kTdJ )+O(nρk2Td )) where the ﬁrst term is due to the total deletion time at the leaves,
+the second term is due to the total deletion time at the root, and them factor is due to the number of
+deletions.
+Hence, we haveE(T )≤O(mkTd )E(J)+O(mnρk2Td ), with E(J) representing the quantity of
+interest. Computing E(J) is simple using the second moments of the Binomial distribution , denoted
+byB:
+E(J)= E(E(J| ˆS))=
+nρ∑
+i=1
+nE( ˆS2i )
+Noting that ˆSi∼ 1nB(n,n−ρ) and E((B(n,p)2)=n(n−1)p+np [48] yields:
+=nρ−1E((B(n,n−ρ)2)=O(n1−ρ)
+This yields the ﬁnal bound:E(T )≤O(n1−ρmkTd )+O(nρmk2Td )=O(mmax{n1−ρ,nρ}d)
+C.2.3 Proof of Corollary 4.2.1
+Corollary. Withϵ=Θ(n−β) for 0<β< 1, Q-k-means algorithm is deletion efﬁcient in expectation if
+α≤ 1−β2
+Proof. We are interested in the asymptotic scaling ofn,m, andϵ, and treat other factors as cosntants.
+We begin with the expected deletion time from Theorem 4.1, given byO(m2d5/2ϵ−1). Recall we
+are using ratesϵ = Θ(n−β) andm = Θ(nα). Applying the rates, adding in the training time, and
+amortizing yieldsO(n1−α+nα+β). Thus, deletion efﬁciency follows if1−α>α +β. Rearranging
+terms completes the calculation.
+C.2.4 Proof of Corollary 4.2.2
+Corollary. Withw =Θ(nρ) and a depth-1w-ary divide-and-conquer tree, DC-k-means is deletion
+efﬁcient in expectation ifα≤1−max(ρ,1−ρ)
+Proof. We are interested in the asymptotic scaling ofn,m, andw, and treat other factors as constants.
+Recall we are using ratesw =Θ(nρ) andm=Θ(nα) By Proposition 4.2, the runtime of each deletion
+is upper bounded byO(nmax(ρ,1−ρ)) and the training time isO(n). Amortizing and comparing the
+terms yields the desired inequaltiy. Deletion efﬁciency follows ifmax{ρ,1−ρ}≤ 1−α. Rearranging
+terms completes the calculation.
+D Implementation and Experimental Details
+We elaborate on implementation details, the experimental protocol used in the main body, and present
+some supplementary experiments that inform our understanding of the proposed techniques.
+D.1 Experimental Protocol
+We run ak-means baseline (i.e. ak-means++ seeding followed by Lloyd’s algorithm), Q-k-means,
+and DC-k-means on 6 datasets in the simulated online deletion setting. As a proxy for deletion
+efﬁciency, we report the wall-clock time of the program execution on a single-core of an Intel Xeon
+E5-2640v4 (2.4GHz) machine. We are careful to only clock the time used by the algorithm and pause
+the clock when executing test-bench infrastructure operations. We do not account for random OS-level
+23
+
+--- PDF PAGE 24 ---
+interruptions such as context switches, but we are careful to allocate at most one job per core and we
+maintain high CPU-utilization throughout.
+For each of the three methods and six datasets, we run ﬁve replicates of each benchmark to obtain
+standard deviation estimates. To initialize the benchmark, each algorithm trains on the complete dataset,
+which is timed by wall-clock. We then evaluate the loss and clustering performance of the centroids
+(untimed). Then, each model must sequentially satisfy a sequence of 1,000 uniformly random (without
+replacement) deletion requests. The time it takes to satisfy each request is also timed and added to the
+training time to compute a total computation time. The total computation time of the benchmark is
+then amortized by dividing by 1,000 (the number of deletion requests). This produces a ﬁnal amortized
+wall-clock time. For thek-means baseline, we satisfy deletion via naive re-training. For Q-k-means
+and DC-k-means we use the respective deletion operations. As part of our benchmark, we also evaluate
+the statistical performance of each method after deletions 1,10,100, and 1,000. Since we are deleting
+less than 10% of any of our datasets, the statistical performance metrics do not change signiﬁcantly
+throughout the benchmark and neither do the training times (when done from scratch). However, a
+deletion operation running in time signiﬁcantly less than it takes to train from scratch should greatly
+reduce the total runtime of the benchmark. Ideally, this can be achieved without sacriﬁcing too much
+cluster quality, as we show in our results (Section 5).
+D.1.1 Implementation Framework
+We are interested in fundamental deletion efﬁciency, however, empirical runtimes will always be
+largely implementation speciﬁc. In order to minimize the implementation dependence of our results,
+we control by implementing an in-house version of Lloyd’s iterations which is used as the primary
+optimization sub-routine in all three methods. Our solver is based on the Numpy Python library
+[82]. Thus, Q- k-means and DC-k-means use the same sub-routine for computing partitions and
+centroids as does thek-means baseline. Our implementation for all three algorithms can be found at
+https://github.com/tginart/deletion-efficient-kmeans .
+D.1.2 Heuristic Parameter Selection
+Hyperparameter tuning poses an issue for deletion efﬁciency. In order to be compliant to the strictest
+notions of deletion, we propose the followingheuristics to select the quantization granularity parameter
+ϵ and the number of leavesw for Q-k-means and DC-k-means, respectively. Recall that we always set
+iterations to 10 for both methods.
+Heurstic Parameter Selection for Q-k-means. Granularityϵ tunes the centroid stability versus the
+quantization noise. Intuitively, when the number of datapoints in a cluster is high compared to the
+dimension, we need lower quantization noise to stabilize the centroids. A good rule-of-thumb is to
+useϵ=2⌊−log10( nkd3/2 )−3⌉, which yields an integer power of 2. The heuristic can be conceptualized as
+capturing the effective cluster mass per dimension of a dataset. We use an exponent of1.5 ford, which
+scales like the stability probability (see Lemmas C.1 - C.3). The balance correction parameterγ is
+always set to 0.2, which should work well for all but the most imbalanced of datasets.
+Heurstic Parameter Selection for DC-k-means. Tree widthw tunes the sub-problem size versus the
+number of sub-problems. Intuitively, it is usually better to have fewer larger sub-problems than many
+smaller ones. A good rule-of-thumb is to setw ton0.3, rounded to the nearest power of two.
+D.1.3 Clustering Performance Metrics
+We evaluate our cluster quality using the silhouette coefﬁcient and normalized mutual information, as
+mentioned in the main body. To do this evaluation, we used the routines provided in the Scikit-Learn
+Python library [65]. Because computing the silhouette is expensive, for each instance we randomly
+sub-sample 10,000 datapoints to compute the score.
+D.1.4 Scaling
+We note that all datasets except MNIST undergo a minmax scaling in order to map them into the unit
+hypercube (MNIST is already a scaled greyscale image). In our main body, we treat this as a one-time
+scaling inherit to the dataset itself. In practice, the scaling of a dataset can change due to deletions.
+However, this is a minor concern (at least for minmax scaling) as only a small number of extremal
+datapoints affect the scale. Retraining from scratch when these points come up as a deletion request
+does not impact asymptotic runtime, and has a negligible impact on empirical runtime. Furthermore,
+we point out that scaling is not necessary for our methods to work. In fact, in datasets where the notion
+24
+
+--- PDF PAGE 25 ---
+of distance remains coherent across dimensions, one should generally refrain from scaling. Our theory
+holds equally well in the case of non-scaled data, albeit with an additional constant scaling factor such
+as a radial bound.
+D.2 Datasets
+• Celltypes [42] consists of 12,009 single cell RNA sequences from a mixture of 4 cell types:
+microglial cells, endothelial cells, ﬁbroblasts, and mesenchymal stem cells. The data was retrieved
+from the Mouse Cell Atlas and consists of10 feature dimensions, reduced from an original23,433
+dimensions using principal component analysis. Such dimensionality reduction procedures are a
+common practice in computational biology.
+• Postures [35, 34] consists of 74,975 motion capture recordings of users performing5 different
+hand postures with unlabeled markers attached to a left-handed glove.
+• Covtype [12] consists of15,120 samples of52 cartographic variables such as elevation and hillshade
+shade at various times of day for7 forest cover types.
+• Botnet [56] contains statistics summarizing the trafﬁc between different IP addresses for a com-
+mercial IoT device (Danmini Doorbell). We aim to distinguish between benign trafﬁc data (49,548
+instances) and 11 classes of malicious trafﬁc data from botnet attacks, for a total of 1,018,298
+instances.
+• MNIST [51] consists of 60,000 images of isolated, normalized, handwritten digits. The task is to
+classify each 28×28 image into one of the ten classes.
+• Gaussian consists of 5 clusters, each generated from 25-variate Gaussian distribution centered
+at randomly chosen locations in the unit hypercube.20,000 samples are taken from each of the5
+clusters, for a total of100,000 samples. Each Gaussian cluster is spherical with variance of0.8.
+D.3 Supplementary Experiments
+We include three supplementary experiments. Our ﬁrst is speciﬁc to Q- k-means (See Appendix
+D.3.1), and involves the stability of the quantized centroids against the deletion stream. In our second
+experiment we explore how the choices of key parameters ( ϵ andw) in our proposed algorithms
+contribute to the statistical performance of the clustering. In our third experiment, we explore how said
+choices contribute to the deletion efﬁciency in the online setting.
+D.3.1 Re-training During Deletion Stream for Q- k-means
+In this experiment, we explore the stability of the quantized centroids throughout the deletion stream.
+This is important to understand since it is a fundamental behavior of the Q-k-means, and is not an
+implementation or hardware speciﬁc as a quantity like wall-clock time is. We plot, as a function of
+deletion request, the average number of times that Q-k-means was forced to re-train from scratch to
+satsify a deletion request.
+Figure 2: Average retrain occurrences during deletion stream for Q-k-means
+25
+
+--- PDF PAGE 26 ---
+As we can see in Fig. 2, when the effective dimensionality is higher (relative to sample size), like
+in the case of MNIST, our retraining looks like somewhat of a constant slope across the deletions,
+indicating that the quantization is unable to stabilize the centroids for an extended number of deletion
+requests.
+D.3.2 Effects of Quantization Granularity and Tree Width on Optimization Loss
+Although the viability of hyperparameter tuning in the context of deletion efﬁcient learning is dubious,
+from a pedagogical point of view, it is still interesting to sweep the main parameters (quantization
+granularityϵ and tree widthw) for the two proposed methods. In this experiment, we compare the
+k-means optimization loss for a range ofϵ andw. As in the main body, we normalize thek-means
+objective loss to the baseline and restrict ourselves to depth-1 trees.
+Figure 3: Loss Ratio vs.ϵ for Q-k-means on 6 datasets
+Figure 4: Loss Ratio vs.w for DC-k-means on 6 datasets
+In Fig. 3, Q-k-means performance rapidly deteriorates asϵ→1. This is fairly expected given our
+theoretical analysis, and is also consistent across the six datasets.
+26
+
+--- PDF PAGE 27 ---
+On the other hand, in Fig. 4, we see that the relationship betweenw and loss is far weaker. The
+general trend among the datasets is that performance decreases as width increases, but this is not always
+monotonically the case. As was mentioned in the main body, it is difﬁcult to analyze relationship
+between loss andw theoretically, and, for some datasets, it seems variance amongst different random
+seeds can dominate the impact ofw.
+D.3.3 Effects of Quantization Granularity and Tree Width on Deletion Efﬁciency
+On the Covtype dataset, we plot the amortized runtimes on the deletion benchmark for a sweep ofϵ
+andw for both Q-k-means and DC-k-means, respectively. As expected, the runtimes for Q-k-means
+monotonically increase asϵ→0. The runtimes for DC-k-means are minimized by some an optimal
+tree width at approximately 32-64 leaves.
+Figure 5: Amortized runtime (seconds) for
+Q-k-means as a function of quantization
+granularity on Covtype
+Figure 6: Amortized runtime (seconds) for
+DC-k-means as a function of tree width on
+Covtype
+E Extended Discussion
+We include an extended discussion for relevant and interesting ideas that are unable to ﬁt in the main
+body.
+E.1 Deletion Efﬁciency vs. Statistical Performance
+In relational databases, data is highly structured, making it easy to query and delete it. This is not the
+case for most machine learning models. Modern learning algorithms involve data processing that is
+highly complex, costly, and stochastic. This makes it difﬁcult to efﬁciently quantify the effect of an
+individual datapoint on the entire model. Complex data processing may result in high-quality statistical
+learning performance, but results in models for which data deletion is inefﬁcient, and, in the worst case,
+would require re-training from scratch. On the other hand, simple and structured data processing yields
+efﬁcient data deletion operations (such as in relational databases) but may not boast as strong statistical
+performance. This is the central difﬁculty and trade-off engineers would face in designing deletion
+efﬁcient learning systems.
+Hence, we are primarily concerned with deletion efﬁciency and statistical performance (i.e. the
+performance of the model in its intended learning task). In principle, these quantities can both be
+measured theoretically or empirically. We believe that the amortized runtime in the proposed online
+deletion setting is a natural and meaningful way to measure deletion efﬁciency. For deletion time,
+theoretical analysis involves ﬁnding the amortized complexity in a particular asymptotic deletion regime.
+In the empirical setting, we can simulate sequences of online deletion requests from real datasets and
+measure the amortized deletion time on wall-clocks. For statistical performance, theoretical analysis
+can be difﬁcult but might often take the shape of a generalization bound or an approximation ratio. In
+the empirical setting, we can take the actual optimization loss or label accuracy of the model on a real
+dataset.
+E.2 Overparametrization, Dimensionality Reduction and Quantization
+One primary concern with quantization is that it performs poorly in the face of overparameterized
+models. In some situations, metric-preserving dimensionality reduction techniques [45, 28] could
+potentially be used.
+27
+
+--- PDF PAGE 28 ---
+E.3 Hyperparameter Tuning
+Hyperparameter tuning is an essential part of many machine learning pipelines. From the perspective
+of deletion efﬁcient learning, hyperparameter tuning presents somewhat of a conundrum. Ultimately,
+in scenarios in which hyperparameter tuning does indeed fall under the scope of deletion, one of the
+wisest solutions may be to tune on a subset of data that is unlikely to be deleted in the near future, or to
+pick hyperparameters via good heuristics that do not depend on speciﬁc datapoints.
+28

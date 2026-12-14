@@ -1,0 +1,84 @@
+{
+  "status": "Complete",
+  "stage_seconds": {
+    "four": 227.81006269995123,
+    "MNIST-10k": 56.57980680000037,
+    "scaling": 9.928045300068334,
+    "stream": 60.152172200148925,
+    "NUS-WIDE": 126.40047250012867,
+    "capacity": 283.21651759999804,
+    "ALOI": 591.5388760000933
+  },
+  "skipped": [],
+  "started_utc": "2026-12-03T17:03:30.353760+00:00",
+  "python": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "h5py": "3.15.1",
+    "pytest": "9.1.1"
+  },
+  "command": "C:\\Users\\Kumail\\AppData\\Local\\Programs\\Python\\Python311\\python.exe experiments/run_pilot_v3.py",
+  "master_seed_sha256": "b5907c947b4cab65fdea0f4b7c8946dc61d13e0aef6e7395ec2d09bea97b8fcb",
+  "workers": 4,
+  "wall_seconds": 1557.6376414999831,
+  "protected_files": 306,
+  "initial_attempt_stage_seconds": {
+    "four": 186.82338990014978
+  },
+  "numerical_fix": "Canonical int64 row-product accumulation and small-Gram canonical fusion polish; initial floating attempt preserved in attempts/floating_cross_v1",
+  "planned_remaining": [
+    "MNIST-10k",
+    "scaling",
+    "stream",
+    "NUS-WIDE",
+    "capacity",
+    "ALOI"
+  ],
+  "forecast": {
+    "per_context_median_seconds": 46.540082699852064,
+    "remaining_seconds": {
+      "MNIST-10k": 174.52531012444524,
+      "scaling": 93.08016539970413,
+      "stream": 279.2404961991124,
+      "NUS-WIDE": 87.26265506222262,
+      "capacity": 558.4809923982248,
+      "ALOI": 2268.829031617788
+    },
+    "total_seconds": 3689.2287135014485,
+    "budget_seconds": 28800
+  },
+  "audit": {
+    "pilot_rows": 6696,
+    "protected_files": 306,
+    "datasets": [
+      "ALOI",
+      "BBCSport",
+      "Caltech101-7",
+      "Handwritten",
+      "MNIST-10k",
+      "NUS-WIDE",
+      "OutdoorScene"
+    ]
+  },
+  "failed_fit_records": 122,
+  "dataset_commit": "03ead31e6538322e4e0701c3c28a01595c1a015d",
+  "additional_checksums": {
+    "NUS-WIDE.mat": "f1171f38374ea3645975de25ebc4b71f077a4365270906d6aadfc76118b7cf84",
+    "MNIST-10k.mat": "57b9fc39779df618a62ad0d0000c765630a9a655d97bc54ac91624e3108fa177",
+    "ALOI.mat": "881eadc282966c16bb3b6b4cd795f851301fe78d5a8cda16d72e0808703ea105"
+  },
+  "verified_dataset_checksums": {
+    "ALOI.mat": "881eadc282966c16bb3b6b4cd795f851301fe78d5a8cda16d72e0808703ea105",
+    "BBCSport.mat": "98dbf2c405c132cc7e6558fd5da904626e7069915c510392e71baeaf4925d708",
+    "Caltech101-7.mat": "47ad154415474857dcc9ab9a03b507705cd96f821c5c889e7fa576e505cea78e",
+    "Handwritten.mat": "6092a69891afa22785bffd5a4348f52d49a764aa5d40751ec2c4dc0f6ed48a44",
+    "MNIST-10k.mat": "57b9fc39779df618a62ad0d0000c765630a9a655d97bc54ac91624e3108fa177",
+    "NUS-WIDE.mat": "f1171f38374ea3645975de25ebc4b71f077a4365270906d6aadfc76118b7cf84",
+    "OutdoorScene.mat": "dbe0406747008da96b88e9c3bfda166369acd883c92d93704ac1c458ab3b0498"
+  },
+  "overall_pass": false
+}

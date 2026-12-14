@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-12-04T12:19:12.256050+00:00",
+  "initial_validation": "seed 0 on five datasets, all seven alpha values, completed before main; all 35 within two ACC points",
+  "extension": "reuse Stage 3 official context fits to compare the corrected Python method on every prescribed dataset seed with the same exported anchors and alpha",
+  "final_estimand": "per-dataset/alpha mean ACC over the complete 10/5 seed grid; mean difference within two points at every alpha on at least four of five datasets",
+  "rationale": "apply the requested global seed policy and mean/std reporting, without extra official MATLAB fits",
+  "criteria_thresholds_changed": false
+}

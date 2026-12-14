@@ -1,0 +1,7 @@
+{
+  "dataset": "Caltech101-7",
+  "seed": 0,
+  "kind": "rcagl",
+  "status": "complete",
+  "seconds": 31.369203199865296
+}

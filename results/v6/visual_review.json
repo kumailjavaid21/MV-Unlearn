@@ -1,0 +1,37 @@
+{
+  "reviewed_utc": "2026-12-05T18:15:42.873265+00:00",
+  "passed": true,
+  "reviewer": "[redacted] visual inspection",
+  "figures": {
+    "F1_audit_teaser": {
+      "png_sha256": "b9584b970f90a42d278246581651ee6557ac3c218be97793bbc0a890fdb5ac48",
+      "pdf_sha256": "9ba303facc11aa3200595d234c22885bafbe18210d0f07a296d3f2c47837a9e5"
+    },
+    "F2_capacity_law": {
+      "png_sha256": "d4e72e6924c0ebec00ed9cd8e03d218672b919d5c1362dcb73338d390753fcdd",
+      "pdf_sha256": "e863f5740d4383934bacdb2bc14da469d53e063cb0be2113ff7f3cab6781fd59"
+    },
+    "F3_scaling": {
+      "png_sha256": "524be7d0c9ba0a40f9178d66ac830e0db1c98c1627e415fd03c01be430d430b5",
+      "pdf_sha256": "a69e029a33389b4cafa2b0d8776e827383b0d27fdc56e1c2dde80d0047093a15"
+    },
+    "F4_streams": {
+      "png_sha256": "686d12bbaa02336863013aca8c5917df22dc7db04a3115698d0e9b27e002b9eb",
+      "pdf_sha256": "f6c816009b7f521fd982c6e7c4dc86be494c37511da7a20a388c00cd944d23cd"
+    },
+    "F5_sensitivity": {
+      "png_sha256": "00ebe8562778e2897c07bbdb880d2239821fbff039c715e4c0d85b0b2cb54a86",
+      "pdf_sha256": "dd943e49a2a642a589896329f6b7a11e969e0352ce904522ab1b06cdbd0aad73"
+    },
+    "F6_locality": {
+      "png_sha256": "d8f39004901bf103c182814cf82ea7204a0d8b14cb7165fb0705d87f32ea7965",
+      "pdf_sha256": "074086c73cc5711b8abbf3ae4efdccaa9ff588113236e6d8da592acec5b792fd"
+    }
+  },
+  "notes": [
+    "All six rendered PNGs visually inspected; corresponding PDFs are present and have valid PDF headers.",
+    "F3/F5 use shared external legends; F5 series colours remain consistent across panels.",
+    "F4 explicitly labels every-tenth-request MATCHED timing and plots measured cumulative time.",
+    "F6 labels unchanged v3 per-view data and the corresponding per-view prediction."
+  ]
+}

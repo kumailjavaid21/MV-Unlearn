@@ -1,0 +1,3 @@
+## Deletion stream
+
+Handwritten and MNIST-10k, seeds 0–2, 50 seeded single-record requests. Every strategy is served without refreshing frozen anchors; Q continues on its fixed grids when triggered, and the nonprivate matched reference restarts from stored original initialisation with cumulative deleted initial points replaced. After request 50 both attacks compare the deleted records with 50 distinct NEVER controls matched to their original-model ambiguity gaps by minimum-cost assignment. Full per-request latency and rho_K=K²rho accounting are in stream.csv; final paired attack metrics are also in stream_attacks.csv. Bounds concern the final postdeletion model, not the historical transcript.

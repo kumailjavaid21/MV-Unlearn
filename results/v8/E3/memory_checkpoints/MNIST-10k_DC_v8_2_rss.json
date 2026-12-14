@@ -1,0 +1,13 @@
+{
+  "dataset": "MNIST-10k",
+  "method": "DC",
+  "implementation": "v8",
+  "seed": 2,
+  "mode": "rss",
+  "rss_after_fit": 259649536,
+  "logical_array_bytes_after_fit": 14690808,
+  "rss_after_50": 255442944,
+  "logical_array_bytes_after_50": 10946208,
+  "peak_rss_bytes": 282185728,
+  "elapsed_seconds": 14.683286199986469
+}

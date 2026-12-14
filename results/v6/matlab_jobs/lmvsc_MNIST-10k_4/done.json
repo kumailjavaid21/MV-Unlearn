@@ -1,0 +1,7 @@
+{
+  "dataset": "MNIST-10k",
+  "seed": 4,
+  "kind": "lmvsc",
+  "status": "complete",
+  "seconds": 34.09857759997249
+}

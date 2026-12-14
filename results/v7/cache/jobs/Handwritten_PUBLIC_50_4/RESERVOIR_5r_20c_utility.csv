@@ -1,0 +1,2 @@
+dataset,seed,strategy,prep,r_multiple,n_anchors,r,n_train,acc,nmi,ari,fit_update_seconds,fit_label_seconds,converged,iterations,occupied_clusters,effective_clusters
+Handwritten,4,RESERVOIR,PUBLIC,5,200,1000,1200,0.8258333333333333,0.8776852557720936,0.8030768886380235,1.6261471998877823,0.003936500055715442,True,33,10,10
