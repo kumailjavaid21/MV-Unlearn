@@ -1,0 +1,239 @@
+A1 ('Caltech101-7', 'PUBLIC', 0): 330 rows, 0 mismatches, 0.4s
+A1 ('Caltech101-7', 'KEYED-RANDOM+DI', 0): 444 rows, 0 mismatches, 0.6s
+A1 ('Caltech101-7', 'KEYED-RANDOM+DI', 1): 444 rows, 0 mismatches, 0.5s
+A1 ('Caltech101-7', 'RESERVOIR+DI', 0): 444 rows, 0 mismatches, 5.8s
+A1 ('Caltech101-7', 'PUBLIC', 1): 330 rows, 0 mismatches, 0.4s
+A1 ('Caltech101-7', 'RESERVOIR+DI', 1): 444 rows, 0 mismatches, 5.9s
+A1 ('Caltech101-7', 'KEYED-RANDOM+DI', 2): 444 rows, 0 mismatches, 0.5s
+A1 ('Caltech101-7', 'RESERVOIR+SELF', 0): 528 rows, 0 mismatches, 7.9s
+A1 ('Caltech101-7', 'PUBLIC', 2): 330 rows, 0 mismatches, 0.4s
+A1 ('Caltech101-7', 'RESERVOIR+SELF', 1): 528 rows, 0 mismatches, 7.7s
+A1 ('Handwritten', 'KEYED-RANDOM+DI', 0): 444 rows, 0 mismatches, 0.9s
+A1 ('Caltech101-7', 'RESERVOIR+DI', 2): 444 rows, 0 mismatches, 5.8s
+A1 ('Handwritten', 'KEYED-RANDOM+DI', 1): 444 rows, 0 mismatches, 0.9s
+A1 ('Caltech101-7', 'RESERVOIR+SELF', 2): 528 rows, 0 mismatches, 8.0s
+A1 ('Handwritten', 'RESERVOIR+DI', 0): 444 rows, 0 mismatches, 9.8s
+A1 ('Handwritten', 'RESERVOIR+SELF', 0): 528 rows, 0 mismatches, 9.8s
+A1 ('Handwritten', 'KEYED-RANDOM+DI', 2): 444 rows, 0 mismatches, 0.8s
+A1 ('Handwritten', 'RESERVOIR+DI', 1): 444 rows, 0 mismatches, 9.5s
+A1 ('OutdoorScene', 'KEYED-RANDOM+DI', 0): 252 rows, 0 mismatches, 0.5s
+A1 ('Handwritten', 'RESERVOIR+SELF', 1): 528 rows, 0 mismatches, 9.6s
+A1 ('Handwritten', 'RESERVOIR+DI', 2): 444 rows, 0 mismatches, 8.8s
+A1 ('OutdoorScene', 'RESERVOIR+DI', 0): 252 rows, 0 mismatches, 4.7s
+A1 ('OutdoorScene', 'PUBLIC', 0): 186 rows, 0 mismatches, 0.4s
+A1 ('OutdoorScene', 'KEYED-RANDOM+DI', 1): 252 rows, 0 mismatches, 0.5s
+A1 ('Handwritten', 'RESERVOIR+SELF', 2): 528 rows, 0 mismatches, 9.1s
+A1 ('OutdoorScene', 'PUBLIC', 1): 186 rows, 0 mismatches, 0.4s
+A1 ('OutdoorScene', 'KEYED-RANDOM+DI', 2): 252 rows, 0 mismatches, 0.6s
+A1 ('OutdoorScene', 'RESERVOIR+SELF', 0): 312 rows, 0 mismatches, 5.4s
+A1 ('OutdoorScene', 'RESERVOIR+DI', 1): 252 rows, 0 mismatches, 4.6s
+A1 ('OutdoorScene', 'PUBLIC', 2): 186 rows, 0 mismatches, 0.4s
+A1 ('OutdoorScene', 'RESERVOIR+SELF', 1): 312 rows, 0 mismatches, 5.6s
+A1 ('OutdoorScene', 'RESERVOIR+DI', 2): 252 rows, 0 mismatches, 4.7s
+A1 ('NUS-WIDE', 'KEYED-RANDOM+DI', 0): 340 rows, 0 mismatches, 0.9s
+A1 ('NUS-WIDE', 'PUBLIC', 0): 252 rows, 0 mismatches, 0.7s
+A1 ('OutdoorScene', 'RESERVOIR+SELF', 2): 312 rows, 0 mismatches, 5.2s
+A1 ('NUS-WIDE', 'KEYED-RANDOM+DI', 1): 340 rows, 0 mismatches, 0.9s
+A1 ('NUS-WIDE', 'RESERVOIR+DI', 0): 340 rows, 0 mismatches, 10.6s
+A1 ('NUS-WIDE', 'PUBLIC', 1): 252 rows, 0 mismatches, 0.7s
+A1 ('NUS-WIDE', 'RESERVOIR+DI', 1): 340 rows, 0 mismatches, 10.6s
+A1 ('NUS-WIDE', 'RESERVOIR+SELF', 0): 424 rows, 0 mismatches, 11.7s
+A1 ('NUS-WIDE', 'KEYED-RANDOM+DI', 2): 340 rows, 0 mismatches, 1.0s
+A1 ('NUS-WIDE', 'PUBLIC', 2): 252 rows, 0 mismatches, 0.6s
+A1 ('NUS-WIDE', 'RESERVOIR+SELF', 1): 424 rows, 0 mismatches, 11.5s
+A1 ('MNIST-10k', 'KEYED-RANDOM+DI', 0): 180 rows, 0 mismatches, 1.2s
+A1 ('MNIST-10k', 'RESERVOIR+DI', 0): 180 rows, 0 mismatches, 2.5s
+A1 ('MNIST-10k', 'RESERVOIR+SELF', 0): 208 rows, 0 mismatches, 2.5s
+A1 ('MNIST-10k', 'KEYED-RANDOM+DI', 1): 180 rows, 0 mismatches, 1.2s
+A1 ('MNIST-10k', 'RESERVOIR+DI', 1): 180 rows, 0 mismatches, 2.5s
+A1 ('MNIST-10k', 'RESERVOIR+SELF', 1): 208 rows, 0 mismatches, 2.5s
+A1 ('MNIST-10k', 'KEYED-RANDOM+DI', 2): 180 rows, 0 mismatches, 1.2s
+A1 ('MNIST-10k', 'RESERVOIR+DI', 2): 180 rows, 0 mismatches, 2.5s
+A1 ('NUS-WIDE', 'RESERVOIR+DI', 2): 340 rows, 0 mismatches, 10.5s
+A1 ('MNIST-10k', 'RESERVOIR+SELF', 2): 208 rows, 0 mismatches, 2.4s
+A1 ('NUS-WIDE', 'RESERVOIR+SELF', 2): 424 rows, 0 mismatches, 11.3s
+A1 ('ALOI', 'PUBLIC', 0): 186 rows, 0 mismatches, 9.5s
+A1 ('ALOI', 'KEYED-RANDOM+DI', 0): 252 rows, 0 mismatches, 13.2s
+A1 ('ALOI', 'KEYED-RANDOM+DI', 1): 252 rows, 0 mismatches, 13.1s
+A1 ('ALOI', 'RESERVOIR+DI', 0): 252 rows, 0 mismatches, 47.4s
+A1 ('ALOI', 'RESERVOIR+SELF', 0): 312 rows, 0 mismatches, 50.2s
+A1 ('ALOI', 'PUBLIC', 1): 186 rows, 0 mismatches, 9.5s
+A1 ('ALOI', 'RESERVOIR+DI', 1): 252 rows, 0 mismatches, 47.7s
+A1 ('ALOI', 'KEYED-RANDOM+DI', 2): 252 rows, 0 mismatches, 13.2s
+A1 ('ALOI', 'RESERVOIR+SELF', 1): 312 rows, 0 mismatches, 48.5s
+A1 ('ALOI', 'PUBLIC', 2): 186 rows, 0 mismatches, 9.6s
+A1 ('Reuters', 'KEYED-RANDOM+DI', 0): 340 rows, 0 mismatches, 2.6s
+A1 ('Reuters', 'RESERVOIR+DI', 0): 340 rows, 0 mismatches, 3.7s
+A1 ('Reuters', 'KEYED-RANDOM+DI', 1): 340 rows, 0 mismatches, 2.8s
+A1 ('Reuters', 'RESERVOIR+DI', 1): 340 rows, 0 mismatches, 3.7s
+A1 ('Reuters', 'RESERVOIR+SELF', 0): 384 rows, 0 mismatches, 12.3s
+A1 ('Reuters', 'KEYED-RANDOM+DI', 2): 340 rows, 0 mismatches, 2.7s
+A1 ('Reuters', 'RESERVOIR+DI', 2): 340 rows, 0 mismatches, 4.1s
+A1 ('Reuters', 'RESERVOIR+SELF', 1): 384 rows, 0 mismatches, 13.0s
+A1 ('Reuters', 'RESERVOIR+SELF', 2): 384 rows, 0 mismatches, 11.8s
+A1 ('ALOI', 'RESERVOIR+DI', 2): 252 rows, 0 mismatches, 49.0s
+A1 ('ALOI', 'RESERVOIR+SELF', 2): 312 rows, 0 mismatches, 52.9s
+A1 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 0): 340 rows, 0 mismatches, 21.2s
+A1 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 1): 340 rows, 0 mismatches, 21.4s
+A1 ('NUS-WIDE-OBJ', 'RESERVOIR+DI', 0): 340 rows, 0 mismatches, 43.9s
+A1 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 0): 424 rows, 0 mismatches, 47.7s
+A1 ('NUS-WIDE-OBJ', 'RESERVOIR+DI', 1): 340 rows, 0 mismatches, 44.7s
+A1 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 2): 340 rows, 0 mismatches, 21.1s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 0, 'TARGET'): 1110 rows, 0 mismatches, 2.2s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 0, 'CLUSTER'): 1110 rows, 0 mismatches, 2.1s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 0, 'BOUNDARY'): 1110 rows, 0 mismatches, 1.8s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 0, 'SPARE'): 1110 rows, 0 mismatches, 1.8s
+A1 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 1): 424 rows, 0 mismatches, 47.5s
+A1 ('NUS-WIDE-OBJ', 'RESERVOIR+DI', 2): 340 rows, 0 mismatches, 45.3s
+A2 ('Handwritten', 'RESERVOIR+SELF', 0, 'TARGET'): 1320 rows, 0 mismatches, 24.0s
+A2 ('Handwritten', 'RESERVOIR+SELF', 0, 'SPARE'): 0 rows, 0 mismatches, 1.1s
+A2 ('Handwritten', 'RESERVOIR+SELF', 0, 'CLUSTER'): 1320 rows, 0 mismatches, 23.7s
+A3 ('Handwritten', 'KEYED-RANDOM+DI', 0): 444 rows, 0 mismatches, 6.5s
+A1 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 2): 424 rows, 0 mismatches, 47.7s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 1, 'TARGET'): 1110 rows, 0 mismatches, 2.2s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 1, 'CLUSTER'): 1110 rows, 0 mismatches, 2.1s
+A3 ('Handwritten', 'PUBLIC', 0): 440 rows, 0 mismatches, 5.8s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 1, 'BOUNDARY'): 1110 rows, 0 mismatches, 1.9s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 1, 'SPARE'): 1110 rows, 0 mismatches, 1.8s
+A2 ('Handwritten', 'RESERVOIR+SELF', 0, 'BOUNDARY'): 1320 rows, 0 mismatches, 23.7s
+A2 ('Handwritten', 'RESERVOIR+SELF', 1, 'TARGET'): 1320 rows, 0 mismatches, 24.1s
+A2 ('Handwritten', 'RESERVOIR+SELF', 1, 'CLUSTER'): 1320 rows, 0 mismatches, 23.8s
+A2 ('Handwritten', 'RESERVOIR+SELF', 1, 'SPARE'): 0 rows, 0 mismatches, 1.1s
+A2 ('Handwritten', 'RESERVOIR+SELF', 1, 'BOUNDARY'): 1320 rows, 0 mismatches, 23.7s
+A3 ('Handwritten', 'KEYED-RANDOM+DI', 1): 444 rows, 0 mismatches, 6.5s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 2, 'TARGET'): 1110 rows, 0 mismatches, 2.2s
+A3 ('Handwritten', 'PUBLIC', 1): 440 rows, 0 mismatches, 5.8s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 2, 'CLUSTER'): 1110 rows, 0 mismatches, 2.1s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 2, 'BOUNDARY'): 1110 rows, 0 mismatches, 2.1s
+A2 ('Handwritten', 'KEYED-RANDOM+DI', 2, 'SPARE'): 1110 rows, 0 mismatches, 2.0s
+A2 ('Handwritten', 'RESERVOIR+SELF', 2, 'TARGET'): 1320 rows, 0 mismatches, 34.8s
+A2 ('Handwritten', 'RESERVOIR+SELF', 2, 'CLUSTER'): 1320 rows, 0 mismatches, 35.3s
+A2 ('Handwritten', 'RESERVOIR+SELF', 2, 'SPARE'): 0 rows, 0 mismatches, 1.6s
+A3 ('Handwritten', 'KEYED-RANDOM+DI', 2): 444 rows, 0 mismatches, 9.1s
+A2 ('Handwritten', 'RESERVOIR+SELF', 2, 'BOUNDARY'): 1320 rows, 0 mismatches, 35.2s
+A3 ('Handwritten', 'PUBLIC', 2): 440 rows, 0 mismatches, 7.5s
+A4 ('Handwritten', 'KEYED-RANDOM+DI'): 20 rows, 0 mismatches, 14.7s
+A3 ('Handwritten', 'RESERVOIR+SELF', 0): 528 rows, 0 mismatches, 608.9s
+A4 ('Handwritten', 'PUBLIC'): 20 rows, 0 mismatches, 10.8s
+A4 ('Handwritten', 'RANDOM+DI'): 20 rows, 0 mismatches, 14.6s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 0, 'TARGET'): 450 rows, 0 mismatches, 4.5s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 0, 'CLUSTER'): 450 rows, 0 mismatches, 4.1s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 0, 'BOUNDARY'): 450 rows, 0 mismatches, 3.6s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 0, 'SPARE'): 450 rows, 0 mismatches, 3.0s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 0, 'TARGET'): 520 rows, 0 mismatches, 9.6s
+A3 ('Handwritten', 'RESERVOIR+SELF', 1): 528 rows, 0 mismatches, 625.6s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 0, 'CLUSTER'): 520 rows, 0 mismatches, 8.9s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 0, 'BOUNDARY'): 520 rows, 0 mismatches, 9.3s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 0, 'SPARE'): 520 rows, 0 mismatches, 5.3s
+A3 ('MNIST-10k', 'KEYED-RANDOM+DI', 0): 180 rows, 0 mismatches, 6.6s
+A3 ('MNIST-10k', 'PUBLIC', 0): 176 rows, 0 mismatches, 5.5s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 1, 'TARGET'): 450 rows, 0 mismatches, 4.4s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 1, 'CLUSTER'): 450 rows, 0 mismatches, 4.1s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 1, 'BOUNDARY'): 450 rows, 0 mismatches, 3.5s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 1, 'SPARE'): 450 rows, 0 mismatches, 2.7s
+A3 ('MNIST-10k', 'RESERVOIR+SELF', 0): 208 rows, 0 mismatches, 26.4s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 1, 'TARGET'): 520 rows, 0 mismatches, 9.4s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 1, 'CLUSTER'): 520 rows, 0 mismatches, 9.0s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 1, 'SPARE'): 520 rows, 0 mismatches, 4.9s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 1, 'BOUNDARY'): 520 rows, 0 mismatches, 9.0s
+A3 ('MNIST-10k', 'KEYED-RANDOM+DI', 1): 180 rows, 0 mismatches, 6.6s
+A3 ('Handwritten', 'RESERVOIR+SELF', 2): 528 rows, 0 mismatches, 629.2s
+A3 ('MNIST-10k', 'PUBLIC', 1): 176 rows, 0 mismatches, 5.3s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 2, 'TARGET'): 450 rows, 0 mismatches, 4.3s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 2, 'CLUSTER'): 450 rows, 0 mismatches, 3.9s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 2, 'BOUNDARY'): 450 rows, 0 mismatches, 3.4s
+A2 ('MNIST-10k', 'KEYED-RANDOM+DI', 2, 'SPARE'): 450 rows, 0 mismatches, 2.9s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 2, 'TARGET'): 520 rows, 0 mismatches, 9.4s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 2, 'CLUSTER'): 520 rows, 0 mismatches, 8.7s
+A3 ('MNIST-10k', 'RESERVOIR+SELF', 1): 208 rows, 0 mismatches, 30.3s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 2, 'SPARE'): 520 rows, 0 mismatches, 5.1s
+A2 ('MNIST-10k', 'RESERVOIR+SELF', 2, 'BOUNDARY'): 520 rows, 0 mismatches, 9.0s
+A3 ('MNIST-10k', 'KEYED-RANDOM+DI', 2): 180 rows, 0 mismatches, 6.4s
+A3 ('MNIST-10k', 'PUBLIC', 2): 176 rows, 0 mismatches, 5.1s
+A4 ('MNIST-10k', 'KEYED-RANDOM+DI'): 20 rows, 0 mismatches, 7.9s
+A4 ('MNIST-10k', 'PUBLIC'): 20 rows, 0 mismatches, 5.4s
+A4 ('MNIST-10k', 'RANDOM+DI'): 20 rows, 0 mismatches, 7.1s
+A3 ('MNIST-10k', 'RESERVOIR+SELF', 2): 208 rows, 0 mismatches, 33.5s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 0, 'TARGET'): 850 rows, 0 mismatches, 11.2s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 0, 'CLUSTER'): 850 rows, 0 mismatches, 9.0s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 0, 'BOUNDARY'): 850 rows, 0 mismatches, 6.8s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 0, 'SPARE'): 850 rows, 0 mismatches, 5.6s
+A4 ('MNIST-10k', 'RESERVOIR+SELF'): 20 rows, 0 mismatches, 58.7s
+A2 ('Reuters', 'RESERVOIR+SELF', 0, 'TARGET'): 960 rows, 0 mismatches, 37.8s
+A2 ('Reuters', 'RESERVOIR+SELF', 0, 'CLUSTER'): 960 rows, 0 mismatches, 43.2s
+A3 ('Reuters', 'KEYED-RANDOM+DI', 0): 340 rows, 0 mismatches, 9.9s
+A2 ('Reuters', 'RESERVOIR+SELF', 0, 'SPARE'): 960 rows, 0 mismatches, 23.3s
+A2 ('Reuters', 'RESERVOIR+SELF', 0, 'BOUNDARY'): 960 rows, 0 mismatches, 43.0s
+A3 ('Reuters', 'PUBLIC', 0): 336 rows, 0 mismatches, 8.5s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 1, 'TARGET'): 850 rows, 0 mismatches, 11.3s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 1, 'CLUSTER'): 850 rows, 0 mismatches, 9.2s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 1, 'BOUNDARY'): 850 rows, 0 mismatches, 6.9s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 1, 'SPARE'): 850 rows, 0 mismatches, 5.8s
+A2 ('Reuters', 'RESERVOIR+SELF', 1, 'TARGET'): 960 rows, 0 mismatches, 41.3s
+A2 ('Reuters', 'RESERVOIR+SELF', 1, 'CLUSTER'): 960 rows, 0 mismatches, 43.1s
+A3 ('Reuters', 'RESERVOIR+SELF', 0): 384 rows, 0 mismatches, 82.8s
+A3 ('Reuters', 'KEYED-RANDOM+DI', 1): 340 rows, 0 mismatches, 11.7s
+A2 ('Reuters', 'RESERVOIR+SELF', 1, 'SPARE'): 960 rows, 0 mismatches, 23.7s
+A3 ('Reuters', 'PUBLIC', 1): 336 rows, 0 mismatches, 8.2s
+A2 ('Reuters', 'RESERVOIR+SELF', 1, 'BOUNDARY'): 960 rows, 0 mismatches, 41.7s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 2, 'TARGET'): 850 rows, 0 mismatches, 11.7s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 2, 'CLUSTER'): 850 rows, 0 mismatches, 8.0s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 2, 'BOUNDARY'): 850 rows, 0 mismatches, 7.4s
+A2 ('Reuters', 'KEYED-RANDOM+DI', 2, 'SPARE'): 850 rows, 0 mismatches, 5.8s
+A3 ('Reuters', 'RESERVOIR+SELF', 1): 384 rows, 0 mismatches, 70.3s
+A2 ('Reuters', 'RESERVOIR+SELF', 2, 'TARGET'): 960 rows, 0 mismatches, 44.2s
+A2 ('Reuters', 'RESERVOIR+SELF', 2, 'CLUSTER'): 960 rows, 0 mismatches, 43.5s
+A3 ('Reuters', 'KEYED-RANDOM+DI', 2): 340 rows, 0 mismatches, 9.9s
+A2 ('Reuters', 'RESERVOIR+SELF', 2, 'SPARE'): 960 rows, 0 mismatches, 24.0s
+A3 ('Reuters', 'PUBLIC', 2): 336 rows, 0 mismatches, 7.8s
+A4 ('Reuters', 'KEYED-RANDOM+DI'): 20 rows, 0 mismatches, 6.0s
+A2 ('Reuters', 'RESERVOIR+SELF', 2, 'BOUNDARY'): 960 rows, 0 mismatches, 43.2s
+A4 ('Reuters', 'PUBLIC'): 20 rows, 0 mismatches, 5.2s
+A3 ('Reuters', 'RESERVOIR+SELF', 2): 384 rows, 0 mismatches, 40.4s
+A4 ('Reuters', 'RANDOM+DI'): 20 rows, 0 mismatches, 5.6s
+A4 ('Handwritten', 'RESERVOIR+SELF'): 20 rows, 0 mismatches, 956.4s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 0, 'TARGET'): 850 rows, 0 mismatches, 62.9s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 0, 'CLUSTER'): 850 rows, 0 mismatches, 63.3s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 0, 'BOUNDARY'): 850 rows, 0 mismatches, 56.5s
+A4 ('Reuters', 'RESERVOIR+SELF'): 20 rows, 0 mismatches, 118.7s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 0, 'SPARE'): 850 rows, 0 mismatches, 47.5s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 0, 'SPARE'): 1060 rows, 0 mismatches, 88.1s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 0, 'TARGET'): 1060 rows, 0 mismatches, 156.4s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 0, 'CLUSTER'): 1060 rows, 0 mismatches, 155.2s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 0, 'BOUNDARY'): 1060 rows, 0 mismatches, 158.0s
+A3 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 0): 340 rows, 0 mismatches, 102.7s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 1, 'TARGET'): 850 rows, 0 mismatches, 67.3s
+A3 ('NUS-WIDE-OBJ', 'PUBLIC', 0): 336 rows, 0 mismatches, 103.6s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 1, 'CLUSTER'): 850 rows, 0 mismatches, 66.1s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 1, 'BOUNDARY'): 850 rows, 0 mismatches, 58.5s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 1, 'SPARE'): 850 rows, 0 mismatches, 49.0s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 1, 'TARGET'): 1060 rows, 0 mismatches, 158.1s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 1, 'CLUSTER'): 1060 rows, 0 mismatches, 157.2s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 1, 'BOUNDARY'): 1060 rows, 0 mismatches, 156.5s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 1, 'SPARE'): 1060 rows, 0 mismatches, 89.8s
+A3 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 1): 340 rows, 0 mismatches, 104.0s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 2, 'TARGET'): 850 rows, 0 mismatches, 66.8s
+A3 ('NUS-WIDE-OBJ', 'PUBLIC', 1): 336 rows, 0 mismatches, 102.9s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 2, 'BOUNDARY'): 850 rows, 0 mismatches, 59.7s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 2, 'CLUSTER'): 850 rows, 0 mismatches, 65.2s
+A2 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 2, 'SPARE'): 850 rows, 0 mismatches, 49.9s
+A3 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 0): 424 rows, 0 mismatches, 687.7s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 2, 'TARGET'): 1060 rows, 0 mismatches, 165.3s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 2, 'CLUSTER'): 1060 rows, 0 mismatches, 159.7s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 2, 'SPARE'): 1060 rows, 0 mismatches, 88.4s
+A2 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 2, 'BOUNDARY'): 1060 rows, 0 mismatches, 160.3s
+A3 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI', 2): 340 rows, 0 mismatches, 102.2s
+A3 ('NUS-WIDE-OBJ', 'PUBLIC', 2): 336 rows, 0 mismatches, 109.9s
+A3 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 1): 424 rows, 0 mismatches, 630.0s
+A4 ('NUS-WIDE-OBJ', 'KEYED-RANDOM+DI'): 20 rows, 0 mismatches, 146.3s
+A4 ('NUS-WIDE-OBJ', 'PUBLIC'): 20 rows, 0 mismatches, 124.9s
+A4 ('NUS-WIDE-OBJ', 'RANDOM+DI'): 20 rows, 0 mismatches, 123.5s
+A3 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF', 2): 424 rows, 0 mismatches, 603.5s
+A4 ('NUS-WIDE-OBJ', 'RESERVOIR+SELF'): 20 rows, 0 mismatches, 1044.9s
+A1 ('YouTubeFace', 'KEYED-RANDOM+DI', 0): 340 rows, 0 mismatches, 82.5s
+A1 ('YouTubeFace', 'RESERVOIR+DI', 0): 340 rows, 0 mismatches, 91.7s
+A1 ('YouTubeFace', 'RESERVOIR+SELF', 0): 424 rows, 0 mismatches, 110.2s
+A1 ('YouTubeFace', 'KEYED-RANDOM+DI', 1): 340 rows, 0 mismatches, 64.0s
+A1 ('YouTubeFace', 'RESERVOIR+DI', 1): 340 rows, 0 mismatches, 90.6s
+A1 ('YouTubeFace', 'RESERVOIR+SELF', 1): 424 rows, 0 mismatches, 108.7s
+TOTAL MISMATCHED COMPONENTS 0

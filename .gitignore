@@ -56,3 +56,15 @@ id_ed25519*
 # File-size limits are enforced during release preparation.
 /results/final/paper_numbers.csv
 /results/v8_1/final_v8_original/paper_numbers.csv
+
+# v9 / v9.1: private keys, key banks, seeds and working arrays are never published
+/results/v9/private/
+/results/v9/work/
+/results/v9_1/work/
+/results/v9*/protected_before.csv
+/results/v9*/protected_after_*.csv
+F2_inputs/
+keyed_key.bin
+*.bin
+*bank*
+reservoir_seeds.json

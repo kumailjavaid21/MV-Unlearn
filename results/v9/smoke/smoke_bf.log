@@ -1,0 +1,48 @@
+C Handwritten seed 0 NONPRIVATE-MATCHED 1.4s
+C Handwritten seed 0 KEYED-RANDOM+DI r=0: mean single 12.7 ms, 12 hits, cell 1.4s
+C Handwritten seed 0 RESERVOIR+SELF r=5: mean single 1207.0 ms, 38 hits, cell 81.4s
+C Handwritten seed 0 RESERVOIR+SELF r=10: mean single 1761.7 ms, 51 hits, cell 111.1s
+C Handwritten seed 0 PUBLIC r=0: mean single 10.1 ms, 0 hits, cell 1.2s
+C Handwritten seed 0 RANDOM+DI r=0: mean single 11.6 ms, 9 hits, cell 1.2s
+C Handwritten seed 0 RESERVOIR+DI r=5: mean single 1207.8 ms, 38 hits, cell 81.6s
+C insertions Handwritten seed 0 PUBLIC
+C insertions Handwritten seed 0 KEYED-RANDOM+DI
+C insertions Handwritten seed 0 RESERVOIR+SELF
+{
+  "B": {
+    "seconds": 5.590432599885389,
+    "acc": {
+      "RESERVOIR+SELF r=5": 0.8416666666666667,
+      "RESERVOIR+SELF r=10": 0.8408333333333333,
+      "KEYED-RANDOM+DI r=0": 0.8408333333333333,
+      "RESERVOIR+DI r=5": 0.8475
+    }
+  },
+  "C": {
+    "seconds": 355.19096289994195
+  },
+  "D": {
+    "seconds": 19.330588300013915,
+    "audit_mismatches": 240,
+    "acc": {
+      "PUBLIC s=5": 0.8383333333333334,
+      "PUBLIC s=10": 0.6966666666666667,
+      "DI s=5": 0.8366666666666667,
+      "DI s=10": 0.695
+    }
+  },
+  "E": {
+    "seconds": 32.58282479993068,
+    "auc": {
+      "0.05 FRESH": 0.4901666666666667,
+      "0.05 R-DELETE": 0.4557916666666667,
+      "0.05 NO-UNLEARN": 0.7851250000000001,
+      "0.1 FRESH": 0.4743333333333334,
+      "0.1 R-DELETE": 0.4819166666666667,
+      "0.1 NO-UNLEARN": 0.8126666666666666
+    }
+  },
+  "F1": {
+    "seconds": 0.832448799861595
+  }
+}

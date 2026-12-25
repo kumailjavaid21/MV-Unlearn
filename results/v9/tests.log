@@ -1,0 +1,19 @@
+--- v9 unit tests 2026-12-24 13:05:02
+KEYED ties/insert/delete (duplicated records): 48/48 states bitwise equal to cold; 38 anchor-changing updates; 1 dispatcher rebuilds
+SELF-PREP transform batch independence Handwritten: 0 differing rows of 44130 compared (+1 single-row check)
+SELF-PREP transform batch independence Reuters: 0 differing rows of 208025 compared (+1 single-row check)
+SELF-PREP transform batch independence NUS-WIDE-OBJ: 0 differing rows of 474950 compared (+1 single-row check)
+RESERVOIR+DI delete_miss: hit=False path=incremental; 45/45 components equal
+RESERVOIR+DI insert_miss: hit=False path=incremental; 45/45 components equal
+RESERVOIR+DI delete_hit: hit=True path=rebuild_reservoir_hit; 45/45 components equal
+RESERVOIR+DI insert_hit: hit=True path=rebuild_reservoir_hit; 45/45 components equal
+RESERVOIR+DI mixed: hit=True path=rebuild_reservoir_hit; 45/45 components equal
+RESERVOIR+SELF delete_miss: hit=False path=incremental; 52/52 components equal
+RESERVOIR+SELF insert_miss: hit=False path=incremental; 52/52 components equal
+RESERVOIR+SELF delete_hit: hit=True path=rebuild_reservoir_hit; 52/52 components equal
+RESERVOIR+SELF insert_hit: hit=True path=rebuild_reservoir_hit; 52/52 components equal
+RESERVOIR+SELF mixed: hit=True path=rebuild_reservoir_hit; 52/52 components equal
+PUBLIC insert: path=incremental; 44/44 components equal
+PUBLIC mixed: path=incremental; 44/44 components equal
+PUBLIC delete: path=incremental; 44/44 components equal
+unit test summary: {'keyed': True, 'transforms': True, 'reservoir': True}

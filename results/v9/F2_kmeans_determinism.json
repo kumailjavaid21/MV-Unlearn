@@ -1,0 +1,3 @@
+{"test": "kmeans_fit (v3/anchors.py, sklearn KMeans lloyd) on identical MNIST-10k seed-0 DI reservoir rows, view 0, m=200, n_init=3, fixed seed; 5 repeated pairs per thread setting, one process each",
+ "threads_1_identical_pairs": "5/5", "threads_4_identical_pairs": "0/5",
+ "interpretation": "multithreaded sklearn k-means is not run-to-run deterministic in one process; this explains every F2 within-stack mismatch (RESERVOIR+SELF at 4 and 8 threads: T blocks, S0, weights differ; preprocessing, reservoir and labels equal). Bitwise exactness of any k-means refit path requires single-threaded OpenMP."}

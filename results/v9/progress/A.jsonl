@@ -1,0 +1,238 @@
+{"kind": "A1", "args": ["Caltech101-7", "PUBLIC", 0], "rows": 330, "mismatches": 0, "seconds": 0.38606909988448024}
+{"kind": "A1", "args": ["Caltech101-7", "KEYED-RANDOM+DI", 0], "rows": 444, "mismatches": 0, "seconds": 0.5734375999309123}
+{"kind": "A1", "args": ["Caltech101-7", "KEYED-RANDOM+DI", 1], "rows": 444, "mismatches": 0, "seconds": 0.5424818000756204}
+{"kind": "A1", "args": ["Caltech101-7", "RESERVOIR+DI", 0], "rows": 444, "mismatches": 0, "seconds": 5.841808500001207}
+{"kind": "A1", "args": ["Caltech101-7", "PUBLIC", 1], "rows": 330, "mismatches": 0, "seconds": 0.3727019999641925}
+{"kind": "A1", "args": ["Caltech101-7", "RESERVOIR+DI", 1], "rows": 444, "mismatches": 0, "seconds": 5.887602100148797}
+{"kind": "A1", "args": ["Caltech101-7", "KEYED-RANDOM+DI", 2], "rows": 444, "mismatches": 0, "seconds": 0.5140341999940574}
+{"kind": "A1", "args": ["Caltech101-7", "RESERVOIR+SELF", 0], "rows": 528, "mismatches": 0, "seconds": 7.894440500065684}
+{"kind": "A1", "args": ["Caltech101-7", "PUBLIC", 2], "rows": 330, "mismatches": 0, "seconds": 0.3532541000749916}
+{"kind": "A1", "args": ["Caltech101-7", "RESERVOIR+SELF", 1], "rows": 528, "mismatches": 0, "seconds": 7.729606800014153}
+{"kind": "A1", "args": ["Handwritten", "KEYED-RANDOM+DI", 0], "rows": 444, "mismatches": 0, "seconds": 0.9002601001411676}
+{"kind": "A1", "args": ["Caltech101-7", "RESERVOIR+DI", 2], "rows": 444, "mismatches": 0, "seconds": 5.8195584998466074}
+{"kind": "A1", "args": ["Handwritten", "KEYED-RANDOM+DI", 1], "rows": 444, "mismatches": 0, "seconds": 0.9036132998298854}
+{"kind": "A1", "args": ["Caltech101-7", "RESERVOIR+SELF", 2], "rows": 528, "mismatches": 0, "seconds": 7.9517288999632}
+{"kind": "A1", "args": ["Handwritten", "RESERVOIR+DI", 0], "rows": 444, "mismatches": 0, "seconds": 9.768270900007337}
+{"kind": "A1", "args": ["Handwritten", "RESERVOIR+SELF", 0], "rows": 528, "mismatches": 0, "seconds": 9.845578000182286}
+{"kind": "A1", "args": ["Handwritten", "KEYED-RANDOM+DI", 2], "rows": 444, "mismatches": 0, "seconds": 0.8280553000513464}
+{"kind": "A1", "args": ["Handwritten", "RESERVOIR+DI", 1], "rows": 444, "mismatches": 0, "seconds": 9.475763600086793}
+{"kind": "A1", "args": ["OutdoorScene", "KEYED-RANDOM+DI", 0], "rows": 252, "mismatches": 0, "seconds": 0.4925615999381989}
+{"kind": "A1", "args": ["Handwritten", "RESERVOIR+SELF", 1], "rows": 528, "mismatches": 0, "seconds": 9.635522399796173}
+{"kind": "A1", "args": ["Handwritten", "RESERVOIR+DI", 2], "rows": 444, "mismatches": 0, "seconds": 8.783971299882978}
+{"kind": "A1", "args": ["OutdoorScene", "RESERVOIR+DI", 0], "rows": 252, "mismatches": 0, "seconds": 4.651492100208998}
+{"kind": "A1", "args": ["OutdoorScene", "PUBLIC", 0], "rows": 186, "mismatches": 0, "seconds": 0.36439380003139377}
+{"kind": "A1", "args": ["OutdoorScene", "KEYED-RANDOM+DI", 1], "rows": 252, "mismatches": 0, "seconds": 0.5238930000923574}
+{"kind": "A1", "args": ["Handwritten", "RESERVOIR+SELF", 2], "rows": 528, "mismatches": 0, "seconds": 9.128248700173572}
+{"kind": "A1", "args": ["OutdoorScene", "PUBLIC", 1], "rows": 186, "mismatches": 0, "seconds": 0.3680422999896109}
+{"kind": "A1", "args": ["OutdoorScene", "KEYED-RANDOM+DI", 2], "rows": 252, "mismatches": 0, "seconds": 0.5526141999289393}
+{"kind": "A1", "args": ["OutdoorScene", "RESERVOIR+SELF", 0], "rows": 312, "mismatches": 0, "seconds": 5.410868400009349}
+{"kind": "A1", "args": ["OutdoorScene", "RESERVOIR+DI", 1], "rows": 252, "mismatches": 0, "seconds": 4.639090199954808}
+{"kind": "A1", "args": ["OutdoorScene", "PUBLIC", 2], "rows": 186, "mismatches": 0, "seconds": 0.3635077001526952}
+{"kind": "A1", "args": ["OutdoorScene", "RESERVOIR+SELF", 1], "rows": 312, "mismatches": 0, "seconds": 5.622144500026479}
+{"kind": "A1", "args": ["OutdoorScene", "RESERVOIR+DI", 2], "rows": 252, "mismatches": 0, "seconds": 4.684034500038251}
+{"kind": "A1", "args": ["NUS-WIDE", "KEYED-RANDOM+DI", 0], "rows": 340, "mismatches": 0, "seconds": 0.9434529999271035}
+{"kind": "A1", "args": ["NUS-WIDE", "PUBLIC", 0], "rows": 252, "mismatches": 0, "seconds": 0.6656504001002759}
+{"kind": "A1", "args": ["OutdoorScene", "RESERVOIR+SELF", 2], "rows": 312, "mismatches": 0, "seconds": 5.246570399962366}
+{"kind": "A1", "args": ["NUS-WIDE", "KEYED-RANDOM+DI", 1], "rows": 340, "mismatches": 0, "seconds": 0.9481041000690311}
+{"kind": "A1", "args": ["NUS-WIDE", "RESERVOIR+DI", 0], "rows": 340, "mismatches": 0, "seconds": 10.56903659994714}
+{"kind": "A1", "args": ["NUS-WIDE", "PUBLIC", 1], "rows": 252, "mismatches": 0, "seconds": 0.6717026999685913}
+{"kind": "A1", "args": ["NUS-WIDE", "RESERVOIR+DI", 1], "rows": 340, "mismatches": 0, "seconds": 10.585717899957672}
+{"kind": "A1", "args": ["NUS-WIDE", "RESERVOIR+SELF", 0], "rows": 424, "mismatches": 0, "seconds": 11.726763600017875}
+{"kind": "A1", "args": ["NUS-WIDE", "KEYED-RANDOM+DI", 2], "rows": 340, "mismatches": 0, "seconds": 0.9628010001033545}
+{"kind": "A1", "args": ["NUS-WIDE", "PUBLIC", 2], "rows": 252, "mismatches": 0, "seconds": 0.6402528001926839}
+{"kind": "A1", "args": ["NUS-WIDE", "RESERVOIR+SELF", 1], "rows": 424, "mismatches": 0, "seconds": 11.462133799912408}
+{"kind": "A1", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 0], "rows": 180, "mismatches": 0, "seconds": 1.1872729999013245}
+{"kind": "A1", "args": ["MNIST-10k", "RESERVOIR+DI", 0], "rows": 180, "mismatches": 0, "seconds": 2.5145107000134885}
+{"kind": "A1", "args": ["MNIST-10k", "RESERVOIR+SELF", 0], "rows": 208, "mismatches": 0, "seconds": 2.505198100116104}
+{"kind": "A1", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 1], "rows": 180, "mismatches": 0, "seconds": 1.2189880998339504}
+{"kind": "A1", "args": ["MNIST-10k", "RESERVOIR+DI", 1], "rows": 180, "mismatches": 0, "seconds": 2.5102560000959784}
+{"kind": "A1", "args": ["MNIST-10k", "RESERVOIR+SELF", 1], "rows": 208, "mismatches": 0, "seconds": 2.4964308999478817}
+{"kind": "A1", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 2], "rows": 180, "mismatches": 0, "seconds": 1.1811072998680174}
+{"kind": "A1", "args": ["MNIST-10k", "RESERVOIR+DI", 2], "rows": 180, "mismatches": 0, "seconds": 2.485201499890536}
+{"kind": "A1", "args": ["NUS-WIDE", "RESERVOIR+DI", 2], "rows": 340, "mismatches": 0, "seconds": 10.471800599945709}
+{"kind": "A1", "args": ["MNIST-10k", "RESERVOIR+SELF", 2], "rows": 208, "mismatches": 0, "seconds": 2.4398349998518825}
+{"kind": "A1", "args": ["NUS-WIDE", "RESERVOIR+SELF", 2], "rows": 424, "mismatches": 0, "seconds": 11.314074099995196}
+{"kind": "A1", "args": ["ALOI", "PUBLIC", 0], "rows": 186, "mismatches": 0, "seconds": 9.549408700084314}
+{"kind": "A1", "args": ["ALOI", "KEYED-RANDOM+DI", 0], "rows": 252, "mismatches": 0, "seconds": 13.190458300057799}
+{"kind": "A1", "args": ["ALOI", "KEYED-RANDOM+DI", 1], "rows": 252, "mismatches": 0, "seconds": 13.14867480006069}
+{"kind": "A1", "args": ["ALOI", "RESERVOIR+DI", 0], "rows": 252, "mismatches": 0, "seconds": 47.4087727998849}
+{"kind": "A1", "args": ["ALOI", "RESERVOIR+SELF", 0], "rows": 312, "mismatches": 0, "seconds": 50.21665170020424}
+{"kind": "A1", "args": ["ALOI", "PUBLIC", 1], "rows": 186, "mismatches": 0, "seconds": 9.470935800112784}
+{"kind": "A1", "args": ["ALOI", "RESERVOIR+DI", 1], "rows": 252, "mismatches": 0, "seconds": 47.74992510001175}
+{"kind": "A1", "args": ["ALOI", "KEYED-RANDOM+DI", 2], "rows": 252, "mismatches": 0, "seconds": 13.172840700019151}
+{"kind": "A1", "args": ["ALOI", "RESERVOIR+SELF", 1], "rows": 312, "mismatches": 0, "seconds": 48.494902099948376}
+{"kind": "A1", "args": ["ALOI", "PUBLIC", 2], "rows": 186, "mismatches": 0, "seconds": 9.576050499919802}
+{"kind": "A1", "args": ["Reuters", "KEYED-RANDOM+DI", 0], "rows": 340, "mismatches": 0, "seconds": 2.6177863001357764}
+{"kind": "A1", "args": ["Reuters", "RESERVOIR+DI", 0], "rows": 340, "mismatches": 0, "seconds": 3.7107910001650453}
+{"kind": "A1", "args": ["Reuters", "KEYED-RANDOM+DI", 1], "rows": 340, "mismatches": 0, "seconds": 2.8229563999921083}
+{"kind": "A1", "args": ["Reuters", "RESERVOIR+DI", 1], "rows": 340, "mismatches": 0, "seconds": 3.724944799905643}
+{"kind": "A1", "args": ["Reuters", "RESERVOIR+SELF", 0], "rows": 384, "mismatches": 0, "seconds": 12.273289799923077}
+{"kind": "A1", "args": ["Reuters", "KEYED-RANDOM+DI", 2], "rows": 340, "mismatches": 0, "seconds": 2.6602646000683308}
+{"kind": "A1", "args": ["Reuters", "RESERVOIR+DI", 2], "rows": 340, "mismatches": 0, "seconds": 4.147384099895135}
+{"kind": "A1", "args": ["Reuters", "RESERVOIR+SELF", 1], "rows": 384, "mismatches": 0, "seconds": 12.961069599958137}
+{"kind": "A1", "args": ["Reuters", "RESERVOIR+SELF", 2], "rows": 384, "mismatches": 0, "seconds": 11.765976900001988}
+{"kind": "A1", "args": ["ALOI", "RESERVOIR+DI", 2], "rows": 252, "mismatches": 0, "seconds": 49.012735299998894}
+{"kind": "A1", "args": ["ALOI", "RESERVOIR+SELF", 2], "rows": 312, "mismatches": 0, "seconds": 52.88606100017205}
+{"kind": "A1", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 0], "rows": 340, "mismatches": 0, "seconds": 21.176950100110844}
+{"kind": "A1", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 1], "rows": 340, "mismatches": 0, "seconds": 21.361938200192526}
+{"kind": "A1", "args": ["NUS-WIDE-OBJ", "RESERVOIR+DI", 0], "rows": 340, "mismatches": 0, "seconds": 43.933912199921906}
+{"kind": "A1", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 0], "rows": 424, "mismatches": 0, "seconds": 47.738767799921334}
+{"kind": "A1", "args": ["NUS-WIDE-OBJ", "RESERVOIR+DI", 1], "rows": 340, "mismatches": 0, "seconds": 44.66944019985385}
+{"kind": "A1", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 2], "rows": 340, "mismatches": 0, "seconds": 21.089848699979484}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 0, "TARGET"], "rows": 1110, "mismatches": 0, "seconds": 2.1826321000698954, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 0, "CLUSTER"], "rows": 1110, "mismatches": 0, "seconds": 2.1033752001821995, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 0, "BOUNDARY"], "rows": 1110, "mismatches": 0, "seconds": 1.8403572000097483, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 0, "SPARE"], "rows": 1110, "mismatches": 0, "seconds": 1.7537991998251528, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "SPARE", "skipped": false}
+{"kind": "A1", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 1], "rows": 424, "mismatches": 0, "seconds": 47.50723850005306}
+{"kind": "A1", "args": ["NUS-WIDE-OBJ", "RESERVOIR+DI", 2], "rows": 340, "mismatches": 0, "seconds": 45.251199199818075}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 0, "TARGET"], "rows": 1320, "mismatches": 0, "seconds": 23.95208410010673, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 0, "SPARE"], "rows": 0, "mismatches": 0, "seconds": 1.0712804000359029, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "SPARE", "skipped": true, "reason": "reservoir r=1000 exceeds the SPARE floor 400; non-reservoir deletions cannot reach it"}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 0, "CLUSTER"], "rows": 1320, "mismatches": 0, "seconds": 23.70027759997174, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A3", "args": ["Handwritten", "KEYED-RANDOM+DI", 0], "rows": 444, "mismatches": 0, "seconds": 6.515743599971756}
+{"kind": "A1", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 2], "rows": 424, "mismatches": 0, "seconds": 47.69039409980178}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 1, "TARGET"], "rows": 1110, "mismatches": 0, "seconds": 2.1566769999917597, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 1, "CLUSTER"], "rows": 1110, "mismatches": 0, "seconds": 2.0519820000045, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A3", "args": ["Handwritten", "PUBLIC", 0], "rows": 440, "mismatches": 0, "seconds": 5.8001387000549585}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 1, "BOUNDARY"], "rows": 1110, "mismatches": 0, "seconds": 1.8513828997965902, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 1, "SPARE"], "rows": 1110, "mismatches": 0, "seconds": 1.7515755998902023, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 0, "BOUNDARY"], "rows": 1320, "mismatches": 0, "seconds": 23.709329399978742, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 1, "TARGET"], "rows": 1320, "mismatches": 0, "seconds": 24.076461900025606, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 1, "CLUSTER"], "rows": 1320, "mismatches": 0, "seconds": 23.801212299847975, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 1, "SPARE"], "rows": 0, "mismatches": 0, "seconds": 1.118098400067538, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "SPARE", "skipped": true, "reason": "reservoir r=1000 exceeds the SPARE floor 400; non-reservoir deletions cannot reach it"}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 1, "BOUNDARY"], "rows": 1320, "mismatches": 0, "seconds": 23.714395300019532, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A3", "args": ["Handwritten", "KEYED-RANDOM+DI", 1], "rows": 444, "mismatches": 0, "seconds": 6.512145800050348}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 2, "TARGET"], "rows": 1110, "mismatches": 0, "seconds": 2.1660857000388205, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "TARGET", "skipped": false}
+{"kind": "A3", "args": ["Handwritten", "PUBLIC", 1], "rows": 440, "mismatches": 0, "seconds": 5.806861900025979}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 2, "CLUSTER"], "rows": 1110, "mismatches": 0, "seconds": 2.077807799912989, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 2, "BOUNDARY"], "rows": 1110, "mismatches": 0, "seconds": 2.080612499965355, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "KEYED-RANDOM+DI", 2, "SPARE"], "rows": 1110, "mismatches": 0, "seconds": 1.99972779978998, "dataset": "Handwritten", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 2, "TARGET"], "rows": 1320, "mismatches": 0, "seconds": 34.82088609994389, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 2, "CLUSTER"], "rows": 1320, "mismatches": 0, "seconds": 35.26493620011024, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 2, "SPARE"], "rows": 0, "mismatches": 0, "seconds": 1.579474600031972, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "SPARE", "skipped": true, "reason": "reservoir r=1000 exceeds the SPARE floor 400; non-reservoir deletions cannot reach it"}
+{"kind": "A3", "args": ["Handwritten", "KEYED-RANDOM+DI", 2], "rows": 444, "mismatches": 0, "seconds": 9.123517900006846}
+{"kind": "A2", "args": ["Handwritten", "RESERVOIR+SELF", 2, "BOUNDARY"], "rows": 1320, "mismatches": 0, "seconds": 35.22887430014089, "dataset": "Handwritten", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A3", "args": ["Handwritten", "PUBLIC", 2], "rows": 440, "mismatches": 0, "seconds": 7.469981899950653}
+{"kind": "A4", "args": ["Handwritten", "KEYED-RANDOM+DI"], "rows": 20, "mismatches": 0, "seconds": 14.686101700179279}
+{"kind": "A3", "args": ["Handwritten", "RESERVOIR+SELF", 0], "rows": 528, "mismatches": 0, "seconds": 608.8924787000287}
+{"kind": "A4", "args": ["Handwritten", "PUBLIC"], "rows": 20, "mismatches": 0, "seconds": 10.810166800161824}
+{"kind": "A4", "args": ["Handwritten", "RANDOM+DI"], "rows": 20, "mismatches": 0, "seconds": 14.576868199976161}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 0, "TARGET"], "rows": 450, "mismatches": 0, "seconds": 4.501704400172457, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 0, "CLUSTER"], "rows": 450, "mismatches": 0, "seconds": 4.07656199997291, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 0, "BOUNDARY"], "rows": 450, "mismatches": 0, "seconds": 3.611871800152585, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 0, "SPARE"], "rows": 450, "mismatches": 0, "seconds": 2.951926700072363, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 0, "TARGET"], "rows": 520, "mismatches": 0, "seconds": 9.55763559998013, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "TARGET", "skipped": false}
+{"kind": "A3", "args": ["Handwritten", "RESERVOIR+SELF", 1], "rows": 528, "mismatches": 0, "seconds": 625.608453999972}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 0, "CLUSTER"], "rows": 520, "mismatches": 0, "seconds": 8.941844099899754, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 0, "BOUNDARY"], "rows": 520, "mismatches": 0, "seconds": 9.255656100111082, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 0, "SPARE"], "rows": 520, "mismatches": 0, "seconds": 5.254215900087729, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "SPARE", "skipped": false}
+{"kind": "A3", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 0], "rows": 180, "mismatches": 0, "seconds": 6.60418579983525}
+{"kind": "A3", "args": ["MNIST-10k", "PUBLIC", 0], "rows": 176, "mismatches": 0, "seconds": 5.539878899930045}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 1, "TARGET"], "rows": 450, "mismatches": 0, "seconds": 4.427865199977532, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 1, "CLUSTER"], "rows": 450, "mismatches": 0, "seconds": 4.095784500008449, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 1, "BOUNDARY"], "rows": 450, "mismatches": 0, "seconds": 3.541559500154108, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 1, "SPARE"], "rows": 450, "mismatches": 0, "seconds": 2.7343558999709785, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "SPARE", "skipped": false}
+{"kind": "A3", "args": ["MNIST-10k", "RESERVOIR+SELF", 0], "rows": 208, "mismatches": 0, "seconds": 26.418799499981105}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 1, "TARGET"], "rows": 520, "mismatches": 0, "seconds": 9.36036829999648, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 1, "CLUSTER"], "rows": 520, "mismatches": 0, "seconds": 8.997280200012028, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 1, "SPARE"], "rows": 520, "mismatches": 0, "seconds": 4.944378899876028, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 1, "BOUNDARY"], "rows": 520, "mismatches": 0, "seconds": 8.97687859996222, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A3", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 1], "rows": 180, "mismatches": 0, "seconds": 6.643270300002769}
+{"kind": "A3", "args": ["Handwritten", "RESERVOIR+SELF", 2], "rows": 528, "mismatches": 0, "seconds": 629.1672600000165}
+{"kind": "A3", "args": ["MNIST-10k", "PUBLIC", 1], "rows": 176, "mismatches": 0, "seconds": 5.261886100051925}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 2, "TARGET"], "rows": 450, "mismatches": 0, "seconds": 4.291977900080383, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 2, "CLUSTER"], "rows": 450, "mismatches": 0, "seconds": 3.9225526000373065, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 2, "BOUNDARY"], "rows": 450, "mismatches": 0, "seconds": 3.4330545999109745, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 2, "SPARE"], "rows": 450, "mismatches": 0, "seconds": 2.863633800065145, "dataset": "MNIST-10k", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 2, "TARGET"], "rows": 520, "mismatches": 0, "seconds": 9.441687100101262, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 2, "CLUSTER"], "rows": 520, "mismatches": 0, "seconds": 8.662260700017214, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A3", "args": ["MNIST-10k", "RESERVOIR+SELF", 1], "rows": 208, "mismatches": 0, "seconds": 30.314032200025395}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 2, "SPARE"], "rows": 520, "mismatches": 0, "seconds": 5.080315400147811, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["MNIST-10k", "RESERVOIR+SELF", 2, "BOUNDARY"], "rows": 520, "mismatches": 0, "seconds": 9.021072499919683, "dataset": "MNIST-10k", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A3", "args": ["MNIST-10k", "KEYED-RANDOM+DI", 2], "rows": 180, "mismatches": 0, "seconds": 6.439243899891153}
+{"kind": "A3", "args": ["MNIST-10k", "PUBLIC", 2], "rows": 176, "mismatches": 0, "seconds": 5.118281700182706}
+{"kind": "A4", "args": ["MNIST-10k", "KEYED-RANDOM+DI"], "rows": 20, "mismatches": 0, "seconds": 7.85042030015029}
+{"kind": "A4", "args": ["MNIST-10k", "PUBLIC"], "rows": 20, "mismatches": 0, "seconds": 5.386908099986613}
+{"kind": "A4", "args": ["MNIST-10k", "RANDOM+DI"], "rows": 20, "mismatches": 0, "seconds": 7.120042299851775}
+{"kind": "A3", "args": ["MNIST-10k", "RESERVOIR+SELF", 2], "rows": 208, "mismatches": 0, "seconds": 33.536681399913505}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 0, "TARGET"], "rows": 850, "mismatches": 0, "seconds": 11.162238999968395, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 0, "CLUSTER"], "rows": 850, "mismatches": 0, "seconds": 8.992048299871385, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 0, "BOUNDARY"], "rows": 850, "mismatches": 0, "seconds": 6.754773200023919, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 0, "SPARE"], "rows": 850, "mismatches": 0, "seconds": 5.575568899977952, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "SPARE", "skipped": false}
+{"kind": "A4", "args": ["MNIST-10k", "RESERVOIR+SELF"], "rows": 20, "mismatches": 0, "seconds": 58.740579300094396}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 0, "TARGET"], "rows": 960, "mismatches": 0, "seconds": 37.831260999897495, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 0, "CLUSTER"], "rows": 960, "mismatches": 0, "seconds": 43.164015100104734, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A3", "args": ["Reuters", "KEYED-RANDOM+DI", 0], "rows": 340, "mismatches": 0, "seconds": 9.912158499937505}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 0, "SPARE"], "rows": 960, "mismatches": 0, "seconds": 23.29445599997416, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 0, "BOUNDARY"], "rows": 960, "mismatches": 0, "seconds": 42.97935110004619, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A3", "args": ["Reuters", "PUBLIC", 0], "rows": 336, "mismatches": 0, "seconds": 8.522726299939677}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 1, "TARGET"], "rows": 850, "mismatches": 0, "seconds": 11.328476600116119, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 1, "CLUSTER"], "rows": 850, "mismatches": 0, "seconds": 9.234709300100803, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 1, "BOUNDARY"], "rows": 850, "mismatches": 0, "seconds": 6.939498199848458, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 1, "SPARE"], "rows": 850, "mismatches": 0, "seconds": 5.77144440007396, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 1, "TARGET"], "rows": 960, "mismatches": 0, "seconds": 41.307664199965075, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 1, "CLUSTER"], "rows": 960, "mismatches": 0, "seconds": 43.07852350012399, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A3", "args": ["Reuters", "RESERVOIR+SELF", 0], "rows": 384, "mismatches": 0, "seconds": 82.75432460010052}
+{"kind": "A3", "args": ["Reuters", "KEYED-RANDOM+DI", 1], "rows": 340, "mismatches": 0, "seconds": 11.723911199951544}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 1, "SPARE"], "rows": 960, "mismatches": 0, "seconds": 23.748166699893773, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "SPARE", "skipped": false}
+{"kind": "A3", "args": ["Reuters", "PUBLIC", 1], "rows": 336, "mismatches": 0, "seconds": 8.201765999896452}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 1, "BOUNDARY"], "rows": 960, "mismatches": 0, "seconds": 41.74669079994783, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 2, "TARGET"], "rows": 850, "mismatches": 0, "seconds": 11.69954439997673, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 2, "CLUSTER"], "rows": 850, "mismatches": 0, "seconds": 8.006871599936858, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 2, "BOUNDARY"], "rows": 850, "mismatches": 0, "seconds": 7.366436599986628, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "KEYED-RANDOM+DI", 2, "SPARE"], "rows": 850, "mismatches": 0, "seconds": 5.750702699879184, "dataset": "Reuters", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "SPARE", "skipped": false}
+{"kind": "A3", "args": ["Reuters", "RESERVOIR+SELF", 1], "rows": 384, "mismatches": 0, "seconds": 70.32981269992888}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 2, "TARGET"], "rows": 960, "mismatches": 0, "seconds": 44.24356140010059, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 2, "CLUSTER"], "rows": 960, "mismatches": 0, "seconds": 43.50227630021982, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A3", "args": ["Reuters", "KEYED-RANDOM+DI", 2], "rows": 340, "mismatches": 0, "seconds": 9.850586600136012}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 2, "SPARE"], "rows": 960, "mismatches": 0, "seconds": 23.966664100065827, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "SPARE", "skipped": false}
+{"kind": "A3", "args": ["Reuters", "PUBLIC", 2], "rows": 336, "mismatches": 0, "seconds": 7.7966411001980305}
+{"kind": "A4", "args": ["Reuters", "KEYED-RANDOM+DI"], "rows": 20, "mismatches": 0, "seconds": 5.97589539992623}
+{"kind": "A2", "args": ["Reuters", "RESERVOIR+SELF", 2, "BOUNDARY"], "rows": 960, "mismatches": 0, "seconds": 43.212926199892536, "dataset": "Reuters", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A4", "args": ["Reuters", "PUBLIC"], "rows": 20, "mismatches": 0, "seconds": 5.246054300107062}
+{"kind": "A3", "args": ["Reuters", "RESERVOIR+SELF", 2], "rows": 384, "mismatches": 0, "seconds": 40.38112289994024}
+{"kind": "A4", "args": ["Reuters", "RANDOM+DI"], "rows": 20, "mismatches": 0, "seconds": 5.586004699813202}
+{"kind": "A4", "args": ["Handwritten", "RESERVOIR+SELF"], "rows": 20, "mismatches": 0, "seconds": 956.3633999999147}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 0, "TARGET"], "rows": 850, "mismatches": 0, "seconds": 62.87481609988026, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 0, "CLUSTER"], "rows": 850, "mismatches": 0, "seconds": 63.28068340010941, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 0, "BOUNDARY"], "rows": 850, "mismatches": 0, "seconds": 56.48602470010519, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A4", "args": ["Reuters", "RESERVOIR+SELF"], "rows": 20, "mismatches": 0, "seconds": 118.65074609988369}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 0, "SPARE"], "rows": 850, "mismatches": 0, "seconds": 47.457310900092125, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 0, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 0, "SPARE"], "rows": 1060, "mismatches": 0, "seconds": 88.14758669980802, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 0, "TARGET"], "rows": 1060, "mismatches": 0, "seconds": 156.36340880021453, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 0, "CLUSTER"], "rows": 1060, "mismatches": 0, "seconds": 155.1777613000013, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 0, "BOUNDARY"], "rows": 1060, "mismatches": 0, "seconds": 157.9959062000271, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 0, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A3", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 0], "rows": 340, "mismatches": 0, "seconds": 102.74844800005667}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 1, "TARGET"], "rows": 850, "mismatches": 0, "seconds": 67.31376289995387, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "TARGET", "skipped": false}
+{"kind": "A3", "args": ["NUS-WIDE-OBJ", "PUBLIC", 0], "rows": 336, "mismatches": 0, "seconds": 103.58163550007157}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 1, "CLUSTER"], "rows": 850, "mismatches": 0, "seconds": 66.10378989996389, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 1, "BOUNDARY"], "rows": 850, "mismatches": 0, "seconds": 58.46914089983329, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 1, "SPARE"], "rows": 850, "mismatches": 0, "seconds": 48.97585209994577, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 1, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 1, "TARGET"], "rows": 1060, "mismatches": 0, "seconds": 158.10448469989933, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 1, "CLUSTER"], "rows": 1060, "mismatches": 0, "seconds": 157.23618360003456, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 1, "BOUNDARY"], "rows": 1060, "mismatches": 0, "seconds": 156.4533689999953, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 1, "SPARE"], "rows": 1060, "mismatches": 0, "seconds": 89.82455249992199, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 1, "strategy": "SPARE", "skipped": false}
+{"kind": "A3", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 1], "rows": 340, "mismatches": 0, "seconds": 104.02327880007215}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 2, "TARGET"], "rows": 850, "mismatches": 0, "seconds": 66.8426945998799, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "TARGET", "skipped": false}
+{"kind": "A3", "args": ["NUS-WIDE-OBJ", "PUBLIC", 1], "rows": 336, "mismatches": 0, "seconds": 102.87442549993284}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 2, "BOUNDARY"], "rows": 850, "mismatches": 0, "seconds": 59.72269369987771, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 2, "CLUSTER"], "rows": 850, "mismatches": 0, "seconds": 65.24136350001208, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 2, "SPARE"], "rows": 850, "mismatches": 0, "seconds": 49.91620650002733, "dataset": "NUS-WIDE-OBJ", "method": "KEYED-RANDOM+DI", "seed": 2, "strategy": "SPARE", "skipped": false}
+{"kind": "A3", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 0], "rows": 424, "mismatches": 0, "seconds": 687.6636415999383}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 2, "TARGET"], "rows": 1060, "mismatches": 0, "seconds": 165.32549930014648, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "TARGET", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 2, "CLUSTER"], "rows": 1060, "mismatches": 0, "seconds": 159.6885273999069, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "CLUSTER", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 2, "SPARE"], "rows": 1060, "mismatches": 0, "seconds": 88.36248250002973, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "SPARE", "skipped": false}
+{"kind": "A2", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 2, "BOUNDARY"], "rows": 1060, "mismatches": 0, "seconds": 160.28346400009468, "dataset": "NUS-WIDE-OBJ", "method": "RESERVOIR+SELF", "seed": 2, "strategy": "BOUNDARY", "skipped": false}
+{"kind": "A3", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI", 2], "rows": 340, "mismatches": 0, "seconds": 102.23248429992236}
+{"kind": "A3", "args": ["NUS-WIDE-OBJ", "PUBLIC", 2], "rows": 336, "mismatches": 0, "seconds": 109.91707279998809}
+{"kind": "A3", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 1], "rows": 424, "mismatches": 0, "seconds": 629.9522647000849}
+{"kind": "A4", "args": ["NUS-WIDE-OBJ", "KEYED-RANDOM+DI"], "rows": 20, "mismatches": 0, "seconds": 146.25364400004037}
+{"kind": "A4", "args": ["NUS-WIDE-OBJ", "PUBLIC"], "rows": 20, "mismatches": 0, "seconds": 124.85629189992324}
+{"kind": "A4", "args": ["NUS-WIDE-OBJ", "RANDOM+DI"], "rows": 20, "mismatches": 0, "seconds": 123.45413710013963}
+{"kind": "A3", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF", 2], "rows": 424, "mismatches": 0, "seconds": 603.4888873000164}
+{"kind": "A4", "args": ["NUS-WIDE-OBJ", "RESERVOIR+SELF"], "rows": 20, "mismatches": 0, "seconds": 1044.9314882999752}
+{"kind": "A1", "args": ["YouTubeFace", "KEYED-RANDOM+DI", 0], "rows": 340, "mismatches": 0, "seconds": 82.48590480000712}
+{"kind": "A1", "args": ["YouTubeFace", "RESERVOIR+DI", 0], "rows": 340, "mismatches": 0, "seconds": 91.71546390000731}
+{"kind": "A1", "args": ["YouTubeFace", "RESERVOIR+SELF", 0], "rows": 424, "mismatches": 0, "seconds": 110.2204734000843}
+{"kind": "A1", "args": ["YouTubeFace", "KEYED-RANDOM+DI", 1], "rows": 340, "mismatches": 0, "seconds": 64.02813329990022}
+{"kind": "A1", "args": ["YouTubeFace", "RESERVOIR+DI", 1], "rows": 340, "mismatches": 0, "seconds": 90.57911429996602}
+{"kind": "A1", "args": ["YouTubeFace", "RESERVOIR+SELF", 1], "rows": 424, "mismatches": 0, "seconds": 108.6598626000341}

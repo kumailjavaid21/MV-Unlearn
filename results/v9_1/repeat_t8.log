@@ -1,0 +1,20 @@
+synthetic spectral m=200 8 free 1
+synthetic spectral m=200 8 pinned 1
+synthetic spectral m=620 8 free 3
+synthetic spectral m=620 8 pinned 1
+synthetic spectral m=1000 8 free 8
+synthetic spectral m=1000 8 pinned 1
+synthetic reservoir 1000 rows 8 free 9
+synthetic reservoir 1000 rows 8 pinned 1
+synthetic reservoir 3100 rows 8 free 12
+synthetic reservoir 3100 rows 8 pinned 1
+spectral MNIST-10k m=200 8 free 1
+spectral MNIST-10k m=200 8 pinned 1
+spectral NUS-WIDE-OBJ m=620 8 free 3
+spectral NUS-WIDE-OBJ m=620 8 pinned 1
+spectral ALOI m=1000 8 free 8
+spectral ALOI m=1000 8 pinned 1
+reservoir MNIST-10k 1000 rows m=200 8 free 8
+reservoir MNIST-10k 1000 rows m=200 8 pinned 1
+reservoir NUS-WIDE-OBJ 3100 rows m=620 8 free 12
+reservoir NUS-WIDE-OBJ 3100 rows m=620 8 pinned 1

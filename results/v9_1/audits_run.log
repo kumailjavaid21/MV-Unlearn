@@ -1,0 +1,7 @@
+EXIT t=1 free 0
+EXIT t=1 pinned 0
+EXIT t=4 free 0
+EXIT t=4 pinned 0
+EXIT t=8 free 0
+EXIT t=8 pinned 0
+AUDITS_DONE

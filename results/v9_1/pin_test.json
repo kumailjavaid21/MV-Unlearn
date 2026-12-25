@@ -1,0 +1,8 @@
+{
+  "test": "every inner sklearn k-means solve (_kmeans_single_lloyd/_elkan) observed with its active OpenMP thread count across all 144 audit runs",
+  "pinned_solves": 1566,
+  "pinned_solves_not_on_one_thread": 0,
+  "free_solves": 1566,
+  "free_solves_not_on_one_thread": 1044,
+  "missed": 0
+}

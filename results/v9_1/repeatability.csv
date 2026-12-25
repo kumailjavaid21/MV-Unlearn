@@ -1,0 +1,61 @@
+input,source,n_rows,k,threads,mode,repeats,distinct
+synthetic spectral m=200,synthetic (prompt script),200,10,1,free,12,1
+synthetic spectral m=200,synthetic (prompt script),200,10,1,pinned,12,1
+synthetic spectral m=620,synthetic (prompt script),620,31,1,free,12,1
+synthetic spectral m=620,synthetic (prompt script),620,31,1,pinned,12,1
+synthetic spectral m=1000,synthetic (prompt script),1000,100,1,free,12,1
+synthetic spectral m=1000,synthetic (prompt script),1000,100,1,pinned,12,1
+synthetic reservoir 1000 rows,synthetic (prompt script),1000,200,1,free,12,1
+synthetic reservoir 1000 rows,synthetic (prompt script),1000,200,1,pinned,12,1
+synthetic reservoir 3100 rows,synthetic (prompt script),3100,620,1,free,12,1
+synthetic reservoir 3100 rows,synthetic (prompt script),3100,620,1,pinned,12,1
+spectral MNIST-10k m=200,"real, seed 0",200,10,1,free,12,1
+spectral MNIST-10k m=200,"real, seed 0",200,10,1,pinned,12,1
+spectral NUS-WIDE-OBJ m=620,"real, seed 0",620,31,1,free,12,1
+spectral NUS-WIDE-OBJ m=620,"real, seed 0",620,31,1,pinned,12,1
+spectral ALOI m=1000,"real, seed 0",1000,100,1,free,12,1
+spectral ALOI m=1000,"real, seed 0",1000,100,1,pinned,12,1
+reservoir MNIST-10k 1000 rows m=200,"real, seed 0",1000,200,1,free,12,1
+reservoir MNIST-10k 1000 rows m=200,"real, seed 0",1000,200,1,pinned,12,1
+reservoir NUS-WIDE-OBJ 3100 rows m=620,"real, seed 0",3100,620,1,free,12,1
+reservoir NUS-WIDE-OBJ 3100 rows m=620,"real, seed 0",3100,620,1,pinned,12,1
+synthetic spectral m=200,synthetic (prompt script),200,10,4,free,12,1
+synthetic spectral m=200,synthetic (prompt script),200,10,4,pinned,12,1
+synthetic spectral m=620,synthetic (prompt script),620,31,4,free,12,3
+synthetic spectral m=620,synthetic (prompt script),620,31,4,pinned,12,1
+synthetic spectral m=1000,synthetic (prompt script),1000,100,4,free,12,8
+synthetic spectral m=1000,synthetic (prompt script),1000,100,4,pinned,12,1
+synthetic reservoir 1000 rows,synthetic (prompt script),1000,200,4,free,12,8
+synthetic reservoir 1000 rows,synthetic (prompt script),1000,200,4,pinned,12,1
+synthetic reservoir 3100 rows,synthetic (prompt script),3100,620,4,free,12,7
+synthetic reservoir 3100 rows,synthetic (prompt script),3100,620,4,pinned,12,1
+spectral MNIST-10k m=200,"real, seed 0",200,10,4,free,12,1
+spectral MNIST-10k m=200,"real, seed 0",200,10,4,pinned,12,1
+spectral NUS-WIDE-OBJ m=620,"real, seed 0",620,31,4,free,12,3
+spectral NUS-WIDE-OBJ m=620,"real, seed 0",620,31,4,pinned,12,1
+spectral ALOI m=1000,"real, seed 0",1000,100,4,free,12,9
+spectral ALOI m=1000,"real, seed 0",1000,100,4,pinned,12,1
+reservoir MNIST-10k 1000 rows m=200,"real, seed 0",1000,200,4,free,12,7
+reservoir MNIST-10k 1000 rows m=200,"real, seed 0",1000,200,4,pinned,12,1
+reservoir NUS-WIDE-OBJ 3100 rows m=620,"real, seed 0",3100,620,4,free,12,9
+reservoir NUS-WIDE-OBJ 3100 rows m=620,"real, seed 0",3100,620,4,pinned,12,1
+synthetic spectral m=200,synthetic (prompt script),200,10,8,free,12,1
+synthetic spectral m=200,synthetic (prompt script),200,10,8,pinned,12,1
+synthetic spectral m=620,synthetic (prompt script),620,31,8,free,12,3
+synthetic spectral m=620,synthetic (prompt script),620,31,8,pinned,12,1
+synthetic spectral m=1000,synthetic (prompt script),1000,100,8,free,12,8
+synthetic spectral m=1000,synthetic (prompt script),1000,100,8,pinned,12,1
+synthetic reservoir 1000 rows,synthetic (prompt script),1000,200,8,free,12,9
+synthetic reservoir 1000 rows,synthetic (prompt script),1000,200,8,pinned,12,1
+synthetic reservoir 3100 rows,synthetic (prompt script),3100,620,8,free,12,12
+synthetic reservoir 3100 rows,synthetic (prompt script),3100,620,8,pinned,12,1
+spectral MNIST-10k m=200,"real, seed 0",200,10,8,free,12,1
+spectral MNIST-10k m=200,"real, seed 0",200,10,8,pinned,12,1
+spectral NUS-WIDE-OBJ m=620,"real, seed 0",620,31,8,free,12,3
+spectral NUS-WIDE-OBJ m=620,"real, seed 0",620,31,8,pinned,12,1
+spectral ALOI m=1000,"real, seed 0",1000,100,8,free,12,8
+spectral ALOI m=1000,"real, seed 0",1000,100,8,pinned,12,1
+reservoir MNIST-10k 1000 rows m=200,"real, seed 0",1000,200,8,free,12,8
+reservoir MNIST-10k 1000 rows m=200,"real, seed 0",1000,200,8,pinned,12,1
+reservoir NUS-WIDE-OBJ 3100 rows m=620,"real, seed 0",3100,620,8,free,12,12
+reservoir NUS-WIDE-OBJ 3100 rows m=620,"real, seed 0",3100,620,8,pinned,12,1

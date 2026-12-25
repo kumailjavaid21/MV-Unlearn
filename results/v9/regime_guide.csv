@@ -1,0 +1,109 @@
+dataset,regime,acc_mean,n_seeds,gap_to_nonprivate_public_prep,r_over_n_train,public_data_needed,guarantee,hit_fraction,mean_single_ms,speedup_vs_own_refit,speedup_vs_matched_retrain,mean_single_ms_without_relabel
+Caltech101-7,NONPRIVATE+PUBLIC-PREP,0.5703619909502262,10,0.0,,yes (PUBLIC split for preprocessing),retraining reference,,,,,
+Caltech101-7,PUBLIC,0.5898190045248868,10,0.019457013574660564,,yes,"bitwise, any request sequence",,,,,
+Caltech101-7,RANDOM+DI,0.5834841628959275,10,0.01312217194570131,,no,"in distribution, oblivious requests only",,,,,
+Caltech101-7,KEYED-RANDOM+DI,0.5858597285067872,10,0.015497737556561031,,no,"bitwise equal to retraining with the same key, any request sequence",,,,,
+Caltech101-7,RESERVOIR+DI r=5m,0.6399321266968326,10,0.06957013574660642,0.7918552036199095,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+Caltech101-7,RESERVOIR+DI r=10m,0.60079185520362,10,0.03042986425339378,1.0,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+Caltech101-7,RESERVOIR+SELF r=5m,0.5886877828054298,10,0.018325791855203555,0.7918552036199095,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+Caltech101-7,RESERVOIR+SELF r=10m,0.5618778280542986,10,-0.008484162895927572,1.0,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+Caltech101-7,SISA s=5 PUBLIC-PREP,0.6099547511312217,10,0.039592760180995445,,yes,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+Caltech101-7,SISA s=10 PUBLIC-PREP,0.6080316742081447,10,0.03766968325791853,,yes,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+Caltech101-7,SISA s=5 DI-PREP,0.6273755656108597,10,0.057013574660633504,,no,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+Caltech101-7,SISA s=10 DI-PREP,0.6433257918552037,10,0.07296380090497745,,no,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+Handwritten,NONPRIVATE+PUBLIC-PREP,0.8461666666666666,10,0.0,,yes (PUBLIC split for preprocessing),retraining reference,,,,,
+Handwritten,PUBLIC,0.8414999999999999,10,-0.004666666666666708,,yes,"bitwise, any request sequence",0.0,9.528226383961737,5.270496308189506,12.587406843028173,
+Handwritten,RANDOM+DI,0.83625,10,-0.009916666666666574,,no,"in distribution, oblivious requests only",0.188,11.778672391548753,4.267678250000476,10.182443148130675,
+Handwritten,KEYED-RANDOM+DI,0.8479166666666667,10,0.0017500000000000293,,no,"bitwise equal to retraining with the same key, any request sequence",0.16,11.218401994556189,4.669428144065429,10.690975599341261,
+Handwritten,RESERVOIR+DI r=5m,0.8363333333333334,10,-0.00983333333333325,,no,"bitwise equal to retraining with the same key bank, any request sequence",0.788,1392.030993594788,1.2713187164280104,0.08615875834609046,
+Handwritten,RESERVOIR+DI r=10m,0.82775,10,-0.018416666666666637,,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+Handwritten,RESERVOIR+SELF r=5m,0.8381666666666666,10,-0.008000000000000007,0.8333333333333334,no,"bitwise equal to retraining with the same key bank, any request sequence",0.788,1466.8487524027005,1.2838883156243333,0.08176416402232796,
+Handwritten,RESERVOIR+SELF r=10m,0.8386666666666664,10,-0.007500000000000173,1.0,no,"bitwise equal to retraining with the same key bank, any request sequence",1.0,1948.8748367996886,1.0018060201433996,0.061540977246312974,
+Handwritten,SISA s=5 PUBLIC-PREP,0.8411666666666665,10,-0.0050000000000001155,,yes,bitwise equal to retraining with the same shard key (shard retraining),,179.62306601274759,,0.6677074645796875,171.34123360551894
+Handwritten,SISA s=10 PUBLIC-PREP,0.7479166666666666,10,-0.09825000000000006,,yes,bitwise equal to retraining with the same shard key (shard retraining),,89.72116720117629,,1.3367599389169464,84.68312399834394
+Handwritten,SISA s=5 DI-PREP,0.8640833333333333,10,0.017916666666666692,,no,bitwise equal to retraining with the same shard key (shard retraining),,179.7605183981359,,0.6671969076199842,171.50978240277618
+Handwritten,SISA s=10 DI-PREP,0.7853333333333332,10,-0.060833333333333406,,no,bitwise equal to retraining with the same shard key (shard retraining),,90.39284239336848,,1.3268269789046971,85.31898920144886
+OutdoorScene,NONPRIVATE+PUBLIC-PREP,0.6421215880893301,10,1.1102230246251565e-16,,yes (PUBLIC split for preprocessing),retraining reference,,,,,
+OutdoorScene,PUBLIC,0.6363523573200992,10,-0.005769230769230749,,yes,"bitwise, any request sequence",,,,,
+OutdoorScene,RANDOM+DI,0.5893300248138958,10,-0.052791563275434106,,no,"in distribution, oblivious requests only",,,,,
+OutdoorScene,KEYED-RANDOM+DI,0.5946650124069479,10,-0.04745657568238204,,no,"bitwise equal to retraining with the same key, any request sequence",,,,,
+OutdoorScene,RESERVOIR+DI r=5m,0.5981389578163772,10,-0.043982630272952794,,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+OutdoorScene,RESERVOIR+DI r=10m,0.613833746898263,10,-0.028287841191066976,,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+OutdoorScene,RESERVOIR+SELF r=5m,0.585483870967742,10,-0.05663771712158794,0.4962779156327544,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+OutdoorScene,RESERVOIR+SELF r=10m,0.6289081885856079,10,-0.013213399503722023,0.9925558312655088,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+OutdoorScene,SISA s=5 PUBLIC-PREP,0.584863523573201,10,-0.057258064516128915,,yes,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+OutdoorScene,SISA s=10 PUBLIC-PREP,0.5426178660049629,10,-0.09950372208436709,,yes,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+OutdoorScene,SISA s=5 DI-PREP,0.5480148883374689,10,-0.09410669975186103,,no,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+OutdoorScene,SISA s=10 DI-PREP,0.5128411910669975,10,-0.1292803970223324,,no,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+NUS-WIDE,NONPRIVATE+PUBLIC-PREP,0.21284722222222213,10,-5.551115123125783e-17,,yes (PUBLIC split for preprocessing),retraining reference,,,,,
+NUS-WIDE,PUBLIC,0.2330555555555555,10,0.0202083333333333,,yes,"bitwise, any request sequence",,,,,
+NUS-WIDE,RANDOM+DI,0.24013888888888885,10,0.02729166666666666,,no,"in distribution, oblivious requests only",,,,,
+NUS-WIDE,KEYED-RANDOM+DI,0.24138888888888888,10,0.028541666666666687,,no,"bitwise equal to retraining with the same key, any request sequence",,,,,
+NUS-WIDE,RESERVOIR+DI r=5m,0.22381944444444443,10,0.010972222222222244,0.8333333333333334,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+NUS-WIDE,RESERVOIR+DI r=10m,0.22694444444444445,10,0.014097222222222261,1.0,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+NUS-WIDE,RESERVOIR+SELF r=5m,0.21409722222222222,10,0.0012500000000000289,0.8333333333333334,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+NUS-WIDE,RESERVOIR+SELF r=10m,0.21875,10,0.005902777777777812,1.0,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+NUS-WIDE,SISA s=5 PUBLIC-PREP,0.1890972222222222,10,-0.023749999999999993,,yes,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+NUS-WIDE,SISA s=10 PUBLIC-PREP,0.1651388888888889,10,-0.0477083333333333,,yes,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+NUS-WIDE,SISA s=5 DI-PREP,0.21409722222222222,10,0.0012500000000000289,,no,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+NUS-WIDE,SISA s=10 DI-PREP,0.2120138888888889,10,-0.0008333333333332971,,no,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+MNIST-10k,NONPRIVATE+PUBLIC-PREP,0.8676999999999999,10,0.0,,yes (PUBLIC split for preprocessing),retraining reference,,,,,
+MNIST-10k,PUBLIC,0.8556166666666666,10,-0.012083333333333335,,yes,"bitwise, any request sequence",0.0,5.461312400177121,18.93548004928203,56.33730895386743,
+MNIST-10k,RANDOM+DI,0.7334666666666666,10,-0.13423333333333332,,no,"in distribution, oblivious requests only",0.024,6.167821204289794,17.009878290987245,49.88400827319275,
+MNIST-10k,KEYED-RANDOM+DI,0.7564666666666666,10,-0.1112333333333333,,no,"bitwise equal to retraining with the same key, any request sequence",0.044,6.794484401121736,17.361657342029446,45.2831481858388,
+MNIST-10k,RESERVOIR+DI r=5m,0.8352,10,-0.03249999999999986,,no,"bitwise equal to retraining with the same key bank, any request sequence",0.18,52.71066839899868,5.244336267988063,5.837065879214132,
+MNIST-10k,RESERVOIR+DI r=10m,0.8498666666666667,10,-0.017833333333333257,,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+MNIST-10k,RESERVOIR+SELF r=5m,0.85335,10,-0.014349999999999863,0.16666666666666669,no,"bitwise equal to retraining with the same key bank, any request sequence",0.18,57.943489604629576,5.057606643634874,5.309926034516621,
+MNIST-10k,RESERVOIR+SELF r=10m,0.8602333333333334,10,-0.0074666666666665105,0.33333333333333337,no,"bitwise equal to retraining with the same key bank, any request sequence",0.356,180.28482479508966,2.706102216631752,1.7066086639963596,
+MNIST-10k,SISA s=5 PUBLIC-PREP,0.8677833333333334,10,8.333333333343518e-05,,yes,bitwise equal to retraining with the same shard key (shard retraining),,291.98489318508655,,1.0537382281189902,198.9188135927543
+MNIST-10k,SISA s=10 PUBLIC-PREP,0.8558666666666668,10,-0.01183333333333314,,yes,bitwise equal to retraining with the same shard key (shard retraining),,132.92476040124893,,2.3146601359566934,80.9515051972121
+MNIST-10k,SISA s=5 DI-PREP,0.8655000000000002,10,-0.0021999999999997577,,no,bitwise equal to retraining with the same shard key (shard retraining),,299.14517120085657,,1.0285161640659795,203.97512479871511
+MNIST-10k,SISA s=10 DI-PREP,0.8200333333333333,10,-0.047666666666666635,,no,bitwise equal to retraining with the same shard key (shard retraining),,133.7585711972788,,2.3002312392271214,81.53980079479516
+ALOI,NONPRIVATE+PUBLIC-PREP,0.7022993827160494,10,1.1102230246251565e-16,,yes (PUBLIC split for preprocessing),retraining reference,,,,,
+ALOI,PUBLIC,0.7587808641975309,10,0.05648148148148158,,yes,"bitwise, any request sequence",,,,,
+ALOI,RANDOM+DI,0.7925771604938273,10,0.09027777777777801,,no,"in distribution, oblivious requests only",,,,,
+ALOI,KEYED-RANDOM+DI,0.7918672839506172,10,0.08956790123456793,,no,"bitwise equal to retraining with the same key, any request sequence",,,,,
+ALOI,RESERVOIR+DI r=5m,0.6766666666666666,10,-0.025632716049382664,0.771604938271605,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+ALOI,RESERVOIR+DI r=10m,0.6788888888888888,10,-0.02341049382716054,1.0,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+ALOI,RESERVOIR+SELF r=5m,0.7116666666666667,10,0.009367283950617367,0.771604938271605,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+ALOI,RESERVOIR+SELF r=10m,0.7059104938271605,10,0.0036111111111112315,1.0,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+ALOI,SISA s=5 PUBLIC-PREP,0.6416203703703702,10,-0.06067901234567907,,yes,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+ALOI,SISA s=10 PUBLIC-PREP,0.5570833333333334,10,-0.14521604938271593,,yes,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+ALOI,SISA s=5 DI-PREP,0.5896296296296296,10,-0.11266975308641969,,no,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+ALOI,SISA s=10 DI-PREP,0.5203240740740742,10,-0.1819753086419751,,no,bitwise equal to retraining with the same shard key (shard retraining),,,,,
+Reuters,NONPRIVATE+PUBLIC-PREP,0.38857295183934604,10,0.0,,yes (PUBLIC split for preprocessing),retraining reference,,,,,
+Reuters,PUBLIC,0.34187844322018834,10,-0.04669450861915769,,yes,"bitwise, any request sequence",0.0,3.8072240008041263,46.91495219728245,264.0655731813028,
+Reuters,RANDOM+DI,0.31544339790296777,10,-0.07312955393637827,,no,"in distribution, oblivious requests only",0.016,4.822968404740095,39.323774508584165,208.45187105390795,
+Reuters,KEYED-RANDOM+DI,0.31978851963746224,10,-0.0687844322018838,,no,"bitwise equal to retraining with the same key, any request sequence",0.016,5.342847203835845,40.21821732990454,188.16873282098885,
+Reuters,RESERVOIR+DI r=5m,0.326017416029856,10,-0.06255553580949003,,no,"bitwise equal to retraining with the same key bank, any request sequence",0.06,23.251661194488406,14.34368164973968,43.23806284603291,
+Reuters,RESERVOIR+DI r=10m,0.3242580415852142,10,-0.06431491025413183,,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+Reuters,RESERVOIR+SELF r=5m,0.33849298027368047,10,-0.05007997156566557,0.05331437711036076,no,"bitwise equal to retraining with the same key bank, any request sequence",0.06,62.551457605324686,15.905420562362618,16.072475790178448,
+Reuters,RESERVOIR+SELF r=10m,0.3434067886973521,10,-0.045166163141993954,0.10662875422072152,no,"bitwise equal to retraining with the same key bank, any request sequence",0.108,139.86258640699089,9.19536141209011,7.188175292829439,
+Reuters,SISA s=5 PUBLIC-PREP,0.36401279545050647,10,-0.02456015638883957,,yes,bitwise equal to retraining with the same shard key (shard retraining),,825.4125504074618,,1.2180052114614248,634.8569415984675
+Reuters,SISA s=10 PUBLIC-PREP,0.36093833303714234,10,-0.027634618802203692,,yes,bitwise equal to retraining with the same shard key (shard retraining),,583.449871994555,,1.7231245326442317,396.2512107966468
+Reuters,SISA s=5 DI-PREP,0.3216012084592145,10,-0.06697174338013151,,no,bitwise equal to retraining with the same shard key (shard retraining),,778.2500503929332,,1.29181718330035,577.0931463940069
+Reuters,SISA s=10 DI-PREP,0.3217167229429536,10,-0.06685622889639242,,no,bitwise equal to retraining with the same shard key (shard retraining),,609.6810991857201,,1.6489879534476175,397.7419315893203
+NUS-WIDE-OBJ,NONPRIVATE+PUBLIC-PREP,0.12955,10,2.7755575615628914e-17,,yes (PUBLIC split for preprocessing),retraining reference,,,,,
+NUS-WIDE-OBJ,PUBLIC,0.13434444444444443,10,0.004794444444444462,,yes,"bitwise, any request sequence",0.0,116.941691191867,18.27595975591196,58.56075777784288,
+NUS-WIDE-OBJ,RANDOM+DI,0.13434444444444443,10,0.004794444444444462,,no,"in distribution, oblivious requests only",0.032,120.03830439131707,18.158659863155368,57.05007319741503,
+NUS-WIDE-OBJ,KEYED-RANDOM+DI,0.13575555555555555,10,0.006205555555555575,,no,"bitwise equal to retraining with the same key, any request sequence",0.028,111.92682719882578,18.925036160107183,61.18456337418693,
+NUS-WIDE-OBJ,RESERVOIR+DI r=5m,0.13387777777777782,10,0.004327777777777847,0.17222222222222222,no,"bitwise equal to retraining with the same key bank, any request sequence",0.212,1158.7882303949445,4.305632012059439,5.909789098983329,
+NUS-WIDE-OBJ,RESERVOIR+DI r=10m,0.12461666666666668,10,-0.00493333333333329,0.34444444444444444,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+NUS-WIDE-OBJ,RESERVOIR+SELF r=5m,0.13687222222222223,10,0.007322222222222258,0.17222222222222222,no,"bitwise equal to retraining with the same key bank, any request sequence",0.212,1185.2460963968188,4.460537695981237,5.777866784659259,
+NUS-WIDE-OBJ,RESERVOIR+SELF r=10m,0.13434444444444443,10,0.004794444444444462,0.34444444444444444,no,"bitwise equal to retraining with the same key bank, any request sequence",0.396,3041.9828224033117,2.4422351221935554,2.2512270620278603,
+NUS-WIDE-OBJ,SISA s=5 PUBLIC-PREP,0.1430722222222222,10,0.013522222222222241,,yes,bitwise equal to retraining with the same shard key (shard retraining),,6084.996247193776,,1.125422888333976,4002.604186409153
+NUS-WIDE-OBJ,SISA s=10 PUBLIC-PREP,0.14383333333333334,10,0.01428333333333337,,yes,bitwise equal to retraining with the same shard key (shard retraining),,2684.5319580007344,,2.550982502409216,1559.459336801432
+NUS-WIDE-OBJ,SISA s=5 DI-PREP,0.13335,10,0.0038000000000000256,,no,bitwise equal to retraining with the same shard key (shard retraining),,6296.922792005353,,1.0875461361401435,4102.512353203259
+NUS-WIDE-OBJ,SISA s=10 DI-PREP,0.1372722222222222,10,0.007722222222222241,,no,bitwise equal to retraining with the same shard key (shard retraining),,2771.9677724111825,,2.4705171972693454,1602.5104624032974
+YouTubeFace,NONPRIVATE+PUBLIC-PREP,0.2511765382025978,5,0.0,,yes (PUBLIC split for preprocessing),retraining reference,,,,,
+YouTubeFace,PUBLIC,0.23955729979145798,5,-0.011619238411139793,,yes,"bitwise, any request sequence",0.0,118.24103519693017,54.87990408073057,304.48550481687147,
+YouTubeFace,RANDOM+DI,0.1980393766728518,5,-0.053137161529745985,,no,"in distribution, oblivious requests only",0.0,118.81502600293607,57.27480476957392,303.0145470920242,
+YouTubeFace,KEYED-RANDOM+DI,0.20221678516888617,5,-0.04895975303371161,,no,"bitwise equal to retraining with the same key, any request sequence",0.008,116.17133520450443,58.54648456974327,309.91019625132776,
+YouTubeFace,RESERVOIR+DI r=5m,0.15977273846861198,5,-0.0914037997339858,,no,"bitwise equal to retraining with the same key bank, any request sequence",0.048,587.4730747938156,16.585672041948833,61.283968298704664,
+YouTubeFace,RESERVOIR+DI r=10m,0.1641997405540321,5,-0.08697679764856567,0.1018079114599583,no,"bitwise equal to retraining with the same key bank, any request sequence",,,,,
+YouTubeFace,RESERVOIR+SELF r=5m,0.224151463899243,5,-0.027025074303354768,0.05090395572997915,no,"bitwise equal to retraining with the same key bank, any request sequence",0.048,642.1380339963362,18.525963033148688,56.066888092494096,
+YouTubeFace,RESERVOIR+SELF r=10m,0.23211546987635265,5,-0.01906106832624513,0.1018079114599583,no,"bitwise equal to retraining with the same key bank, any request sequence",0.104,1510.7753540035337,9.447858824376194,23.830598769433287,
+YouTubeFace,SISA s=5 PUBLIC-PREP,,0,,,yes,bitwise equal to retraining with the same shard key (shard retraining),,18356.77135840524,,1.9612752476497866,11469.150786000304
+YouTubeFace,SISA s=10 PUBLIC-PREP,,0,,,yes,bitwise equal to retraining with the same shard key (shard retraining),,13551.09694239404,,2.6568093671718827,6303.951796796173
+YouTubeFace,SISA s=5 DI-PREP,,0,,,no,bitwise equal to retraining with the same shard key (shard retraining),,17821.51132881362,,2.0201811523020505,11015.63438480068
+YouTubeFace,SISA s=10 DI-PREP,,0,,,no,bitwise equal to retraining with the same shard key (shard retraining),,12445.795824011788,,2.8927584704986438,5693.012722410262

@@ -1,0 +1,5 @@
+dataset,seed,method,acc_v9,acc_frozen,source,exact
+MNIST-10k,0,NONPRIVATE+PUBLIC-PREP,0.8813333333333333,0.8813333333333333,results/v6_1/utility_base_fits.csv,True
+MNIST-10k,0,PUBLIC,0.8411666666666666,0.8411666666666666,results/v6_1/utility_base_fits.csv,True
+MNIST-10k,0,RANDOM+DI,0.7378333333333333,0.7378333333333333,results/v6_1/utility_base_fits.csv,True
+MNIST-10k,0,RESERVOIR+DI r=5m,0.8695,0.8695,results/v7/reservoir_utility_seeds.csv,True

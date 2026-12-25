@@ -1,0 +1,72 @@
+{
+  "r=5m": {
+    "B-T1": {
+      "rule": "macro mean ACC gap of RESERVOIR+SELF to NONPRIVATE+PUBLIC-PREP over the 8 standard datasets >= -0.02",
+      "all_datasets": -0.011600298832401306,
+      "all_pass": true,
+      "not_near_full": -0.028436366616257844,
+      "not_near_full_pass": false,
+      "not_near_full_datasets": [
+        "MNIST-10k",
+        "NUS-WIDE-OBJ",
+        "OutdoorScene",
+        "Reuters"
+      ]
+    },
+    "B-T2": {
+      "rule": "no standard dataset loses more than 0.05 ACC (mean over seeds)",
+      "worst_dataset": "OutdoorScene",
+      "worst_gap": -0.05663771712158809,
+      "all_pass": false,
+      "failing": [
+        "OutdoorScene",
+        "Reuters"
+      ],
+      "not_near_full_pass": false
+    },
+    "B-T3": {
+      "rule": "mean over Reuters, NUS-WIDE-OBJ and YouTubeFace of the mean ACC difference RESERVOIR+SELF - RESERVOIR+DI > 0 (pre-registered at r=5m)",
+      "per_dataset": {
+        "Reuters": 0.012475564243824433,
+        "NUS-WIDE-OBJ": 0.0029944444444444454,
+        "YouTubeFace": 0.06437872543063104
+      },
+      "pooled": 0.026616244706299974,
+      "passed": true,
+      "preregistered": true
+    }
+  },
+  "r=10m": {
+    "B-T1": {
+      "rule": "macro mean ACC gap of RESERVOIR+SELF to NONPRIVATE+PUBLIC-PREP over the 8 standard datasets >= -0.02",
+      "all_datasets": -0.008440257359372112,
+      "all_pass": true,
+      "not_near_full": -0.01594612845473872,
+      "not_near_full_pass": true,
+      "not_near_full_datasets": [
+        "MNIST-10k",
+        "NUS-WIDE-OBJ",
+        "Reuters"
+      ]
+    },
+    "B-T2": {
+      "rule": "no standard dataset loses more than 0.05 ACC (mean over seeds)",
+      "worst_dataset": "Reuters",
+      "worst_gap": -0.04516616314199397,
+      "all_pass": true,
+      "failing": [],
+      "not_near_full_pass": true
+    },
+    "B-T3": {
+      "rule": "mean over Reuters, NUS-WIDE-OBJ and YouTubeFace of the mean ACC difference RESERVOIR+SELF - RESERVOIR+DI > 0 (pre-registered at r=5m)",
+      "per_dataset": {
+        "Reuters": 0.019148747112137904,
+        "NUS-WIDE-OBJ": 0.009727777777777774,
+        "YouTubeFace": 0.06791572932232055
+      },
+      "pooled": 0.032264084737412074,
+      "passed": true,
+      "preregistered": false
+    }
+  }
+}

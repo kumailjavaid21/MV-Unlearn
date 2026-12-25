@@ -1,0 +1,5 @@
+method,mode,mean_ms,hits,n
+PUBLIC,free,149.0,0,50
+PUBLIC,pinned,135.8,0,50
+RESERVOIR+SELF,free,1398.9,13,50
+RESERVOIR+SELF,pinned,1394.3,13,50

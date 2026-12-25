@@ -1,0 +1,12 @@
+{
+  "files_before": 28522,
+  "files_after": 28522,
+  "bytes_after": 44425850985,
+  "modified": [],
+  "removed": [],
+  "added": [],
+  "excluded": "v9/, results/v9/, results/MVUnlearn_v9_package.zip, every __pycache__ directory",
+  "after_file": "protected_after_20261224T200043Z.csv",
+  "completed_utc": "2026-12-24T20:03:52.924343+00:00",
+  "unchanged": true
+}

@@ -1,9 +1,10 @@
-"""Draw the data figures of the MV-Unlearn paper from the released CSV files.
+"""Draw the data figures of the MV-Unlearn TKDE paper from the released CSV files.
 
 Usage (from the repository root):
     python paper_figures/make_paper_figures.py
 
-Inputs:  results/final/*.csv (the frozen v8.1 data package).
+Inputs:  results/final/*.csv (the frozen v8.1 data package) and
+         results/v9/{E_privacy,C_scaling_requests}.csv (keyed anchors, SELF-PREP).
 Outputs: paper_figures/output/fig3_privacy.pdf, fig4_efficiency.pdf,
          fig5_reservoir.pdf, figS1_utility_decomposition.pdf,
          figS2_locality.pdf, figS3_stream_drift.pdf
@@ -21,6 +22,7 @@ from scipy.stats import spearmanr
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "results" / "final"
+V9 = ROOT / "results" / "v9"
 OUT = Path(__file__).resolve().parent / "output"
 OUT.mkdir(parents=True, exist_ok=True)
 
@@ -62,20 +64,24 @@ def fig3_privacy():
     # 1. Excess AUC = AUC of the selected LiRA attack on the released model minus the AUC on the
     #    same method's own freshly retrained model.
     # 2. Panel a: one point per dataset x deletion rate x preprocessing cell; filled = unlearned,
-    #    open = left in place; black tick = median.
+    #    open = left in place; black tick = median. The last group is RESERVOIR with SELF-PREP (v9).
     # 3. Panel b: non-private pipeline without unlearning, one point per dataset x anchor budget cell.
     matlab_style()
     f01 = pd.read_csv(DATA / "F01_audit_teaser.csv", low_memory=False)
     e = f01[f01.metric == "excess_auc"]
+    e9 = pd.read_csv(V9 / "E_privacy.csv")
+    e9 = pd.DataFrame({"strategy": "SELF", "method": e9.method.replace({"UNLEARNED": "R-DELETE"}), "mean": e9.excess_auc})
+    e = pd.concat([e[["strategy", "method", "mean"]], e9])
     f02 = pd.read_csv(DATA / "F02_capacity_law.csv")
     rho, _ = spearmanr(f02.samples_per_anchor, f02["mean"])
     groups = [("NONPRIVATE", "NO-UNLEARN"), ("NONPRIVATE", "GRAPH-DOWNDATE"),
               ("NONPRIVATE", "ANCHOR-DOWNDATE"), ("PUBLIC", "NO-UNLEARN"), ("PUBLIC", "ROW-DELETE"),
               ("RANDOM", "NO-UNLEARN"), ("RANDOM", "R-DELETE"),
-              ("RESERVOIR", "NO-UNLEARN"), ("RESERVOIR", "R-DELETE")]
-    short = ["none", "graph", "anchor", "none", "delete", "none", "delete", "none", "delete"]
-    col = {"NONPRIVATE": "#6B6B6B", "PUBLIC": ML[0], "RANDOM": ML[1], "RESERVOIR": ML[3]}
-    fig, (a, b) = plt.subplots(1, 2, figsize=(7.16, 2.6), gridspec_kw={"width_ratios": [1.75, 1]})
+              ("RESERVOIR", "NO-UNLEARN"), ("RESERVOIR", "R-DELETE"),
+              ("SELF", "NO-UNLEARN"), ("SELF", "R-DELETE")]
+    short = ["none", "graph", "anchor"] + ["none", "delete"] * 4
+    col = {"NONPRIVATE": "#6B6B6B", "PUBLIC": ML[0], "RANDOM": ML[1], "RESERVOIR": ML[3], "SELF": "#4E8020"}
+    fig, (a, b) = plt.subplots(1, 2, figsize=(7.16, 2.6), gridspec_kw={"width_ratios": [2.1, 1]})
     rng = np.random.default_rng(7)
     for i, (s, mth) in enumerate(groups):
         v = e[(e.strategy == s) & (e.method == mth)]["mean"].values
@@ -90,12 +96,13 @@ def fig3_privacy():
     a.set_ylabel("Excess AUC over own fresh model")
     a.set_xlim(-0.6, len(groups) - 0.4)
     a.margins(y=0.06)
-    for xs in (2.5, 4.5, 6.5):
+    for xs in (2.5, 4.5, 6.5, 8.5):
         a.axvline(xs, color="#BFBFBF", lw=0.5, zorder=1)
     blend = mpl.transforms.blended_transform_factory(a.transData, a.transAxes)
     for xc, name, s in [(1, "Non-private", "NONPRIVATE"), (3.5, "PUBLIC", "PUBLIC"),
-                        (5.5, "RANDOM", "RANDOM"), (7.5, "RESERVOIR", "RESERVOIR")]:
-        a.text(xc, -0.13, name, transform=blend, ha="center", va="top", fontsize=8,
+                        (5.5, "RANDOM", "RANDOM"), (7.5, "RESERVOIR", "RESERVOIR"),
+                        (9.5, "RESERVOIR\n(SELF-PREP)", "SELF")]:
+        a.text(xc, -0.13, name, transform=blend, ha="center", va="top", fontsize=7,
                color=col[s] if s != "NONPRIVATE" else "#4D4D4D")
     a.set_title("Unlearning removes the excess membership signal")
     b.scatter(f02.samples_per_anchor, f02["mean"], s=10, facecolors="white",
@@ -118,7 +125,8 @@ def fig3_privacy():
 def fig4_efficiency():
     # Methods:
     # 1. Panel a: YouTubeFace subsets of 7.5k to 60.9k training records, fixed anchor budget;
-    #    mean UPDATE time per single deletion over 3 seeds, bars = one SD.
+    #    mean UPDATE time per single deletion over 3 seeds, bars = one SD over seeds.
+    #    PUBLIC and RESERVOIR+DI: v8 session (F03); KEYED and RESERVOIR+SELF: v9 session.
     # 2. Reference points are the full-size costs (5 seeds) from T11_large_scale.csv.
     # 3. Panel b: ratio of mean times with public preprocessing; best Ginart adapter = faster of
     #    the fast DC and Q adapters; ORACLE-LB = the tighter of the two oracle references.
@@ -142,11 +150,15 @@ def fig4_efficiency():
     sp = pd.DataFrame(rows)
 
     fig, (a, b) = plt.subplots(1, 2, figsize=(7.16, 2.6), gridspec_kw={"width_ratios": [1, 1.15]})
+    q = pd.read_csv(V9 / "C_scaling_requests.csv")
+    q = q.groupby(["method", "n_train", "seed"]).update_seconds.mean().groupby(["method", "n_train"]).agg(["mean", "std"])
+    q = q.rename(columns={"std": "sd"}).reset_index()
     series = [("PUBLIC", "PUBLIC", ML[0], "o", ML[0], 5, "PUBLIC"),
-              ("RANDOM", "DI", ML[1], "s", "white", 4, "RANDOM (DI-PREP)"),
-              ("RESERVOIR", "DI", ML[3], "^", ML[3], 4, "RESERVOIR (DI-PREP)")]
+              ("KEYED-RANDOM+DI", None, ML[1], "s", "white", 4, "KEYED (DI-PREP)"),
+              ("RESERVOIR", "DI", ML[3], "^", ML[3], 4, "RESERVOIR (DI-PREP)"),
+              ("RESERVOIR+SELF", None, "#4E8020", "D", "white", 3.5, "RESERVOIR (SELF-PREP)")]
     for mth, prep, c, mk, mfc, ms, lab in series:
-        s = y[(y.method == mth) & (y.prep == prep)].sort_values("n_train")
+        s = (q[q.method == mth] if prep is None else y[(y.method == mth) & (y.prep == prep)]).sort_values("n_train")
         a.errorbar(s.n_train, s["mean"], yerr=s["sd"], color=c, marker=mk, ms=ms, mfc=mfc, mec=c,
                    lw=1.0, capsize=2, elinewidth=0.6, label=lab)
     xr = 60899
@@ -157,14 +169,15 @@ def fig4_efficiency():
     a.set_xscale("log")
     a.set_yscale("log")
     a.set_xlim(5500, 4.2e5)
-    a.set_ylim(0.04, 400)
+    a.set_ylim(0.04, 6e4)
     a.set_xticks([7500, 15000, 30000, 60899])
     a.set_xticklabels(["7.5k", "15k", "30k", "60.9k"])
     a.minorticks_off()
     fmt_plain(a.yaxis)
     a.set_xlabel("Training records $n'$ (YouTubeFace)")
     a.set_ylabel("Time per deletion (s)")
-    a.set_title("Measured update time does not grow with $n'$")
+    a.set_title("Update time does not grow with $n'$")
+    a.set_yticks([0.1, 1, 10, 100])
     a.legend(loc="upper left", handlelength=1.6, borderaxespad=0.3)
 
     dsets = ["Handwritten", "MNIST-10k", "Reuters", "NUS-WIDE-OBJ"]
@@ -201,7 +214,7 @@ def fig5_reservoir():
     # Methods:
     # 1. Panel a: DI-PREP pipelines; open marker = RANDOM, then RESERVOIR with r = m, 2m, 5m, 10m.
     #    x = mean single-deletion time / matched retrain time; y = ACC minus the RANDOM ACC (10 seeds).
-    # 2. Panel b: Theorem 5 prediction from the measured hit fraction against measured latency.
+    # 2. Panel b: Theorem 4 prediction from the measured hit fraction against measured latency.
     matlab_style()
     f07 = pd.read_csv(DATA / "F07_reservoir_frontier.csv", low_memory=False)
     f08 = pd.read_csv(DATA / "F08_cost_model.csv")
@@ -241,7 +254,7 @@ def fig5_reservoir():
     b.set_ylim(lo, hi)
     fmt_plain(b.xaxis)
     fmt_plain(b.yaxis)
-    b.set_xlabel("Predicted by Theorem 5 (ms)")
+    b.set_xlabel("Predicted by Theorem 4 (ms)")
     b.set_ylabel("Measured (ms)")
     b.set_title("The cost model tracks measured time")
     err = f08.relative_error.abs()
